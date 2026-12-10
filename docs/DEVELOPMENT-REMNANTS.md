@@ -4,7 +4,7 @@ v20261209-0001
 
 ## Scope
 
-Partial source-level checkpoint in the DNA TERSE ROM rescan. The current repository contains sc01a.bin but not the ten original CPU ROMs. Await original robby.zip. No fresh production-ROM binary scan, independent hash validation, build or emulator test performed.
+Final research checkpoint for the December 2026 DNA TERSE ROM rescan. The canonical ten-device original archive is present at `roms/original/robby.zip`. CRC32, SHA-1 and diagnostic sums have been qualified; see [final results and evidence index](ROM-RESCAN-20261210.md#final-research-checkpoint). No fresh build or emulator test performed during this research.
 
 The CPU sockets are 4 KiB each at $0000,$1000,$2000,$3000,$8000,$9000,$A000,$B000,$C000,$D000. Do not treat the intervening video RAM as ROM.
 
@@ -36,7 +36,7 @@ ROTO.4th.txt contains saved host bytes and damaged screens. Existing audit confi
 
 ## Resume
 
-Obtain original robby.zip, verify each CPU device against MAME hashes, scan ASCII and high-bit text, linked headers, isolated threaded structures, compare original archive bytes and named assets, qualify checksum candidates and fixed bindings, determine whether excluded source routines were emitted. No executable changes.
+Historical resume plan (superseded by the final checkpoint): the original archive has been obtained and scanned, fixed bindings checked, disk dictionaries reconstructed and VGER bodies compared. Further instruction-level qualification and exact XC reproduction are separate research objectives. No executable changes.
 
 
 ## User-supplied archive audit
