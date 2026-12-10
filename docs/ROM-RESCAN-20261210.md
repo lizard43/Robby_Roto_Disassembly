@@ -1,6 +1,6 @@
 # Original MAME ROM audit — 2026-12-10
 
-Canonical merged archive `roms/original/robby.zip`; archive SHA-1 `3e72a5002f06f26f9c16d1e3e3fbc28661236c32`. All 10 local ZIP members decompressed and CRC32/size verified. SHA-1 calculated from original decompressed bytes (not independently compared to MAME driver in this pass). Expanded printable dictionary scan with masks $7F/$1F, any entry opcode, constant predecessor displacement, decreasing physical offsets. No build/MAME execution. Original bytes preserved.
+Canonical standalone archive `roms/original/robby.zip`; archive SHA-1 `3e72a5002f06f26f9c16d1e3e3fbc28661236c32`. All 10 local ZIP members decompressed and CRC32/size verified. SHA-1 calculated from original decompressed bytes; subsequent comparison against the MAME 0.289 driver verifies all ten CRC32 and SHA-1 values. Expanded printable dictionary scan with masks $7F/$1F, any entry opcode, constant predecessor displacement, decreasing physical offsets. No build/MAME execution. Original bytes preserved.
 
 | Member | CRC32 | SHA-1 | Sum mod 256 | Longest candidate chain |
 |---|---|---|---|---:|
@@ -864,3 +864,37 @@ WB disks/robby.dnaimg is the original 316416-byte image identified by prior Degl
   }
 ]
 ```
+
+## Final research checkpoint
+
+The December rescan is complete at the agreed research stopping point. Original ROMs, disk bytes, executable assembly and build scripts remain unchanged by the comparison passes. No fresh assembly or emulator run claimed.
+
+### Evidence inventory
+
+| Artifact | Result |
+| --- | --- |
+| [DEVELOPMENT-REMNANTS.md](DEVELOPMENT-REMNANTS.md) | Original disk and Degler archive provenance, source inventory |
+| [ROTO-DISK-DICTIONARY-CHAINS.json](ROTO-DISK-DICTIONARY-CHAINS.json) | 959 records, 898 distinct case-sensitive spellings, 11 selected longest linked chains; wider per-block survey 1311 candidate records in 43 chains |
+| [ROTO-TENPIN-VGER-BODY-COMPARISON.json](ROTO-TENPIN-VGER-BODY-COMPARISON.json) | 42 bounded body comparisons, 34 distinct spellings, including conserved vect, timer-chk and cosines payload; anim-calc variant |
+| [ROTO-VGER-PRODUCTION-COMPARISON.json](ROTO-VGER-PRODUCTION-COMPARISON.json) | 30 host records evaluated; hook native payload exact 10 bytes at $16C5; other production candidates not certified entry points |
+| [ROTO-MONSTER-DEVELOPMENT-VARIANTS.json](ROTO-MONSTER-DEVELOPMENT-VARIANTS.json) | 3 saved states, 30 pairwise comparisons, MONVEL and BLUEFILL identical; block 238 contains VSCR and larger MONSTERMASH |
+| This document | Production archive, expanded ROM scan, Garbage.txt signatures and disk survey |
+
+### Findings and boundaries
+
+- All ten original 4096-byte CPU members agree with MAME 0.289 manifest CRC32/SHA-1, all sums $FF. The manifest was reopened at finalization and agrees with the table above. No coherent named host dictionary was qualified in production ROMs (longest weak chain 3).
+- Original WB disk `disks/robby.dnaimg` is 309 screens / 316416 bytes; saved loader date 2/25/82. Garbage.txt is a seven-bit projection of 43 disk screens, not ROM extraction. Earlier partial raw-text parser undercounted complete rows; its no-match result applies only to its selected subset and is not a whole-disk comparison.
+- Garbage.txt blocks 289–299 preserve original clipping and line graphics. Manually translated 13 signatures found no exact matches in commercial ROMs; no proof of exclusion or native XC assembly.
+- The selected dictionary chains contain 898 distinct spellings, not 898 proven unique semantic words. Same spelling may denote distinct vocabularies. Region offsets are inferred local mappings, not a single disk-wide address map.
+- VGER vect has same length (78 bytes including 5-byte wrapper) and matching instruction structure with displaced vector fields; timer-chk 41 bytes differs in four address operands; cosines has identical 65-byte payload. Larger animation variants require further instruction qualification. Ten Pin X8 reconstructed from byte-preserving DEFB source, not freshly hashed in that comparison.
+- Production comparison is seed-based and fixed alignment; absolute/relative branch substitutions or inserted instructions can shift candidates. Only hook exact native body match is claimed; other locations are candidates. The WB packed ROM reference was checksum-checked but SHA-256 not freshly recomputed in these passes.
+- Fixed $3FF6–$3FFE five target bindings verified. MAZELST points to $DFF4; MAKE:MAZE source indexes first three entries under normal nonnegative game-state inputs. Remaining cells unresolved. Five checksum candidate bytes verified; designation as reserved checksum bytes not established.
+- Three monster dictionary states preserve structural variants; disk position does not establish chronology; speculative 16-bit cell deltas may include inline byte operands.
+
+### Console '82 follow-on research
+
+Use original DNA source and target XC first. Prioritize comparing vect, timer-chk, task scheduling, animation flags and vector field layouts against original July 1982 console vocabulary; qualify exact ABI rather than copying arcade binaries. Preserve Garbage.txt LINE / ONE-LINE and clipping source as library research, not a requirement for Mission Attack. Cross-reference Ten Pin X8 and Ms. Gorf source; retain hardware synchronization under game-facing vocabulary. No Workbench change authorized or made by this checkpoint.
+
+### Deferred
+
+Full opcode-level production entry mapping, whole-disk exact match coverage, all disconnected dictionary fragments, native compilation of unused graphics source, checksum placement proof and complete chronological reconstruction of saved development states. These are optional follow-on investigations, not blockers to closing the rescan. 
