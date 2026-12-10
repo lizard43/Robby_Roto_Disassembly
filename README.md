@@ -93,5 +93,10 @@ To maintain visual and structural consistency across all arcade disassembly repo
 | :--- |
 | **These formatting standards are meant for guidance, not to force you into a coding straitjacket.** While a consistent layout is highly encouraged as a best practice, you are free to make exceptions without consequence. If adhering to these specific columns compromises the readability of a complex routine or data block, or you just don't like the look of the code, take the liberty to break the rule. **Readability and accuracy always come first.** |
 
-* **[Z80 Coding Style & Layout](docs/Z80_Coding_Style.md)** - Column alignments, spacing, and comment conventions.
-* **[TERSE Naming Rules](docs/TERSE_Naming_Rules.md)**        - Capitalization, label length, and internal jump conventions.
+* **[Z80 Coding Style & Layout](docs/Z80_Coding_Style_Guidelines.md)** - Column alignments, spacing, and comment conventions.
+* **[TERSE Naming Rules](docs/TERSE_Naming_Guidelines.md)**        - Capitalization, label length, and internal jump conventions.
+## Original TERSE Development Research
+
+The original Robby Roto development disk and Richard Degler's source-screen transcriptions provide the original TERSE and VGER vocabulary behind the released game. The December 2026 rescan verifies the ten production ROMs against MAME 0.289 and reconstructs selected original disk dictionaries, compares VGER with Ten Pin Deluxe X8, and identifies three saved monster-management states.
+
+See the [research checkpoint and evidence index](docs/ROM-RESCAN-20261210.md#final-research-checkpoint) and [development source provenance](docs/DEVELOPMENT-REMNANTS.md). The original production archive is `roms/original/robby.zip`; research comparisons do not modify the original media or executable source.
