@@ -620,3 +620,247 @@ Manually translated distinctive original assembler sequences from blocks 77,206,
   }
 ]
 ```
+
+## Original disk dictionary survey
+
+WB disks/robby.dnaimg is the original 316416-byte image identified by prior Degler audit SHA256 009438a6b29f33420b7e0a7b6ae324db710e986127907e3b9b5f48a38287ea5a (prior audit, not recalculated here). Garbage.txt 43 projected screen matches: 13 allocation headers, 13 allocated data, 17 other; line graphics blocks 289–299 unallocated. Source disk origin rather than production ROM extraction. Prior text extraction undercounted rows; use original disk directly. Scan printable nonspace names 1–31, $7F length mask, unrestricted entry byte, inferred constant link displacement, strictly backward links, longest chain per zero-based 1KB block, >=5 records. Adjacent block groups summarized; counts are local records, not unique vocabulary, and may omit cross-block records. No global address mapping or proof of active vocabulary. 43 qualifying block chains; 1311 candidate records.
+```json
+[
+  {
+    "blocks": "1",
+    "base": "2c00",
+    "records": 9,
+    "adjacentVerified": 8,
+    "first": "PDSECT",
+    "last": "BOOTTRK",
+    "selected": []
+  },
+  {
+    "blocks": "11-16",
+    "base": "eda4",
+    "records": 194,
+    "adjacentVerified": 192,
+    "first": ".eot",
+    "last": "BOOTTRK",
+    "selected": [
+      "LINELOAD",
+      "LINE",
+      "XC?",
+      "LINELOAD"
+    ]
+  },
+  {
+    "blocks": "17-26",
+    "base": "fc00",
+    "records": 361,
+    "adjacentVerified": 358,
+    "first": "comvir",
+    "last": "conmod",
+    "selected": [
+      "XCHG,",
+      "cline",
+      "aline",
+      "getline",
+      "overline",
+      "linetype",
+      "newline"
+    ]
+  },
+  {
+    "blocks": "28",
+    "base": "fc00",
+    "records": 45,
+    "adjacentVerified": 44,
+    "first": "$BC",
+    "last": "Q",
+    "selected": [
+      "XCNT"
+    ]
+  },
+  {
+    "blocks": "29",
+    "base": "a400",
+    "records": 15,
+    "adjacentVerified": 14,
+    "first": "C/L*",
+    "last": "ELSE",
+    "selected": [
+      "LINELOAD"
+    ]
+  },
+  {
+    "blocks": "30",
+    "base": "b000",
+    "records": 45,
+    "adjacentVerified": 44,
+    "first": "FORGET",
+    "last": "LOAD",
+    "selected": []
+  },
+  {
+    "blocks": "31",
+    "base": "ac00",
+    "records": 27,
+    "adjacentVerified": 26,
+    "first": "CHAIN",
+    "last": ".hou",
+    "selected": []
+  },
+  {
+    "blocks": "36-42",
+    "base": "7000",
+    "records": 274,
+    "adjacentVerified": 272,
+    "first": ".NEXT.",
+    "last": "sign-on",
+    "selected": []
+  },
+  {
+    "blocks": "65",
+    "base": "8000",
+    "records": 34,
+    "adjacentVerified": 33,
+    "first": "setmvmrnoiy",
+    "last": "XADJ",
+    "selected": []
+  },
+  {
+    "blocks": "123",
+    "base": "9800",
+    "records": 11,
+    "adjacentVerified": 10,
+    "first": "blow4sub",
+    "last": "string-post",
+    "selected": []
+  },
+  {
+    "blocks": "135",
+    "base": "8800",
+    "records": 39,
+    "adjacentVerified": 38,
+    "first": "XOR-ON",
+    "last": "TT",
+    "selected": [
+      "SLEEP?",
+      "TASK-MASTER"
+    ]
+  },
+  {
+    "blocks": "145",
+    "base": "6400",
+    "records": 65,
+    "adjacentVerified": 64,
+    "first": "THEWRA",
+    "last": "MEMDIST",
+    "selected": [
+      "STARTEXCITE"
+    ]
+  },
+  {
+    "blocks": "160",
+    "base": "fd20",
+    "records": 5,
+    "adjacentVerified": 4,
+    "first": "writep",
+    "last": "transition",
+    "selected": []
+  },
+  {
+    "blocks": "179",
+    "base": "ec00",
+    "records": 33,
+    "adjacentVerified": 32,
+    "first": "MUNCH-S",
+    "last": "EYEBALLS-PAT",
+    "selected": [
+      "CHECK:VECTOR:LIST"
+    ]
+  },
+  {
+    "blocks": "188",
+    "base": "3ce0",
+    "records": 37,
+    "adjacentVerified": 36,
+    "first": ".BLK#",
+    "last": ".HOPS",
+    "selected": [
+      "LINELOAD",
+      "FSLD"
+    ]
+  },
+  {
+    "blocks": "200-202",
+    "base": "6800",
+    "records": 35,
+    "adjacentVerified": 34,
+    "first": "XSUM2",
+    "last": "WAIT",
+    "selected": [
+      "task-master",
+      "TASK-MASTER",
+      ";TASK:",
+      "SLEEP",
+      "WAKEUP",
+      "vect",
+      "timer-chk",
+      "anim-calc",
+      "limit-chk",
+      "angvect"
+    ]
+  },
+  {
+    "blocks": "207",
+    "base": "a800",
+    "records": 8,
+    "adjacentVerified": 7,
+    "first": "h-f",
+    "last": "GAMELP",
+    "selected": []
+  },
+  {
+    "blocks": "213",
+    "base": "3c00",
+    "records": 35,
+    "adjacentVerified": 34,
+    "first": "angvect",
+    "last": "FILL",
+    "selected": [
+      "angvect",
+      "PBLINES"
+    ]
+  },
+  {
+    "blocks": "216",
+    "base": "7c00",
+    "records": 15,
+    "adjacentVerified": 14,
+    "first": "HOTFLIP",
+    "last": "EXP",
+    "selected": [
+      "MONSTER-TASK"
+    ]
+  },
+  {
+    "blocks": "234",
+    "base": "3400",
+    "records": 13,
+    "adjacentVerified": 12,
+    "first": "MIS-INT",
+    "last": "EXP",
+    "selected": [
+      "MONSTER-TASK"
+    ]
+  },
+  {
+    "blocks": "238",
+    "base": "2400",
+    "records": 11,
+    "adjacentVerified": 10,
+    "first": "VISMONWRITE",
+    "last": "EXP",
+    "selected": [
+      "MONSTER-TASK"
+    ]
+  }
+]
+```
