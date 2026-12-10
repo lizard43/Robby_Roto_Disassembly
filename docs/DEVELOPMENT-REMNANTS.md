@@ -50,3 +50,9 @@ Fresh raw hex-column scan of ROTO.4th.txt found nine exact 1024-byte initialized
 Stephen A. Edwards, Reverse-Engineering Robby Roto: A 1980s Embedded System Masquerading as an Arcade Game, January 2005 (PDF SHA256 3ed6511b87474989a0c6c668ac686b37b87610092fb93a7d0e8d4c3cbc260eeb). Pages 1–2 describe six-board cage, multiplexed custom-chip bus, 1.7897725 MHz CPU, bitmap video and pattern board. Page 5 table 4 describes $78/$79 source, $7A mode, $7B skip/destination low, $7C destination high, $7D row length, $7E row count minus one and transfer trigger. Secondary reference; verify edge cases against hardware. Port $5B is explicitly unresolved in the paper, so do not adopt it as authoritative.
 
 Original General Instructions, M051-00530-A012 (PDF SHA256 b22b2ecebeb04f8a2a2fcc444f0ef35ca181b643314955c249784ddf90653169), pp. 5–7: X1 ROM failure white/black stripes, X24 RAM failure red/black stripes; test 1 screen RAM, test 2 write-protect RAM, test 3 scratch/battery RAM, test 4 remaining ROMs, test 5 audio adjustment. ROM diagnostic letters B,C,D,E,F,G,H,J,K map respectively to X2–X10. This corroborates source diagnostic annotations and explains omitted I. These two PDFs were reviewed as user-supplied references; not copied into repo. No executable changes.
+
+## Expanded cross-game rescan — 2026-12-09
+
+Fresh ICEBOX robby.zip all ten 4096-byte members CRC verified; expanded opcode-independent scan yields longest weak candidate chain 3. No coherent named host dictionary qualified; original source/disk research remains separate.
+
+Method: printable nonspace names 1–31, masks $7F/$1F (Ms. Gorf anchored $7F), any native entry byte, constant inferred predecessor displacement, strictly decreasing physical links. No cross-chip or damaged-name recovery, no native runtime tracing. Original media unchanged.
