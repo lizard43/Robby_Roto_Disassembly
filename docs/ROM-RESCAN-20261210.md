@@ -260,3 +260,82 @@ Canonical merged archive `roms/original/robby.zip`; archive SHA-1 `3e72a5002f06f
   }
 ]
 ```
+
+## Original ROTO.4th.txt binary comparison
+
+All ten standalone ROM members freshly CRC/size verified; earlier calculated SHA-1 values match MAME 0.289 driver. Parsed 76 labelled original hex sections, 36 complete 1024-byte sections. Scan each complete section independently, exact 16-byte seeds with >=5 distinct bytes, all seed occurrences extended, omit left-extendable duplicates, report unique covered ROM bytes. No reconstructed WB images used. Results:
+```json
+[
+  {
+    "name": "rotox1.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox10.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox2.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox3.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox4.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox5.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox6.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox7.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox8.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  },
+  {
+    "name": "rotox9.bin",
+    "covered": 0,
+    "matches": 0,
+    "top": [],
+    "sum": 255
+  }
+]
+```
+Fixed bindings $3FF6 raw 0023 00ab 0092 008c 001f 00bc 0008 00c9 00d3 00d2; $DFF4 raw 0067 003f 00da 00dc 008b 00dd 008b 00dd 00ff 0005 0003 0082. All ten byte sums FF. No runtime or build modifications.
