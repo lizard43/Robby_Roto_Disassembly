@@ -339,3 +339,284 @@ All ten standalone ROM members freshly CRC/size verified; earlier calculated SHA
 ]
 ```
 Fixed bindings $3FF6 raw 0023 00ab 0092 008c 001f 00bc 0008 00c9 00d3 00d2; $DFF4 raw 0067 003f 00da 00dc 008b 00dd 008b 00dd 00ff 0005 0003 0082. All ten byte sums FF. No runtime or build modifications.
+
+## Garbage.txt native signature qualification
+
+Manually translated distinctive original assembler sequences from blocks 77,206,289–299 to Z80 opcode patterns. Wildcards cover addresses, branch offsets and unknown vector field offsets. Search all positions in mapped contiguous ROM regions $0000–$3FFF and $8000–$DFFF, never across the video gap. All ten ROM members decompressed and CRC verified. This is a signature test, not a full original XC assembly or proof of routine absence; near matches are raw best scores including wildcard positions, not independently qualified implementations. MAGIC port assumed $0C (verify against original binding); NEXT assumed FD E9. Results:
+```json
+[
+  {
+    "name": "SB@",
+    "pat": "d9 e1 6e 7d 17 3e 00 de 00 67 e5 d9 fd e9",
+    "hits": [],
+    "best": 4,
+    "total": 14,
+    "near": [
+      {
+        "addr": "f8",
+        "bytes": "e9 dd 6e 00 dd 23 dd 66 00 dd 23 e5 fd e9"
+      },
+      {
+        "addr": "105",
+        "bytes": "e9 e1 dd 2b dd 74 00 dd 2b dd 75 00 fd e9"
+      },
+      {
+        "addr": "12d",
+        "bytes": "e9 e1 d1 73 fd e9 e1 36 00 23 36 00 fd e9"
+      },
+      {
+        "addr": "194",
+        "bytes": "d1 e1 af ed 52 21 00 00 20 01 23 e5 fd e9"
+      },
+      {
+        "addr": "1a2",
+        "bytes": "d1 e1 af ed 52 21 00 00 28 01 23 e5 fd e9"
+      }
+    ]
+  },
+  {
+    "name": "INVER",
+    "pat": "3a ?? ?? a7 c8 7a 2f 57 7b 2f 5f 13 7c 2f 67 7d 2f 6f 23 79 ee c0 4f c9",
+    "hits": [],
+    "best": 11,
+    "total": 24,
+    "near": [
+      {
+        "addr": "544",
+        "bytes": "6f 23 f1 c9 f5 7a 2f 57 7b 2f 5f 13 f1 c9 f5 78 2f 47 79 2f 4f 03 f1 c9"
+      }
+    ]
+  },
+  {
+    "name": "code clipping start",
+    "pat": "e5 af cb 7a 20 ?? fd 66 ?? fd 6e ?? ed 52 38 ?? 28 ??",
+    "hits": [],
+    "best": 10,
+    "total": 18,
+    "near": [
+      {
+        "addr": "1fd0",
+        "bytes": "cb 19 cb 28 cb 19 fd 66 1f fd 6e 1e e5 b7 ed 42 cd 69"
+      }
+    ]
+  },
+  {
+    "name": "bigr",
+    "pat": "eb cb 7c 20 ?? 60 69 ed 52 38 ?? 60 69 c9 cb 7a 20 ?? 62 6b c9 21 00 00 c9",
+    "hits": [],
+    "best": 7,
+    "total": 25,
+    "near": [
+      {
+        "addr": "63b",
+        "bytes": "73 e1 11 50 00 37 3f ed 52 d1 15 20 e6 1e 01 c9 93 0e 5d bc 00 00 00 00 00"
+      },
+      {
+        "addr": "866",
+        "bytes": "2a 7f e3 11 0f f0 b7 ed 52 c2 d6 08 db 10 21 00 00 d9 01 00 02 21 00 e2 11"
+      },
+      {
+        "addr": "1c6b",
+        "bytes": "eb d5 c5 d1 06 00 04 cb 2c cb 1d e5 ed 52 e1 28 02 30 f3 d1 e5 21 00 00 23"
+      },
+      {
+        "addr": "2936",
+        "bytes": "00 40 80 20 00 00 40 00 20 00 00 20 00 00 00 00 20 09 01 05 0c 25 00 00 05"
+      },
+      {
+        "addr": "2976",
+        "bytes": "00 40 80 20 00 00 40 00 20 00 00 20 00 00 00 00 20 0a 01 05 0c 00 00 00 01"
+      }
+    ]
+  },
+  {
+    "name": "clip start",
+    "pat": "cd ?? ?? 47 eb d9 eb d9 cd ?? ?? 4f b0 c8 79 a0 c0 08 78 32 ?? ?? 32 ?? ??",
+    "hits": [],
+    "best": 12,
+    "total": 25,
+    "near": [
+      {
+        "addr": "20cf",
+        "bytes": "11 00 00 d9 eb d9 eb d9 d9 b7 ed 52 d9 ed 52 3e 2d fd 77 00 fd 23 11 98 20"
+      }
+    ]
+  },
+  {
+    "name": "sbabsh",
+    "pat": "a7 ed 52 f5 30 ?? 7c 2f 67 7d 2f 6f 23 af 29 17 29 17 6c 67 f1 c9",
+    "hits": [],
+    "best": 8,
+    "total": 22,
+    "near": [
+      {
+        "addr": "32e",
+        "bytes": "4f 03 cb 7c 28 07 7c 2f 67 7d 2f 6f 23 3e 01 11 00 00 cb 78 20 08"
+      },
+      {
+        "addr": "361",
+        "bytes": "03 f1 cb 7f 28 0e 7c 2f 67 7d 2f 6f 23 7a 2f 57 7b 2f 5f 13 e5 d5"
+      },
+      {
+        "addr": "539",
+        "bytes": "fd e9 fb fd e9 f5 7c 2f 67 7d 2f 6f 23 f1 c9 f5 7a 2f 57 7b 2f 5f"
+      },
+      {
+        "addr": "857d",
+        "bytes": "85 e5 d5 d9 fd e9 7c 2f 67 7d 2f 6f 23 c9 c5 a7 ed 42 38 05 cd 68"
+      }
+    ]
+  },
+  {
+    "name": "slop",
+    "pat": "38 ?? 08 30 ?? 01 ?? ?? c9 08 30 ?? 01 ?? ?? c9",
+    "hits": [],
+    "best": 10,
+    "total": 16,
+    "near": [
+      {
+        "addr": "89a",
+        "bytes": "00 ed 52 30 2c 01 ff 01 11 00 00 21 01 e0 d9 11"
+      },
+      {
+        "addr": "a53f",
+        "bytes": "45 a5 f5 04 3b 01 c5 00 0c 08 04 be 01 cd 03 59"
+      },
+      {
+        "addr": "a78f",
+        "bytes": "c5 00 12 30 07 20 01 f7 04 08 04 6b 01 41 01 c5"
+      },
+      {
+        "addr": "a87d",
+        "bytes": "01 41 01 30 07 20 01 f7 04 08 04 6b 01 41 01 c5"
+      },
+      {
+        "addr": "dceb",
+        "bytes": "00 01 22 30 30 00 00 13 32 71 30 00 01 21 05 31"
+      }
+    ]
+  },
+  {
+    "name": "init",
+    "pat": "d5 29 e5 a7 ed 52 e5 a7 ed 52 eb e1 c1 d9 e1 23 fd 7e ?? 0f 0f 57 08 5f fd 7e ?? e6 30 08 c9",
+    "hits": [],
+    "best": 7,
+    "total": 31,
+    "near": [
+      {
+        "addr": "1352",
+        "bytes": "0d db 08 a7 28 08 fd cb 12 ce fd cb 10 ee 18 04 fd cb 24 8e c9 cd 2b 13 fd 7e 12 a7 20 08 fd"
+      },
+      {
+        "addr": "16cd",
+        "bytes": "d9 c9 af e5 ed 52 08 e1 ed 42 30 05 08 30 08 18 05 08 38 03 28 01 c9 3c fd cb 12 d6 c9 08 e5"
+      },
+      {
+        "addr": "ae08",
+        "bytes": "2a 79 f1 ed 53 79 f1 a7 ed 52 28 04 eb cd 8c 91 fd 5e 40 16 00 21 13 87 19 7e fd 77 3b c9 cd"
+      }
+    ]
+  },
+  {
+    "name": "snorty",
+    "pat": "7b 08 b3 d3 0c e6 30 08 dd 72 00 d9 cb 7c 20 ?? 3c fe 04 38 ?? af dd 23 19 18 ?? 09 d9 5f dd 09 2b 7c b5 20 ?? c9",
+    "hits": [],
+    "best": 9,
+    "total": 38,
+    "near": [
+      {
+        "addr": "b3f2",
+        "bytes": "11 fe b3 21 e8 fe 73 23 72 c3 7f 14 21 91 e7 7e 3c fe 03 38 01 af 77 a7 fd 21 2d f1 20 05 cd 26 ae 18 08 3d 20 05"
+      }
+    ]
+  },
+  {
+    "name": "snortx",
+    "pat": "7b 08 b3 d3 0c e6 30 08 dd 72 00 d9 cb 7c 20 ?? d9 dd 09 d9 19 18 ?? 09 d9 3c fe 04 38 ?? dd 23 af 5f 2b 7c b5 20 ?? c9",
+    "hits": [],
+    "best": 8,
+    "total": 40,
+    "near": [
+      {
+        "addr": "36e",
+        "bytes": "7a 2f 57 7b 2f 5f 13 e5 d5 d9 fd e9 e1 7c dd 5e 00 dd 56 01 19 dd 75 00 dd 74 01 dd 5e 02 dd 56 03 b7 ed 52 f5 e1 cb 7f"
+      },
+      {
+        "addr": "5cc",
+        "bytes": "7e 05 79 d3 0c dd e5 c1 cb 7f 20 36 cb 77 28 19 d5 e5 0a 77 2b 77 2b 03 1d 20 f7 73 2b 73 e1 11 50 00 19 d1 15 20 e9 18"
+      },
+      {
+        "addr": "8b4",
+        "bytes": "4d 44 e1 7e 2b ed b9 28 03 d9 13 d9 d9 ed a1 d9 ea ac 08 d9 eb 18 03 21 00 00 11 04 00 b7 ed 52 30 24 db 10 01 00 04 21"
+      },
+      {
+        "addr": "8f2",
+        "bytes": "43 08 cd f9 07 c3 66 08 db 10 db 13 cb 4f 20 03 cd f9 07 3a ff e3 b7 20 14 21 fc e3 7e 3c 5f fe 03 20 07 e5 cd 43 08 1e"
+      },
+      {
+        "addr": "2069",
+        "bytes": "eb 73 23 72 23 d1 73 23 72 fd e9 d1 d9 d1 d9 e1 d9 e1 d9 d9 19 d9 ed 5a d9 e5 d9 e5 fd e9 d1 d9 d1 d9 e1 d9 e1 d9 d9 b7"
+      }
+    ]
+  },
+  {
+    "name": "ONE-LINE prologue",
+    "pat": "c5 fd e5 fd 2a ?? ?? fd 66 ?? fd 6e ?? fd 56 ?? fd 5e ?? d9 fd 66 ?? fd 6e ?? fd 56 ?? fd 5e ?? d9 fd 7e ?? cb 7f 28 ??",
+    "hits": [],
+    "best": 24,
+    "total": 40,
+    "near": [
+      {
+        "addr": "1cb8",
+        "bytes": "c5 d5 c1 fd 2a e6 fe fd 66 34 fd 6e 33 fd 56 32 fd 5e 31 cd 45 1c c1 fd e1 fd e9 d1 cd 77 1a e1 d5 cd c5 1a d1 c5 d9 c1"
+      },
+      {
+        "addr": "85c3",
+        "bytes": "fe fd 46 1d fd 4e 1c fd 66 32 fd 6e 31 fd 56 0f fd 5e 0e d5 cd 8b 85 fd 74 1d fd 75 1c fd 72 27 fd 73 26 fd 46 1f fd 4e"
+      }
+    ]
+  },
+  {
+    "name": "ONE-LINE coordinate prep",
+    "pat": "7d e6 c0 6f 7b e6 c0 5f e5 cd ?? ?? e3 d9 08",
+    "hits": [],
+    "best": 6,
+    "total": 15,
+    "near": [
+      {
+        "addr": "99df",
+        "bytes": "0f e6 0f 57 7b e6 0f 5f cd a6 99 fd 6e f1 fd"
+      }
+    ]
+  },
+  {
+    "name": "ONE-LINE tail",
+    "pat": "d1 e1 e5 a7 ed 52 e1 38 ?? eb cd ?? ?? cd ?? ?? 18 ?? cd ?? ?? cd ?? ?? dd e1 fd e1 c1 fd e9",
+    "hits": [],
+    "best": 16,
+    "total": 31,
+    "near": [
+      {
+        "addr": "1db5",
+        "bytes": "cd b5 1a d5 fd e9 fd e5 c5 dd e5 fd 2a e6 fe cd 91 19 cd 0d 13 cd 73 19 dd e1 c1 fd e1 fd e9"
+      },
+      {
+        "addr": "1ddd",
+        "bytes": "fd 56 1d fd 5e 1c fd 66 1f fd 6e 1e cd df 11 cd 91 19 cd dd 12 cd 73 19 dd e1 c1 fd e1 fd e9"
+      },
+      {
+        "addr": "1e05",
+        "bytes": "fd 56 1d fd 5e 1c fd 66 1f fd 6e 1e cd df 11 cd 91 19 cd 2b 13 cd 73 19 dd e1 c1 fd e1 fd e9"
+      },
+      {
+        "addr": "211f",
+        "bytes": "19 0d c2 f1 20 c9 d9 c1 d1 e1 d9 e1 c5 dd e5 fd e5 d9 d5 fd e1 cd c4 20 fd e1 dd e1 c1 fd e9"
+      },
+      {
+        "addr": "96f7",
+        "bytes": "d1 c1 04 78 fe 04 38 ae c1 c9 c5 fd e5 fd 2a e6 fe fd 5e 3f fd 56 3e cd 82 96 fd e1 c1 fd e9"
+      }
+    ]
+  }
+]
+```
