@@ -1,0 +1,6830 @@
+{
+  "source": "lizard43/dnaTERSE-WB/disks/robby.dnaimg",
+  "bytes": 316416,
+  "method": "Longest backward chain per selected region using prior inferred base, printable names, 7F mask, all opcodes; no stitching across missing blocks or alternative saved states",
+  "regions": [
+    {
+      "lo": 11,
+      "hi": 16,
+      "base": "eda4",
+      "count": 193,
+      "first": ".eot",
+      "last": "REFSYSAVE",
+      "records": [
+        {
+          "name": ".eot",
+          "physical": "2c00",
+          "header": "19a4",
+          "xt": "19ab",
+          "op": "cd"
+        },
+        {
+          "name": ".o",
+          "physical": "2c0c",
+          "header": "19b0",
+          "xt": "19b5",
+          "op": "cd"
+        },
+        {
+          "name": ".t",
+          "physical": "2c16",
+          "header": "19ba",
+          "xt": "19bf",
+          "op": "cd"
+        },
+        {
+          "name": ".h",
+          "physical": "2c20",
+          "header": "19c4",
+          "xt": "19c9",
+          "op": "cd"
+        },
+        {
+          "name": ".dp",
+          "physical": "2c2a",
+          "header": "19ce",
+          "xt": "19d4",
+          "op": "cd"
+        },
+        {
+          "name": ".vp",
+          "physical": "2c35",
+          "header": "19d9",
+          "xt": "19df",
+          "op": "cd"
+        },
+        {
+          "name": ".la",
+          "physical": "2c40",
+          "header": "19e4",
+          "xt": "19ea",
+          "op": "cd"
+        },
+        {
+          "name": ".svars",
+          "physical": "2c4b",
+          "header": "19ef",
+          "xt": "19f8",
+          "op": "cd"
+        },
+        {
+          "name": "bload",
+          "physical": "2c59",
+          "header": "19fd",
+          "xt": "1a05",
+          "op": "cf"
+        },
+        {
+          "name": ".rvdl",
+          "physical": "2c96",
+          "header": "1a3a",
+          "xt": "1a42",
+          "op": "cf"
+        },
+        {
+          "name": "boot",
+          "physical": "2cb9",
+          "header": "1a5d",
+          "xt": "1a64",
+          "op": "cf"
+        },
+        {
+          "name": "HEX",
+          "physical": "2ced",
+          "header": "1a91",
+          "xt": "1a97",
+          "op": "cf"
+        },
+        {
+          "name": "DECIMAL",
+          "physical": "2cfd",
+          "header": "1aa1",
+          "xt": "1aab",
+          "op": "cf"
+        },
+        {
+          "name": "C/L*",
+          "physical": "2d11",
+          "header": "1ab5",
+          "xt": "1abc",
+          "op": "cf"
+        },
+        {
+          "name": "IMMED",
+          "physical": "2d20",
+          "header": "1ac4",
+          "xt": "1acc",
+          "op": "cf"
+        },
+        {
+          "name": "COPY",
+          "physical": "2d3e",
+          "header": "1ae2",
+          "xt": "1ae9",
+          "op": "cf"
+        },
+        {
+          "name": "+BLOCK",
+          "physical": "2d57",
+          "header": "1afb",
+          "xt": "1b04",
+          "op": "cf"
+        },
+        {
+          "name": "CONTINUED",
+          "physical": "2d69",
+          "header": "1b0d",
+          "xt": "1b19",
+          "op": "cf"
+        },
+        {
+          "name": "-->",
+          "physical": "2d80",
+          "header": "1b24",
+          "xt": "1b2a",
+          "op": "cf"
+        },
+        {
+          "name": "BUFFER",
+          "physical": "2d8f",
+          "header": "1b33",
+          "xt": "1b3c",
+          "op": "cf"
+        },
+        {
+          "name": "LINELOAD",
+          "physical": "2daf",
+          "header": "1b53",
+          "xt": "1b5e",
+          "op": "cf"
+        },
+        {
+          "name": "CCALC",
+          "physical": "2dd7",
+          "header": "1b7b",
+          "xt": "1b83",
+          "op": "cf"
+        },
+        {
+          "name": "dbos",
+          "physical": "2de8",
+          "header": "1b8c",
+          "xt": "1b93",
+          "op": "cf"
+        },
+        {
+          "name": "ONE",
+          "physical": "2df4",
+          "header": "1b98",
+          "xt": "1b9e",
+          "op": "cf"
+        },
+        {
+          "name": "iabt",
+          "physical": "2e01",
+          "header": "1ba5",
+          "xt": "1bac",
+          "op": "cf"
+        },
+        {
+          "name": "eabt",
+          "physical": "2e16",
+          "header": "1bba",
+          "xt": "1bc1",
+          "op": "cf"
+        },
+        {
+          "name": "IF",
+          "physical": "2e2d",
+          "header": "1bd1",
+          "xt": "1bd6",
+          "op": "cf"
+        },
+        {
+          "name": "ELSE",
+          "physical": "2e45",
+          "header": "1be9",
+          "xt": "1bf0",
+          "op": "cf"
+        },
+        {
+          "name": "THEN",
+          "physical": "2e67",
+          "header": "1c0b",
+          "xt": "1c12",
+          "op": "cf"
+        },
+        {
+          "name": "BEGIN",
+          "physical": "2e77",
+          "header": "1c1b",
+          "xt": "1c23",
+          "op": "cf"
+        },
+        {
+          "name": "END",
+          "physical": "2e84",
+          "header": "1c28",
+          "xt": "1c2e",
+          "op": "cf"
+        },
+        {
+          "name": "cabt",
+          "physical": "2e95",
+          "header": "1c39",
+          "xt": "1c40",
+          "op": "cf"
+        },
+        {
+          "name": "CASE",
+          "physical": "2eac",
+          "header": "1c50",
+          "xt": "1c57",
+          "op": "cf"
+        },
+        {
+          "name": "HABORT",
+          "physical": "2ec6",
+          "header": "1c6a",
+          "xt": "1c73",
+          "op": "cf"
+        },
+        {
+          "name": "[",
+          "physical": "2ed6",
+          "header": "1c7a",
+          "xt": "1c7e",
+          "op": "cf"
+        },
+        {
+          "name": "]",
+          "physical": "2ee1",
+          "header": "1c85",
+          "xt": "1c89",
+          "op": "cf"
+        },
+        {
+          "name": "wabt",
+          "physical": "2eee",
+          "header": "1c92",
+          "xt": "1c99",
+          "op": "cf"
+        },
+        {
+          "name": "WHILE",
+          "physical": "2f06",
+          "header": "1caa",
+          "xt": "1cb2",
+          "op": "cf"
+        },
+        {
+          "name": "REPEAT",
+          "physical": "2f23",
+          "header": "1cc7",
+          "xt": "1cd0",
+          "op": "cf"
+        },
+        {
+          "name": "'",
+          "physical": "2f3d",
+          "header": "1ce1",
+          "xt": "1ce5",
+          "op": "cf"
+        },
+        {
+          "name": "FLD!",
+          "physical": "2f58",
+          "header": "1cfc",
+          "xt": "1d03",
+          "op": "cf"
+        },
+        {
+          "name": "nfld",
+          "physical": "2f66",
+          "header": "1d0a",
+          "xt": "1d11",
+          "op": "cf"
+        },
+        {
+          "name": "BASE@",
+          "physical": "2f78",
+          "header": "1d1c",
+          "xt": "1d24",
+          "op": "cf"
+        },
+        {
+          "name": "BASE!",
+          "physical": "2f87",
+          "header": "1d2b",
+          "xt": "1d33",
+          "op": "cf"
+        },
+        {
+          "name": "BELL",
+          "physical": "2f96",
+          "header": "1d3a",
+          "xt": "1d41",
+          "op": "cf"
+        },
+        {
+          "name": "PAGE",
+          "physical": "2fa5",
+          "header": "1d49",
+          "xt": "1d50",
+          "op": "cf"
+        },
+        {
+          "name": "SPACE",
+          "physical": "2fb4",
+          "header": "1d58",
+          "xt": "1d60",
+          "op": "cf"
+        },
+        {
+          "name": "SPACES",
+          "physical": "2fc4",
+          "header": "1d68",
+          "xt": "1d71",
+          "op": "cf"
+        },
+        {
+          "name": "BLKMOVE",
+          "physical": "2fe4",
+          "header": "1d88",
+          "xt": "1d92",
+          "op": "cf"
+        },
+        {
+          "name": "[COMPILE]",
+          "physical": "3032",
+          "header": "1dd6",
+          "xt": "1de2",
+          "op": "cf"
+        },
+        {
+          "name": "BLK",
+          "physical": "3053",
+          "header": "1df7",
+          "xt": "1dfd",
+          "op": "cd"
+        },
+        {
+          "name": "LINE",
+          "physical": "305e",
+          "header": "1e02",
+          "xt": "1e09",
+          "op": "cf"
+        },
+        {
+          "name": "\"BLK",
+          "physical": "3072",
+          "header": "1e16",
+          "xt": "1e1d",
+          "op": "cf"
+        },
+        {
+          "name": "LIST",
+          "physical": "3083",
+          "header": "1e27",
+          "xt": "1e2e",
+          "op": "cf"
+        },
+        {
+          "name": "DIR",
+          "physical": "30b6",
+          "header": "1e5a",
+          "xt": "1e60",
+          "op": "cf"
+        },
+        {
+          "name": "SHOW",
+          "physical": "30f0",
+          "header": "1e94",
+          "xt": "1e9b",
+          "op": "cf"
+        },
+        {
+          "name": "FILECOPY",
+          "physical": "3135",
+          "header": "1ed9",
+          "xt": "1ee4",
+          "op": "cf"
+        },
+        {
+          "name": "DISKCOPY",
+          "physical": "3166",
+          "header": "1f0a",
+          "xt": "1f15",
+          "op": "cf"
+        },
+        {
+          "name": "SYSCOPY",
+          "physical": "317a",
+          "header": "1f1e",
+          "xt": "1f28",
+          "op": "cf"
+        },
+        {
+          "name": "lnam",
+          "physical": "318e",
+          "header": "1f32",
+          "xt": "1f39",
+          "op": "cf"
+        },
+        {
+          "name": "HELP",
+          "physical": "31a9",
+          "header": "1f4d",
+          "xt": "1f54",
+          "op": "cf"
+        },
+        {
+          "name": "IFEND",
+          "physical": "320a",
+          "header": "1fae",
+          "xt": "1fb6",
+          "op": "cf"
+        },
+        {
+          "name": "OTHERWISE",
+          "physical": "3215",
+          "header": "1fb9",
+          "xt": "1fc5",
+          "op": "cf"
+        },
+        {
+          "name": "IFTRUE",
+          "physical": "323c",
+          "header": "1fe0",
+          "xt": "1fe9",
+          "op": "cf"
+        },
+        {
+          "name": "other",
+          "physical": "3272",
+          "header": "2016",
+          "xt": "201e",
+          "op": "cd"
+        },
+        {
+          "name": "there",
+          "physical": "327f",
+          "header": "2023",
+          "xt": "202b",
+          "op": "cd"
+        },
+        {
+          "name": "<there",
+          "physical": "328c",
+          "header": "2030",
+          "xt": "2039",
+          "op": "cf"
+        },
+        {
+          "name": "there>",
+          "physical": "32a2",
+          "header": "2046",
+          "xt": "204f",
+          "op": "cf"
+        },
+        {
+          "name": "htb",
+          "physical": "32b8",
+          "header": "205c",
+          "xt": "2062",
+          "op": "cd"
+        },
+        {
+          "name": "h.",
+          "physical": "32d3",
+          "header": "2077",
+          "xt": "207c",
+          "op": "cf"
+        },
+        {
+          "name": "H.",
+          "physical": "32fe",
+          "header": "20a2",
+          "xt": "20a7",
+          "op": "cf"
+        },
+        {
+          "name": "[[",
+          "physical": "330d",
+          "header": "20b1",
+          "xt": "20b6",
+          "op": "cf"
+        },
+        {
+          "name": "]]",
+          "physical": "331f",
+          "header": "20c3",
+          "xt": "20c8",
+          "op": "cf"
+        },
+        {
+          "name": "PRINTOUT",
+          "physical": "3343",
+          "header": "20e7",
+          "xt": "20f2",
+          "op": "cf"
+        },
+        {
+          "name": "WHERE",
+          "physical": "339b",
+          "header": "213f",
+          "xt": "2147",
+          "op": "cf"
+        },
+        {
+          "name": "<other",
+          "physical": "33e5",
+          "header": "2189",
+          "xt": "2192",
+          "op": "cf"
+        },
+        {
+          "name": "other>",
+          "physical": "33fb",
+          "header": "219f",
+          "xt": "21a8",
+          "op": "cf"
+        },
+        {
+          "name": "HEXLIST",
+          "physical": "3476",
+          "header": "221a",
+          "xt": "2224",
+          "op": "cf"
+        },
+        {
+          "name": "HEXSHOW",
+          "physical": "34ec",
+          "header": "2290",
+          "xt": "229a",
+          "op": "cf"
+        },
+        {
+          "name": "DUMP",
+          "physical": "34ff",
+          "header": "22a3",
+          "xt": "22aa",
+          "op": "cf"
+        },
+        {
+          "name": "bdump",
+          "physical": "352d",
+          "header": "22d1",
+          "xt": "22d9",
+          "op": "cf"
+        },
+        {
+          "name": ".svdl",
+          "physical": "3580",
+          "header": "2324",
+          "xt": "232c",
+          "op": "cf"
+        },
+        {
+          "name": "sysave",
+          "physical": "359f",
+          "header": "2343",
+          "xt": "234c",
+          "op": "cf"
+        },
+        {
+          "name": "SYSAVE",
+          "physical": "35eb",
+          "header": "238f",
+          "xt": "2398",
+          "op": "cf"
+        },
+        {
+          "name": "CURRENT",
+          "physical": "360f",
+          "header": "23b3",
+          "xt": "23bd",
+          "op": "cd"
+        },
+        {
+          "name": "CONTEXT",
+          "physical": "361e",
+          "header": "23c2",
+          "xt": "23cc",
+          "op": "cd"
+        },
+        {
+          "name": "]<D[",
+          "physical": "364a",
+          "header": "23ee",
+          "xt": "23f5",
+          "op": "cf"
+        },
+        {
+          "name": "<build",
+          "physical": "3662",
+          "header": "2406",
+          "xt": "240f",
+          "op": "cf"
+        },
+        {
+          "name": "build>",
+          "physical": "36b6",
+          "header": "245a",
+          "xt": "2463",
+          "op": "cf"
+        },
+        {
+          "name": "BUILD",
+          "physical": "36ce",
+          "header": "2472",
+          "xt": "247a",
+          "op": "cf"
+        },
+        {
+          "name": "VOCABULARY",
+          "physical": "36fa",
+          "header": "249e",
+          "xt": "24ab",
+          "op": "cf"
+        },
+        {
+          "name": "DEFINITIONS",
+          "physical": "373f",
+          "header": "24e3",
+          "xt": "24f1",
+          "op": "cf"
+        },
+        {
+          "name": "TABLE",
+          "physical": "3758",
+          "header": "24fc",
+          "xt": "2504",
+          "op": "cf"
+        },
+        {
+          "name": "BTABLE",
+          "physical": "3769",
+          "header": "250d",
+          "xt": "2516",
+          "op": "cf"
+        },
+        {
+          "name": "ARRAY",
+          "physical": "377b",
+          "header": "251f",
+          "xt": "2527",
+          "op": "cf"
+        },
+        {
+          "name": "BARRAY",
+          "physical": "378c",
+          "header": "2530",
+          "xt": "2539",
+          "op": "cf"
+        },
+        {
+          "name": "BVARIABLE",
+          "physical": "379e",
+          "header": "2542",
+          "xt": "254e",
+          "op": "cf"
+        },
+        {
+          "name": "BV=",
+          "physical": "37b3",
+          "header": "2557",
+          "xt": "255d",
+          "op": "cf"
+        },
+        {
+          "name": "VARIABLE",
+          "physical": "37c0",
+          "header": "2564",
+          "xt": "256f",
+          "op": "cf"
+        },
+        {
+          "name": "V=",
+          "physical": "37d4",
+          "header": "2578",
+          "xt": "257d",
+          "op": "cf"
+        },
+        {
+          "name": "CONSTANT",
+          "physical": "37e0",
+          "header": "2584",
+          "xt": "258f",
+          "op": "cf"
+        },
+        {
+          "name": "C=",
+          "physical": "37f4",
+          "header": "2598",
+          "xt": "259d",
+          "op": "cf"
+        },
+        {
+          "name": "A=",
+          "physical": "37fe",
+          "header": "25a2",
+          "xt": "25a7",
+          "op": "cf"
+        },
+        {
+          "name": "BA=",
+          "physical": "3808",
+          "header": "25ac",
+          "xt": "25b2",
+          "op": "cf"
+        },
+        {
+          "name": "R=",
+          "physical": "3813",
+          "header": "25b7",
+          "xt": "25bc",
+          "op": "cf"
+        },
+        {
+          "name": "RAMALLOT",
+          "physical": "3821",
+          "header": "25c5",
+          "xt": "25d0",
+          "op": "cf"
+        },
+        {
+          "name": "BR=",
+          "physical": "3831",
+          "header": "25d5",
+          "xt": "25db",
+          "op": "cf"
+        },
+        {
+          "name": "BRAMALLOT",
+          "physical": "3840",
+          "header": "25e4",
+          "xt": "25f0",
+          "op": "cf"
+        },
+        {
+          "name": "DATA",
+          "physical": "3851",
+          "header": "25f5",
+          "xt": "25fc",
+          "op": "cf"
+        },
+        {
+          "name": "IMMED",
+          "physical": "386a",
+          "header": "260e",
+          "xt": "2616",
+          "op": "cf"
+        },
+        {
+          "name": ":",
+          "physical": "3888",
+          "header": "262c",
+          "xt": "2630",
+          "op": "cf"
+        },
+        {
+          "name": "TERSE",
+          "physical": "3895",
+          "header": "2639",
+          "xt": "2641",
+          "op": "cd"
+        },
+        {
+          "name": ";",
+          "physical": "38ae",
+          "header": "2652",
+          "xt": "2656",
+          "op": "cf"
+        },
+        {
+          "name": "CODE",
+          "physical": "38b7",
+          "header": "265b",
+          "xt": "2662",
+          "op": "cf"
+        },
+        {
+          "name": "{",
+          "physical": "38c7",
+          "header": "266b",
+          "xt": "266f",
+          "op": "cf"
+        },
+        {
+          "name": "}",
+          "physical": "38da",
+          "header": "267e",
+          "xt": "2682",
+          "op": "cf"
+        },
+        {
+          "name": "WHERE",
+          "physical": "3908",
+          "header": "26ac",
+          "xt": "26b4",
+          "op": "cf"
+        },
+        {
+          "name": "CHAIN",
+          "physical": "3972",
+          "header": "2716",
+          "xt": "271e",
+          "op": "cf"
+        },
+        {
+          "name": "LEARN",
+          "physical": "39d5",
+          "header": "2779",
+          "xt": "2781",
+          "op": "cf"
+        },
+        {
+          "name": "FORGET",
+          "physical": "3a80",
+          "header": "2824",
+          "xt": "282d",
+          "op": "cf"
+        },
+        {
+          "name": "BASE?",
+          "physical": "3a96",
+          "header": "283a",
+          "xt": "2842",
+          "op": "cf"
+        },
+        {
+          "name": "MAP",
+          "physical": "3aa9",
+          "header": "284d",
+          "xt": "2853",
+          "op": "cf"
+        },
+        {
+          "name": "UNX",
+          "physical": "3ad3",
+          "header": "2877",
+          "xt": "287d",
+          "op": "cf"
+        },
+        {
+          "name": "ASM",
+          "physical": "3ae0",
+          "header": "2884",
+          "xt": "288a",
+          "op": "cd"
+        },
+        {
+          "name": "ASM",
+          "physical": "3af7",
+          "header": "289b",
+          "xt": "28a1",
+          "op": "cf"
+        },
+        {
+          "name": "CODE",
+          "physical": "3b06",
+          "header": "28aa",
+          "xt": "28b1",
+          "op": "cf"
+        },
+        {
+          "name": ".NOPS",
+          "physical": "3b18",
+          "header": "28bc",
+          "xt": "28c4",
+          "op": "cf"
+        },
+        {
+          "name": "SUBR",
+          "physical": "3b25",
+          "header": "28c9",
+          "xt": "28d0",
+          "op": "cf"
+        },
+        {
+          "name": "FORWARD",
+          "physical": "3b33",
+          "header": "28d7",
+          "xt": "28e1",
+          "op": "cf"
+        },
+        {
+          "name": "(",
+          "physical": "3b42",
+          "header": "28e6",
+          "xt": "28ea",
+          "op": "cf"
+        },
+        {
+          "name": "-DUP",
+          "physical": "3b4b",
+          "header": "28ef",
+          "xt": "28f6",
+          "op": "e1"
+        },
+        {
+          "name": "schk",
+          "physical": "3b5c",
+          "header": "2900",
+          "xt": "2907",
+          "op": "cd"
+        },
+        {
+          "name": "<STK",
+          "physical": "3b68",
+          "header": "290c",
+          "xt": "2913",
+          "op": "cf"
+        },
+        {
+          "name": "STK>",
+          "physical": "3b80",
+          "header": "2924",
+          "xt": "292b",
+          "op": "cf"
+        },
+        {
+          "name": "<STKH",
+          "physical": "3bbe",
+          "header": "2962",
+          "xt": "296a",
+          "op": "cf"
+        },
+        {
+          "name": "<STKD",
+          "physical": "3bcd",
+          "header": "2971",
+          "xt": "2979",
+          "op": "cf"
+        },
+        {
+          "name": ".cen",
+          "physical": "3bdc",
+          "header": "2980",
+          "xt": "2987",
+          "op": "e1"
+        },
+        {
+          "name": ".CEN",
+          "physical": "3bf8",
+          "header": "299c",
+          "xt": "29a3",
+          "op": "cf"
+        },
+        {
+          "name": ".fork.",
+          "physical": "3c0a",
+          "header": "29ae",
+          "xt": "29b7",
+          "op": "a"
+        },
+        {
+          "name": "<FORK",
+          "physical": "3c33",
+          "header": "29d7",
+          "xt": "29df",
+          "op": "cf"
+        },
+        {
+          "name": "FORK>",
+          "physical": "3c4a",
+          "header": "29ee",
+          "xt": "29f6",
+          "op": "cf"
+        },
+        {
+          "name": "offl",
+          "physical": "3c5b",
+          "header": "29ff",
+          "xt": "2a06",
+          "op": "cf"
+        },
+        {
+          "name": ".hou",
+          "physical": "3c76",
+          "header": "2a1a",
+          "xt": "2a21",
+          "op": "e1"
+        },
+        {
+          "name": ".HOU",
+          "physical": "3ca3",
+          "header": "2a47",
+          "xt": "2a4e",
+          "op": "cf"
+        },
+        {
+          "name": ".LIST",
+          "physical": "3cb5",
+          "header": "2a59",
+          "xt": "2a61",
+          "op": "cf"
+        },
+        {
+          "name": "EDIT",
+          "physical": "3cc2",
+          "header": "2a66",
+          "xt": "2a6d",
+          "op": "cd"
+        },
+        {
+          "name": ";S",
+          "physical": "3cda",
+          "header": "2a7e",
+          "xt": "2a83",
+          "op": "cf"
+        },
+        {
+          "name": "FLOAD",
+          "physical": "3cea",
+          "header": "2a8e",
+          "xt": "2a96",
+          "op": "cf"
+        },
+        {
+          "name": "SCR",
+          "physical": "3d11",
+          "header": "2ab5",
+          "xt": "2abb",
+          "op": "cf"
+        },
+        {
+          "name": "BLOCK",
+          "physical": "3d1e",
+          "header": "2ac2",
+          "xt": "2aca",
+          "op": "cf"
+        },
+        {
+          "name": "WHERE",
+          "physical": "3d2d",
+          "header": "2ad1",
+          "xt": "2ad9",
+          "op": "cf"
+        },
+        {
+          "name": "XC?",
+          "physical": "3d3e",
+          "header": "2ae2",
+          "xt": "2ae8",
+          "op": "cd"
+        },
+        {
+          "name": "EDIT",
+          "physical": "3d49",
+          "header": "2aed",
+          "xt": "2af4",
+          "op": "cf"
+        },
+        {
+          "name": "DED",
+          "physical": "3d57",
+          "header": "2afb",
+          "xt": "2b01",
+          "op": "cf"
+        },
+        {
+          "name": "NOFILES",
+          "physical": "3d64",
+          "header": "2b08",
+          "xt": "2b12",
+          "op": "cf"
+        },
+        {
+          "name": "SYSAVE",
+          "physical": "3d75",
+          "header": "2b19",
+          "xt": "2b22",
+          "op": "cf"
+        },
+        {
+          "name": "sflg",
+          "physical": "3da0",
+          "header": "2b44",
+          "xt": "2b4b",
+          "op": "cd"
+        },
+        {
+          "name": "bflg",
+          "physical": "3dac",
+          "header": "2b50",
+          "xt": "2b57",
+          "op": "cd"
+        },
+        {
+          "name": "scrlist",
+          "physical": "3db8",
+          "header": "2b5c",
+          "xt": "2b66",
+          "op": "cf"
+        },
+        {
+          "name": ".BLK#",
+          "physical": "3e04",
+          "header": "2ba8",
+          "xt": "2bb0",
+          "op": "cf"
+        },
+        {
+          "name": ".NBLK#",
+          "physical": "3e13",
+          "header": "2bb7",
+          "xt": "2bc0",
+          "op": "cf"
+        },
+        {
+          "name": ".SCR",
+          "physical": "3e23",
+          "header": "2bc7",
+          "xt": "2bce",
+          "op": "cf"
+        },
+        {
+          "name": ".NSCR",
+          "physical": "3e33",
+          "header": "2bd7",
+          "xt": "2bdf",
+          "op": "cf"
+        },
+        {
+          "name": "CONTINUED",
+          "physical": "3e44",
+          "header": "2be8",
+          "xt": "2bf4",
+          "op": "cf"
+        },
+        {
+          "name": "LOAD",
+          "physical": "3e59",
+          "header": "2bfd",
+          "xt": "2c04",
+          "op": "cf"
+        },
+        {
+          "name": "LINELOAD",
+          "physical": "3e71",
+          "header": "2c15",
+          "xt": "2c20",
+          "op": "cf"
+        },
+        {
+          "name": "-->",
+          "physical": "3e8f",
+          "header": "2c33",
+          "xt": "2c39",
+          "op": "cf"
+        },
+        {
+          "name": "FLOAD",
+          "physical": "3ea2",
+          "header": "2c46",
+          "xt": "2c4e",
+          "op": "cf"
+        },
+        {
+          "name": "<BUILDS",
+          "physical": "3eb9",
+          "header": "2c5d",
+          "xt": "2c67",
+          "op": "cf"
+        },
+        {
+          "name": "(DOES>)",
+          "physical": "3ed6",
+          "header": "2c7a",
+          "xt": "2c84",
+          "op": "cf"
+        },
+        {
+          "name": "DOES>",
+          "physical": "3ee9",
+          "header": "2c8d",
+          "xt": "2c95",
+          "op": "cf"
+        },
+        {
+          "name": "<<",
+          "physical": "3eff",
+          "header": "2ca3",
+          "xt": "2ca8",
+          "op": "cf"
+        },
+        {
+          "name": ">>",
+          "physical": "3f1b",
+          "header": "2cbf",
+          "xt": "2cc4",
+          "op": "cf"
+        },
+        {
+          "name": "EX",
+          "physical": "3f4d",
+          "header": "2cf1",
+          "xt": "2cf6",
+          "op": "cf"
+        },
+        {
+          "name": "ED",
+          "physical": "3f57",
+          "header": "2cfb",
+          "xt": "2d00",
+          "op": "cf"
+        },
+        {
+          "name": "B",
+          "physical": "3f63",
+          "header": "2d07",
+          "xt": "2d0b",
+          "op": "cf"
+        },
+        {
+          "name": "SDIR",
+          "physical": "3f6e",
+          "header": "2d12",
+          "xt": "2d19",
+          "op": "cf"
+        },
+        {
+          "name": "ADRIVE",
+          "physical": "3f7c",
+          "header": "2d20",
+          "xt": "2d29",
+          "op": "cf"
+        },
+        {
+          "name": "BDRIVE",
+          "physical": "3f8c",
+          "header": "2d30",
+          "xt": "2d39",
+          "op": "cf"
+        },
+        {
+          "name": "LED",
+          "physical": "3f9c",
+          "header": "2d40",
+          "xt": "2d46",
+          "op": "cf"
+        },
+        {
+          "name": "NED",
+          "physical": "3fab",
+          "header": "2d4f",
+          "xt": "2d55",
+          "op": "cf"
+        },
+        {
+          "name": "FED",
+          "physical": "3fba",
+          "header": "2d5e",
+          "xt": "2d64",
+          "op": "cf"
+        },
+        {
+          "name": "FCALC",
+          "physical": "3fc7",
+          "header": "2d6b",
+          "xt": "2d73",
+          "op": "cf"
+        },
+        {
+          "name": "fudge",
+          "physical": "3fe0",
+          "header": "2d84",
+          "xt": "2d8c",
+          "op": "cf"
+        },
+        {
+          "name": "REPLACE",
+          "physical": "3ff8",
+          "header": "2d9c",
+          "xt": "2da6",
+          "op": "cf"
+        },
+        {
+          "name": "FIX",
+          "physical": "400b",
+          "header": "2daf",
+          "xt": "2db5",
+          "op": "cf"
+        },
+        {
+          "name": "DEBUG",
+          "physical": "4060",
+          "header": "2e04",
+          "xt": "2e0c",
+          "op": "cd"
+        },
+        {
+          "name": "DEBUG",
+          "physical": "4079",
+          "header": "2e1d",
+          "xt": "2e25",
+          "op": "cf"
+        },
+        {
+          "name": "UNCOM",
+          "physical": "4088",
+          "header": "2e2c",
+          "xt": "2e34",
+          "op": "cf"
+        },
+        {
+          "name": "garbage",
+          "physical": "4097",
+          "header": "2e3b",
+          "xt": "2e45",
+          "op": "cd"
+        },
+        {
+          "name": "FSLD",
+          "physical": "4114",
+          "header": "2eb8",
+          "xt": "2ebf",
+          "op": "cf"
+        },
+        {
+          "name": "FSYSAVE",
+          "physical": "4122",
+          "header": "2ec6",
+          "xt": "2ed0",
+          "op": "cf"
+        },
+        {
+          "name": "REFSYSAVE",
+          "physical": "4133",
+          "header": "2ed7",
+          "xt": "2ee3",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 17,
+      "hi": 28,
+      "base": "fc00",
+      "count": 269,
+      "first": "comvir",
+      "last": "LABEL",
+      "records": [
+        {
+          "name": "comvir",
+          "physical": "4400",
+          "header": "4000",
+          "xt": "4009",
+          "op": "cd"
+        },
+        {
+          "name": "crflg",
+          "physical": "440e",
+          "header": "400e",
+          "xt": "4016",
+          "op": "cd"
+        },
+        {
+          "name": "pass#",
+          "physical": "441b",
+          "header": "401b",
+          "xt": "4023",
+          "op": "cd"
+        },
+        {
+          "name": "opsflg",
+          "physical": "4428",
+          "header": "4028",
+          "xt": "4031",
+          "op": "cd"
+        },
+        {
+          "name": "oldioff",
+          "physical": "4436",
+          "header": "4036",
+          "xt": "4040",
+          "op": "cd"
+        },
+        {
+          "name": "pos",
+          "physical": "4445",
+          "header": "4045",
+          "xt": "404b",
+          "op": "cd"
+        },
+        {
+          "name": "twid",
+          "physical": "4450",
+          "header": "4050",
+          "xt": "4057",
+          "op": "cd"
+        },
+        {
+          "name": "rst",
+          "physical": "445c",
+          "header": "405c",
+          "xt": "4062",
+          "op": "cf"
+        },
+        {
+          "name": "(",
+          "physical": "4475",
+          "header": "4075",
+          "xt": "4079",
+          "op": "cf"
+        },
+        {
+          "name": "pos+",
+          "physical": "44b9",
+          "header": "40b9",
+          "xt": "40c0",
+          "op": "cf"
+        },
+        {
+          "name": "ioffp",
+          "physical": "44d4",
+          "header": "40d4",
+          "xt": "40dc",
+          "op": "cf"
+        },
+        {
+          "name": "cr?",
+          "physical": "4535",
+          "header": "4135",
+          "xt": "413b",
+          "op": "cf"
+        },
+        {
+          "name": "p",
+          "physical": "4556",
+          "header": "4156",
+          "xt": "415a",
+          "op": "cf"
+        },
+        {
+          "name": "B,",
+          "physical": "457d",
+          "header": "417d",
+          "xt": "4182",
+          "op": "cf"
+        },
+        {
+          "name": ",",
+          "physical": "45d7",
+          "header": "41d7",
+          "xt": "41db",
+          "op": "cf"
+        },
+        {
+          "name": ",p",
+          "physical": "45e6",
+          "header": "41e6",
+          "xt": "41eb",
+          "op": "cf"
+        },
+        {
+          "name": "B,p",
+          "physical": "45f2",
+          "header": "41f2",
+          "xt": "41f8",
+          "op": "cf"
+        },
+        {
+          "name": ".OPS",
+          "physical": "45ff",
+          "header": "41ff",
+          "xt": "4206",
+          "op": "cf"
+        },
+        {
+          "name": ".NOPS",
+          "physical": "4611",
+          "header": "4211",
+          "xt": "4219",
+          "op": "cf"
+        },
+        {
+          "name": "bksp",
+          "physical": "4620",
+          "header": "4220",
+          "xt": "4227",
+          "op": "cf"
+        },
+        {
+          "name": "prnt",
+          "physical": "465a",
+          "header": "425a",
+          "xt": "4261",
+          "op": "cf"
+        },
+        {
+          "name": "3LB",
+          "physical": "46c6",
+          "header": "42c6",
+          "xt": "42cc",
+          "op": "e1"
+        },
+        {
+          "name": "RDI",
+          "physical": "46d3",
+          "header": "42d3",
+          "xt": "42d9",
+          "op": "cf"
+        },
+        {
+          "name": "RDIp",
+          "physical": "46e4",
+          "header": "42e4",
+          "xt": "42eb",
+          "op": "cf"
+        },
+        {
+          "name": "IMI",
+          "physical": "46f2",
+          "header": "42f2",
+          "xt": "42f8",
+          "op": "cf"
+        },
+        {
+          "name": "RSIp",
+          "physical": "46ff",
+          "header": "42ff",
+          "xt": "4306",
+          "op": "cf"
+        },
+        {
+          "name": "16Ip",
+          "physical": "470f",
+          "header": "430f",
+          "xt": "4316",
+          "op": "cf"
+        },
+        {
+          "name": "IMIp",
+          "physical": "471f",
+          "header": "431f",
+          "xt": "4326",
+          "op": "cf"
+        },
+        {
+          "name": "ost",
+          "physical": "472d",
+          "header": "432d",
+          "xt": "4333",
+          "op": "cd"
+        },
+        {
+          "name": "sclr",
+          "physical": "4738",
+          "header": "4338",
+          "xt": "433f",
+          "op": "cf"
+        },
+        {
+          "name": "e?",
+          "physical": "474e",
+          "header": "434e",
+          "xt": "4353",
+          "op": "cf"
+        },
+        {
+          "name": "e0?",
+          "physical": "4775",
+          "header": "4375",
+          "xt": "437b",
+          "op": "cf"
+        },
+        {
+          "name": "e2?",
+          "physical": "4788",
+          "header": "4388",
+          "xt": "438e",
+          "op": "cf"
+        },
+        {
+          "name": "op",
+          "physical": "479d",
+          "header": "439d",
+          "xt": "43a2",
+          "op": "cf"
+        },
+        {
+          "name": "A",
+          "physical": "47d5",
+          "header": "43d5",
+          "xt": "43d9",
+          "op": "cf"
+        },
+        {
+          "name": "B",
+          "physical": "47e1",
+          "header": "43e1",
+          "xt": "43e5",
+          "op": "cf"
+        },
+        {
+          "name": "C",
+          "physical": "47ee",
+          "header": "43ee",
+          "xt": "43f2",
+          "op": "cf"
+        },
+        {
+          "name": "D",
+          "physical": "47fb",
+          "header": "43fb",
+          "xt": "43ff",
+          "op": "cf"
+        },
+        {
+          "name": "E",
+          "physical": "4808",
+          "header": "4408",
+          "xt": "440c",
+          "op": "cf"
+        },
+        {
+          "name": "H",
+          "physical": "4815",
+          "header": "4415",
+          "xt": "4419",
+          "op": "cf"
+        },
+        {
+          "name": "L",
+          "physical": "4822",
+          "header": "4422",
+          "xt": "4426",
+          "op": "cf"
+        },
+        {
+          "name": "M",
+          "physical": "482f",
+          "header": "442f",
+          "xt": "4433",
+          "op": "cf"
+        },
+        {
+          "name": "X",
+          "physical": "483c",
+          "header": "443c",
+          "xt": "4440",
+          "op": "cf"
+        },
+        {
+          "name": "Y",
+          "physical": "4849",
+          "header": "4449",
+          "xt": "444d",
+          "op": "cf"
+        },
+        {
+          "name": "SP",
+          "physical": "4856",
+          "header": "4456",
+          "xt": "445b",
+          "op": "cf"
+        },
+        {
+          "name": "PSW",
+          "physical": "4864",
+          "header": "4464",
+          "xt": "446a",
+          "op": "cf"
+        },
+        {
+          "name": ".rt",
+          "physical": "4873",
+          "header": "4473",
+          "xt": "4479",
+          "op": "cd"
+        },
+        {
+          "name": ".tt",
+          "physical": "4896",
+          "header": "4496",
+          "xt": "449c",
+          "op": "cd"
+        },
+        {
+          "name": "gr",
+          "physical": "48b1",
+          "header": "44b1",
+          "xt": "44b6",
+          "op": "cf"
+        },
+        {
+          "name": "go1",
+          "physical": "48e9",
+          "header": "44e9",
+          "xt": "44ef",
+          "op": "cf"
+        },
+        {
+          "name": "go0",
+          "physical": "4906",
+          "header": "4506",
+          "xt": "450c",
+          "op": "cf"
+        },
+        {
+          "name": "0g",
+          "physical": "4927",
+          "header": "4527",
+          "xt": "452c",
+          "op": "cf"
+        },
+        {
+          "name": "1g",
+          "physical": "4933",
+          "header": "4533",
+          "xt": "4538",
+          "op": "cf"
+        },
+        {
+          "name": "2g",
+          "physical": "493f",
+          "header": "453f",
+          "xt": "4544",
+          "op": "cf"
+        },
+        {
+          "name": "3g",
+          "physical": "494c",
+          "header": "454c",
+          "xt": "4551",
+          "op": "cf"
+        },
+        {
+          "name": "4g",
+          "physical": "4959",
+          "header": "4559",
+          "xt": "455e",
+          "op": "cf"
+        },
+        {
+          "name": "5g",
+          "physical": "4966",
+          "header": "4566",
+          "xt": "456b",
+          "op": "cf"
+        },
+        {
+          "name": ">P",
+          "physical": "4973",
+          "header": "4573",
+          "xt": "4578",
+          "op": "cf"
+        },
+        {
+          "name": "P>",
+          "physical": "497d",
+          "header": "457d",
+          "xt": "4582",
+          "op": "cf"
+        },
+        {
+          "name": ">P>",
+          "physical": "4987",
+          "header": "4587",
+          "xt": "458d",
+          "op": "cf"
+        },
+        {
+          "name": "MOV,",
+          "physical": "4996",
+          "header": "4596",
+          "xt": "459d",
+          "op": "cf"
+        },
+        {
+          "name": "NOP,",
+          "physical": "49b5",
+          "header": "45b5",
+          "xt": "45bc",
+          "op": "cf"
+        },
+        {
+          "name": "HLT,",
+          "physical": "49c3",
+          "header": "45c3",
+          "xt": "45ca",
+          "op": "cf"
+        },
+        {
+          "name": "MVI,",
+          "physical": "49d2",
+          "header": "45d2",
+          "xt": "45d9",
+          "op": "cf"
+        },
+        {
+          "name": "LDAX,",
+          "physical": "49e5",
+          "header": "45e5",
+          "xt": "45ed",
+          "op": "cf"
+        },
+        {
+          "name": "STAX,",
+          "physical": "49f7",
+          "header": "45f7",
+          "xt": "45ff",
+          "op": "cf"
+        },
+        {
+          "name": "XCHG,",
+          "physical": "4a09",
+          "header": "4609",
+          "xt": "4611",
+          "op": "cf"
+        },
+        {
+          "name": "ADD,",
+          "physical": "4a19",
+          "header": "4619",
+          "xt": "4620",
+          "op": "cf"
+        },
+        {
+          "name": "ADI,",
+          "physical": "4a2a",
+          "header": "462a",
+          "xt": "4631",
+          "op": "cf"
+        },
+        {
+          "name": "ADC,",
+          "physical": "4a39",
+          "header": "4639",
+          "xt": "4640",
+          "op": "cf"
+        },
+        {
+          "name": "ACI,",
+          "physical": "4a4a",
+          "header": "464a",
+          "xt": "4651",
+          "op": "cf"
+        },
+        {
+          "name": "SUB,",
+          "physical": "4a59",
+          "header": "4659",
+          "xt": "4660",
+          "op": "cf"
+        },
+        {
+          "name": "SUI,",
+          "physical": "4a6a",
+          "header": "466a",
+          "xt": "4671",
+          "op": "cf"
+        },
+        {
+          "name": "SBB,",
+          "physical": "4a79",
+          "header": "4679",
+          "xt": "4680",
+          "op": "cf"
+        },
+        {
+          "name": "SCI,",
+          "physical": "4a8a",
+          "header": "468a",
+          "xt": "4691",
+          "op": "cf"
+        },
+        {
+          "name": "INR,",
+          "physical": "4a99",
+          "header": "4699",
+          "xt": "46a0",
+          "op": "cf"
+        },
+        {
+          "name": "DCR,",
+          "physical": "4aaa",
+          "header": "46aa",
+          "xt": "46b1",
+          "op": "cf"
+        },
+        {
+          "name": "INX,",
+          "physical": "4abb",
+          "header": "46bb",
+          "xt": "46c2",
+          "op": "cf"
+        },
+        {
+          "name": "DCX,",
+          "physical": "4acc",
+          "header": "46cc",
+          "xt": "46d3",
+          "op": "cf"
+        },
+        {
+          "name": "DAD,",
+          "physical": "4add",
+          "header": "46dd",
+          "xt": "46e4",
+          "op": "cf"
+        },
+        {
+          "name": "DAA,",
+          "physical": "4aee",
+          "header": "46ee",
+          "xt": "46f5",
+          "op": "cf"
+        },
+        {
+          "name": "ANA,",
+          "physical": "4afd",
+          "header": "46fd",
+          "xt": "4704",
+          "op": "cf"
+        },
+        {
+          "name": "ANI,",
+          "physical": "4b0e",
+          "header": "470e",
+          "xt": "4715",
+          "op": "cf"
+        },
+        {
+          "name": "XRA,",
+          "physical": "4b1d",
+          "header": "471d",
+          "xt": "4724",
+          "op": "cf"
+        },
+        {
+          "name": "XRI,",
+          "physical": "4b2e",
+          "header": "472e",
+          "xt": "4735",
+          "op": "cf"
+        },
+        {
+          "name": "ORA,",
+          "physical": "4b3d",
+          "header": "473d",
+          "xt": "4744",
+          "op": "cf"
+        },
+        {
+          "name": "ORI,",
+          "physical": "4b4e",
+          "header": "474e",
+          "xt": "4755",
+          "op": "cf"
+        },
+        {
+          "name": "CMP,",
+          "physical": "4b5d",
+          "header": "475d",
+          "xt": "4764",
+          "op": "cf"
+        },
+        {
+          "name": "CPI,",
+          "physical": "4b6e",
+          "header": "476e",
+          "xt": "4775",
+          "op": "cf"
+        },
+        {
+          "name": "RLC,",
+          "physical": "4b7d",
+          "header": "477d",
+          "xt": "4784",
+          "op": "cf"
+        },
+        {
+          "name": "RRC,",
+          "physical": "4b8c",
+          "header": "478c",
+          "xt": "4793",
+          "op": "cf"
+        },
+        {
+          "name": "RAL,",
+          "physical": "4b9b",
+          "header": "479b",
+          "xt": "47a2",
+          "op": "cf"
+        },
+        {
+          "name": "RAR,",
+          "physical": "4baa",
+          "header": "47aa",
+          "xt": "47b1",
+          "op": "cf"
+        },
+        {
+          "name": "CMA,",
+          "physical": "4bb9",
+          "header": "47b9",
+          "xt": "47c0",
+          "op": "cf"
+        },
+        {
+          "name": "CMC,",
+          "physical": "4bc8",
+          "header": "47c8",
+          "xt": "47cf",
+          "op": "cf"
+        },
+        {
+          "name": "STC,",
+          "physical": "4bd7",
+          "header": "47d7",
+          "xt": "47de",
+          "op": "cf"
+        },
+        {
+          "name": "LXI,",
+          "physical": "4be6",
+          "header": "47e6",
+          "xt": "47ed",
+          "op": "cf"
+        },
+        {
+          "name": "PCHL,",
+          "physical": "4bf8",
+          "header": "47f8",
+          "xt": "4800",
+          "op": "cf"
+        },
+        {
+          "name": "PUSH,",
+          "physical": "4c08",
+          "header": "4808",
+          "xt": "4810",
+          "op": "cf"
+        },
+        {
+          "name": "POP,",
+          "physical": "4c1a",
+          "header": "481a",
+          "xt": "4821",
+          "op": "cf"
+        },
+        {
+          "name": "XTHL,",
+          "physical": "4c2b",
+          "header": "482b",
+          "xt": "4833",
+          "op": "cf"
+        },
+        {
+          "name": "SPHL,",
+          "physical": "4c3b",
+          "header": "483b",
+          "xt": "4843",
+          "op": "cf"
+        },
+        {
+          "name": "IN,",
+          "physical": "4c4b",
+          "header": "484b",
+          "xt": "4851",
+          "op": "cf"
+        },
+        {
+          "name": "OUT,",
+          "physical": "4c59",
+          "header": "4859",
+          "xt": "4860",
+          "op": "cf"
+        },
+        {
+          "name": "EI,",
+          "physical": "4c68",
+          "header": "4868",
+          "xt": "486e",
+          "op": "cf"
+        },
+        {
+          "name": "DI,",
+          "physical": "4c76",
+          "header": "4876",
+          "xt": "487c",
+          "op": "cf"
+        },
+        {
+          "name": "RST,",
+          "physical": "4c84",
+          "header": "4884",
+          "xt": "488b",
+          "op": "cf"
+        },
+        {
+          "name": "LHLD,",
+          "physical": "4c93",
+          "header": "4893",
+          "xt": "489b",
+          "op": "cf"
+        },
+        {
+          "name": "SHLD,",
+          "physical": "4ca3",
+          "header": "48a3",
+          "xt": "48ab",
+          "op": "cf"
+        },
+        {
+          "name": "LDA,",
+          "physical": "4cb3",
+          "header": "48b3",
+          "xt": "48ba",
+          "op": "cf"
+        },
+        {
+          "name": "STA,",
+          "physical": "4cc2",
+          "header": "48c2",
+          "xt": "48c9",
+          "op": "cf"
+        },
+        {
+          "name": "JMP,",
+          "physical": "4cd1",
+          "header": "48d1",
+          "xt": "48d8",
+          "op": "cf"
+        },
+        {
+          "name": "JC,",
+          "physical": "4ce0",
+          "header": "48e0",
+          "xt": "48e6",
+          "op": "cf"
+        },
+        {
+          "name": "JNC,",
+          "physical": "4cee",
+          "header": "48ee",
+          "xt": "48f5",
+          "op": "cf"
+        },
+        {
+          "name": "JZ,",
+          "physical": "4cfd",
+          "header": "48fd",
+          "xt": "4903",
+          "op": "cf"
+        },
+        {
+          "name": "JNZ,",
+          "physical": "4d0b",
+          "header": "490b",
+          "xt": "4912",
+          "op": "cf"
+        },
+        {
+          "name": "JPE,",
+          "physical": "4d1a",
+          "header": "491a",
+          "xt": "4921",
+          "op": "cf"
+        },
+        {
+          "name": "JPO,",
+          "physical": "4d29",
+          "header": "4929",
+          "xt": "4930",
+          "op": "cf"
+        },
+        {
+          "name": "JM,",
+          "physical": "4d38",
+          "header": "4938",
+          "xt": "493e",
+          "op": "cf"
+        },
+        {
+          "name": "JP,",
+          "physical": "4d46",
+          "header": "4946",
+          "xt": "494c",
+          "op": "cf"
+        },
+        {
+          "name": "CALL,",
+          "physical": "4d54",
+          "header": "4954",
+          "xt": "495c",
+          "op": "cf"
+        },
+        {
+          "name": "CC,",
+          "physical": "4d64",
+          "header": "4964",
+          "xt": "496a",
+          "op": "cf"
+        },
+        {
+          "name": "CNC,",
+          "physical": "4d72",
+          "header": "4972",
+          "xt": "4979",
+          "op": "cf"
+        },
+        {
+          "name": "CZ,",
+          "physical": "4d81",
+          "header": "4981",
+          "xt": "4987",
+          "op": "cf"
+        },
+        {
+          "name": "CNZ,",
+          "physical": "4d8f",
+          "header": "498f",
+          "xt": "4996",
+          "op": "cf"
+        },
+        {
+          "name": "CPE,",
+          "physical": "4d9e",
+          "header": "499e",
+          "xt": "49a5",
+          "op": "cf"
+        },
+        {
+          "name": "CPO,",
+          "physical": "4dad",
+          "header": "49ad",
+          "xt": "49b4",
+          "op": "cf"
+        },
+        {
+          "name": "CM,",
+          "physical": "4dbc",
+          "header": "49bc",
+          "xt": "49c2",
+          "op": "cf"
+        },
+        {
+          "name": "CP,",
+          "physical": "4dca",
+          "header": "49ca",
+          "xt": "49d0",
+          "op": "cf"
+        },
+        {
+          "name": "RET,",
+          "physical": "4dd8",
+          "header": "49d8",
+          "xt": "49df",
+          "op": "cf"
+        },
+        {
+          "name": "RC,",
+          "physical": "4de7",
+          "header": "49e7",
+          "xt": "49ed",
+          "op": "cf"
+        },
+        {
+          "name": "RNC,",
+          "physical": "4df5",
+          "header": "49f5",
+          "xt": "49fc",
+          "op": "cf"
+        },
+        {
+          "name": "RZ,",
+          "physical": "4e04",
+          "header": "4a04",
+          "xt": "4a0a",
+          "op": "cf"
+        },
+        {
+          "name": "RNZ,",
+          "physical": "4e12",
+          "header": "4a12",
+          "xt": "4a19",
+          "op": "cf"
+        },
+        {
+          "name": "RPE,",
+          "physical": "4e21",
+          "header": "4a21",
+          "xt": "4a28",
+          "op": "cf"
+        },
+        {
+          "name": "RPO,",
+          "physical": "4e30",
+          "header": "4a30",
+          "xt": "4a37",
+          "op": "cf"
+        },
+        {
+          "name": "RM,",
+          "physical": "4e3f",
+          "header": "4a3f",
+          "xt": "4a45",
+          "op": "cf"
+        },
+        {
+          "name": "RP,",
+          "physical": "4e4d",
+          "header": "4a4d",
+          "xt": "4a53",
+          "op": "cf"
+        },
+        {
+          "name": "ZXY",
+          "physical": "4e5b",
+          "header": "4a5b",
+          "xt": "4a61",
+          "op": "cf"
+        },
+        {
+          "name": "LDX,",
+          "physical": "4e70",
+          "header": "4a70",
+          "xt": "4a77",
+          "op": "cf"
+        },
+        {
+          "name": "STX,",
+          "physical": "4e90",
+          "header": "4a90",
+          "xt": "4a97",
+          "op": "cf"
+        },
+        {
+          "name": "MVIX,",
+          "physical": "4eb4",
+          "header": "4ab4",
+          "xt": "4abc",
+          "op": "cf"
+        },
+        {
+          "name": "LXIX,",
+          "physical": "4ecc",
+          "header": "4acc",
+          "xt": "4ad4",
+          "op": "cf"
+        },
+        {
+          "name": "ADDX,",
+          "physical": "4ee0",
+          "header": "4ae0",
+          "xt": "4ae8",
+          "op": "cf"
+        },
+        {
+          "name": "INXX,",
+          "physical": "4ef6",
+          "header": "4af6",
+          "xt": "4afe",
+          "op": "cf"
+        },
+        {
+          "name": "DCXX,",
+          "physical": "4f0a",
+          "header": "4b0a",
+          "xt": "4b12",
+          "op": "cf"
+        },
+        {
+          "name": "RLCX,",
+          "physical": "4f1e",
+          "header": "4b1e",
+          "xt": "4b26",
+          "op": "cf"
+        },
+        {
+          "name": "RALX,",
+          "physical": "4f39",
+          "header": "4b39",
+          "xt": "4b41",
+          "op": "cf"
+        },
+        {
+          "name": "RRCX,",
+          "physical": "4f54",
+          "header": "4b54",
+          "xt": "4b5c",
+          "op": "cf"
+        },
+        {
+          "name": "RARX,",
+          "physical": "4f6f",
+          "header": "4b6f",
+          "xt": "4b77",
+          "op": "cf"
+        },
+        {
+          "name": "SLAX,",
+          "physical": "4f8a",
+          "header": "4b8a",
+          "xt": "4b92",
+          "op": "cf"
+        },
+        {
+          "name": "SRAX,",
+          "physical": "4fa5",
+          "header": "4ba5",
+          "xt": "4bad",
+          "op": "cf"
+        },
+        {
+          "name": "SRLX,",
+          "physical": "4fc0",
+          "header": "4bc0",
+          "xt": "4bc8",
+          "op": "cf"
+        },
+        {
+          "name": "PUSHX,",
+          "physical": "4fdb",
+          "header": "4bdb",
+          "xt": "4be4",
+          "op": "cf"
+        },
+        {
+          "name": "POPX,",
+          "physical": "4ff0",
+          "header": "4bf0",
+          "xt": "4bf8",
+          "op": "cf"
+        },
+        {
+          "name": "BITX,",
+          "physical": "5004",
+          "header": "4c04",
+          "xt": "4c0c",
+          "op": "cf"
+        },
+        {
+          "name": "SETX,",
+          "physical": "501d",
+          "header": "4c1d",
+          "xt": "4c25",
+          "op": "cf"
+        },
+        {
+          "name": "RESX,",
+          "physical": "5036",
+          "header": "4c36",
+          "xt": "4c3e",
+          "op": "cf"
+        },
+        {
+          "name": "DADX,",
+          "physical": "504f",
+          "header": "4c4f",
+          "xt": "4c57",
+          "op": "cf"
+        },
+        {
+          "name": "DADY,",
+          "physical": "5086",
+          "header": "4c86",
+          "xt": "4c8e",
+          "op": "cf"
+        },
+        {
+          "name": "ADCX,",
+          "physical": "50bd",
+          "header": "4cbd",
+          "xt": "4cc5",
+          "op": "cf"
+        },
+        {
+          "name": "SUBX,",
+          "physical": "50d3",
+          "header": "4cd3",
+          "xt": "4cdb",
+          "op": "cf"
+        },
+        {
+          "name": "SBBX,",
+          "physical": "50e9",
+          "header": "4ce9",
+          "xt": "4cf1",
+          "op": "cf"
+        },
+        {
+          "name": "ANAX,",
+          "physical": "50ff",
+          "header": "4cff",
+          "xt": "4d07",
+          "op": "cf"
+        },
+        {
+          "name": "ORAX,",
+          "physical": "5115",
+          "header": "4d15",
+          "xt": "4d1d",
+          "op": "cf"
+        },
+        {
+          "name": "XRAX,",
+          "physical": "512b",
+          "header": "4d2b",
+          "xt": "4d33",
+          "op": "cf"
+        },
+        {
+          "name": "CMPX,",
+          "physical": "5141",
+          "header": "4d41",
+          "xt": "4d49",
+          "op": "cf"
+        },
+        {
+          "name": "INRX,",
+          "physical": "5157",
+          "header": "4d57",
+          "xt": "4d5f",
+          "op": "cf"
+        },
+        {
+          "name": "DCRX,",
+          "physical": "516d",
+          "header": "4d6d",
+          "xt": "4d75",
+          "op": "cf"
+        },
+        {
+          "name": "LDAI,",
+          "physical": "5183",
+          "header": "4d83",
+          "xt": "4d8b",
+          "op": "cf"
+        },
+        {
+          "name": "LDAR,",
+          "physical": "5194",
+          "header": "4d94",
+          "xt": "4d9c",
+          "op": "cf"
+        },
+        {
+          "name": "STAI,",
+          "physical": "51a5",
+          "header": "4da5",
+          "xt": "4dad",
+          "op": "cf"
+        },
+        {
+          "name": "STAR,",
+          "physical": "51b6",
+          "header": "4db6",
+          "xt": "4dbe",
+          "op": "cf"
+        },
+        {
+          "name": "LBCD,",
+          "physical": "51c7",
+          "header": "4dc7",
+          "xt": "4dcf",
+          "op": "cf"
+        },
+        {
+          "name": "LDED,",
+          "physical": "51dc",
+          "header": "4ddc",
+          "xt": "4de4",
+          "op": "cf"
+        },
+        {
+          "name": "LSPD,",
+          "physical": "51f1",
+          "header": "4df1",
+          "xt": "4df9",
+          "op": "cf"
+        },
+        {
+          "name": "LIXD,",
+          "physical": "5206",
+          "header": "4e06",
+          "xt": "4e0e",
+          "op": "cf"
+        },
+        {
+          "name": "LIYD,",
+          "physical": "521b",
+          "header": "4e1b",
+          "xt": "4e23",
+          "op": "cf"
+        },
+        {
+          "name": "SBCD,",
+          "physical": "5230",
+          "header": "4e30",
+          "xt": "4e38",
+          "op": "cf"
+        },
+        {
+          "name": "SDED,",
+          "physical": "5245",
+          "header": "4e45",
+          "xt": "4e4d",
+          "op": "cf"
+        },
+        {
+          "name": "SSPD,",
+          "physical": "525a",
+          "header": "4e5a",
+          "xt": "4e62",
+          "op": "cf"
+        },
+        {
+          "name": "SIXD,",
+          "physical": "526f",
+          "header": "4e6f",
+          "xt": "4e77",
+          "op": "cf"
+        },
+        {
+          "name": "SIYD,",
+          "physical": "5284",
+          "header": "4e84",
+          "xt": "4e8c",
+          "op": "cf"
+        },
+        {
+          "name": "SPIX,",
+          "physical": "5299",
+          "header": "4e99",
+          "xt": "4ea1",
+          "op": "cf"
+        },
+        {
+          "name": "SPIY,",
+          "physical": "52aa",
+          "header": "4eaa",
+          "xt": "4eb2",
+          "op": "cf"
+        },
+        {
+          "name": "EXAF,",
+          "physical": "52bb",
+          "header": "4ebb",
+          "xt": "4ec3",
+          "op": "cf"
+        },
+        {
+          "name": "EXX,",
+          "physical": "52cb",
+          "header": "4ecb",
+          "xt": "4ed2",
+          "op": "cf"
+        },
+        {
+          "name": "XTIX,",
+          "physical": "52da",
+          "header": "4eda",
+          "xt": "4ee2",
+          "op": "cf"
+        },
+        {
+          "name": "XTIY,",
+          "physical": "52eb",
+          "header": "4eeb",
+          "xt": "4ef3",
+          "op": "cf"
+        },
+        {
+          "name": "LDI,",
+          "physical": "52fc",
+          "header": "4efc",
+          "xt": "4f03",
+          "op": "cf"
+        },
+        {
+          "name": "LDIR,",
+          "physical": "530c",
+          "header": "4f0c",
+          "xt": "4f14",
+          "op": "cf"
+        },
+        {
+          "name": "LDD,",
+          "physical": "531d",
+          "header": "4f1d",
+          "xt": "4f24",
+          "op": "cf"
+        },
+        {
+          "name": "LDDR,",
+          "physical": "532d",
+          "header": "4f2d",
+          "xt": "4f35",
+          "op": "cf"
+        },
+        {
+          "name": "CCI,",
+          "physical": "533e",
+          "header": "4f3e",
+          "xt": "4f45",
+          "op": "cf"
+        },
+        {
+          "name": "CCIR,",
+          "physical": "534e",
+          "header": "4f4e",
+          "xt": "4f56",
+          "op": "cf"
+        },
+        {
+          "name": "CCD,",
+          "physical": "535f",
+          "header": "4f5f",
+          "xt": "4f66",
+          "op": "cf"
+        },
+        {
+          "name": "CCDR,",
+          "physical": "536f",
+          "header": "4f6f",
+          "xt": "4f77",
+          "op": "cf"
+        },
+        {
+          "name": "NEG,",
+          "physical": "5380",
+          "header": "4f80",
+          "xt": "4f87",
+          "op": "cf"
+        },
+        {
+          "name": "IM0,",
+          "physical": "5390",
+          "header": "4f90",
+          "xt": "4f97",
+          "op": "cf"
+        },
+        {
+          "name": "IM1,",
+          "physical": "53a0",
+          "header": "4fa0",
+          "xt": "4fa7",
+          "op": "cf"
+        },
+        {
+          "name": "DADC,",
+          "physical": "53b0",
+          "header": "4fb0",
+          "xt": "4fb8",
+          "op": "cf"
+        },
+        {
+          "name": "DSBC,",
+          "physical": "53c7",
+          "header": "4fc7",
+          "xt": "4fcf",
+          "op": "cf"
+        },
+        {
+          "name": "RLCR,",
+          "physical": "53de",
+          "header": "4fde",
+          "xt": "4fe6",
+          "op": "cf"
+        },
+        {
+          "name": "RALR,",
+          "physical": "53f4",
+          "header": "4ff4",
+          "xt": "4ffc",
+          "op": "cf"
+        },
+        {
+          "name": "RRCR,",
+          "physical": "540b",
+          "header": "500b",
+          "xt": "5013",
+          "op": "cf"
+        },
+        {
+          "name": "RARR,",
+          "physical": "5422",
+          "header": "5022",
+          "xt": "502a",
+          "op": "cf"
+        },
+        {
+          "name": "SLAR,",
+          "physical": "5439",
+          "header": "5039",
+          "xt": "5041",
+          "op": "cf"
+        },
+        {
+          "name": "SRAR,",
+          "physical": "5450",
+          "header": "5050",
+          "xt": "5058",
+          "op": "cf"
+        },
+        {
+          "name": "SRLR,",
+          "physical": "5467",
+          "header": "5067",
+          "xt": "506f",
+          "op": "cf"
+        },
+        {
+          "name": "RLD,",
+          "physical": "547e",
+          "header": "507e",
+          "xt": "5085",
+          "op": "cf"
+        },
+        {
+          "name": "RRD,",
+          "physical": "548e",
+          "header": "508e",
+          "xt": "5095",
+          "op": "cf"
+        },
+        {
+          "name": "BIT,",
+          "physical": "549e",
+          "header": "509e",
+          "xt": "50a5",
+          "op": "cf"
+        },
+        {
+          "name": "SET,",
+          "physical": "54bc",
+          "header": "50bc",
+          "xt": "50c3",
+          "op": "cf"
+        },
+        {
+          "name": "RES,",
+          "physical": "54da",
+          "header": "50da",
+          "xt": "50e1",
+          "op": "cf"
+        },
+        {
+          "name": "PCIX,",
+          "physical": "54f8",
+          "header": "50f8",
+          "xt": "5100",
+          "op": "cf"
+        },
+        {
+          "name": "PCIY,",
+          "physical": "5509",
+          "header": "5109",
+          "xt": "5111",
+          "op": "cf"
+        },
+        {
+          "name": "RETI,",
+          "physical": "551a",
+          "header": "511a",
+          "xt": "5122",
+          "op": "cf"
+        },
+        {
+          "name": "RETN,",
+          "physical": "552b",
+          "header": "512b",
+          "xt": "5133",
+          "op": "cf"
+        },
+        {
+          "name": "IM2,",
+          "physical": "553c",
+          "header": "513c",
+          "xt": "5143",
+          "op": "cf"
+        },
+        {
+          "name": "INP,",
+          "physical": "554c",
+          "header": "514c",
+          "xt": "5153",
+          "op": "cf"
+        },
+        {
+          "name": "OUTP,",
+          "physical": "5562",
+          "header": "5162",
+          "xt": "516a",
+          "op": "cf"
+        },
+        {
+          "name": "INI,",
+          "physical": "5579",
+          "header": "5179",
+          "xt": "5180",
+          "op": "cf"
+        },
+        {
+          "name": "INIR,",
+          "physical": "5589",
+          "header": "5189",
+          "xt": "5191",
+          "op": "cf"
+        },
+        {
+          "name": "IND,",
+          "physical": "559a",
+          "header": "519a",
+          "xt": "51a1",
+          "op": "cf"
+        },
+        {
+          "name": "INDR,",
+          "physical": "55aa",
+          "header": "51aa",
+          "xt": "51b2",
+          "op": "cf"
+        },
+        {
+          "name": "OUTD,",
+          "physical": "55bb",
+          "header": "51bb",
+          "xt": "51c3",
+          "op": "cf"
+        },
+        {
+          "name": "OUTI,",
+          "physical": "55cc",
+          "header": "51cc",
+          "xt": "51d4",
+          "op": "cf"
+        },
+        {
+          "name": "OUTIR,",
+          "physical": "55dd",
+          "header": "51dd",
+          "xt": "51e6",
+          "op": "cf"
+        },
+        {
+          "name": "OUTDR,",
+          "physical": "55ef",
+          "header": "51ef",
+          "xt": "51f8",
+          "op": "cf"
+        },
+        {
+          "name": "rck",
+          "physical": "5601",
+          "header": "5201",
+          "xt": "5207",
+          "op": "cf"
+        },
+        {
+          "name": "RLJp",
+          "physical": "5640",
+          "header": "5240",
+          "xt": "5247",
+          "op": "cf"
+        },
+        {
+          "name": "JRNZ,",
+          "physical": "565a",
+          "header": "525a",
+          "xt": "5262",
+          "op": "cf"
+        },
+        {
+          "name": "JRZ,",
+          "physical": "566a",
+          "header": "526a",
+          "xt": "5271",
+          "op": "cf"
+        },
+        {
+          "name": "JRNC,",
+          "physical": "5679",
+          "header": "5279",
+          "xt": "5281",
+          "op": "cf"
+        },
+        {
+          "name": "JRC,",
+          "physical": "5689",
+          "header": "5289",
+          "xt": "5290",
+          "op": "cf"
+        },
+        {
+          "name": "JMPR,",
+          "physical": "5698",
+          "header": "5298",
+          "xt": "52a0",
+          "op": "cf"
+        },
+        {
+          "name": "DJNZ,",
+          "physical": "56a8",
+          "header": "52a8",
+          "xt": "52b0",
+          "op": "cf"
+        },
+        {
+          "name": "roa",
+          "physical": "56b8",
+          "header": "52b8",
+          "xt": "52be",
+          "op": "cd"
+        },
+        {
+          "name": ".ABS",
+          "physical": "56c3",
+          "header": "52c3",
+          "xt": "52ca",
+          "op": "cf"
+        },
+        {
+          "name": ".REL",
+          "physical": "56d1",
+          "header": "52d1",
+          "xt": "52d8",
+          "op": "cf"
+        },
+        {
+          "name": "fck",
+          "physical": "56df",
+          "header": "52df",
+          "xt": "52e5",
+          "op": "cf"
+        },
+        {
+          "name": "IF,",
+          "physical": "5709",
+          "header": "5309",
+          "xt": "530f",
+          "op": "cf"
+        },
+        {
+          "name": "te,",
+          "physical": "573e",
+          "header": "533e",
+          "xt": "5344",
+          "op": "cf"
+        },
+        {
+          "name": "THEN,",
+          "physical": "5754",
+          "header": "5354",
+          "xt": "535c",
+          "op": "cf"
+        },
+        {
+          "name": "ELSE,",
+          "physical": "5785",
+          "header": "5385",
+          "xt": "538d",
+          "op": "cf"
+        },
+        {
+          "name": "BEGIN,",
+          "physical": "57b8",
+          "header": "53b8",
+          "xt": "53c1",
+          "op": "cf"
+        },
+        {
+          "name": "WHILE,",
+          "physical": "57c8",
+          "header": "53c8",
+          "xt": "53d1",
+          "op": "cf"
+        },
+        {
+          "name": "END,",
+          "physical": "57d6",
+          "header": "53d6",
+          "xt": "53dd",
+          "op": "cf"
+        },
+        {
+          "name": "DO,",
+          "physical": "5802",
+          "header": "5402",
+          "xt": "5408",
+          "op": "cf"
+        },
+        {
+          "name": "LOOP,",
+          "physical": "5811",
+          "header": "5411",
+          "xt": "5419",
+          "op": "cf"
+        },
+        {
+          "name": "REPEAT,",
+          "physical": "581e",
+          "header": "541e",
+          "xt": "5428",
+          "op": "cf"
+        },
+        {
+          "name": "0=,",
+          "physical": "583f",
+          "header": "543f",
+          "xt": "5445",
+          "op": "cd"
+        },
+        {
+          "name": "0<>,",
+          "physical": "584a",
+          "header": "544a",
+          "xt": "5451",
+          "op": "cd"
+        },
+        {
+          "name": "=,",
+          "physical": "5856",
+          "header": "5456",
+          "xt": "545b",
+          "op": "cd"
+        },
+        {
+          "name": "<>,",
+          "physical": "5860",
+          "header": "5460",
+          "xt": "5466",
+          "op": "cd"
+        },
+        {
+          "name": "<,",
+          "physical": "586b",
+          "header": "546b",
+          "xt": "5470",
+          "op": "cd"
+        },
+        {
+          "name": ">=,",
+          "physical": "5875",
+          "header": "5475",
+          "xt": "547b",
+          "op": "cd"
+        },
+        {
+          "name": "CY,",
+          "physical": "5880",
+          "header": "5480",
+          "xt": "5486",
+          "op": "cd"
+        },
+        {
+          "name": "CY~,",
+          "physical": "588b",
+          "header": "548b",
+          "xt": "5492",
+          "op": "cd"
+        },
+        {
+          "name": "PE,",
+          "physical": "5897",
+          "header": "5497",
+          "xt": "549d",
+          "op": "cd"
+        },
+        {
+          "name": "PO,",
+          "physical": "58a2",
+          "header": "54a2",
+          "xt": "54a8",
+          "op": "cd"
+        },
+        {
+          "name": "V,",
+          "physical": "58ad",
+          "header": "54ad",
+          "xt": "54b2",
+          "op": "cd"
+        },
+        {
+          "name": "V~,",
+          "physical": "58b7",
+          "header": "54b7",
+          "xt": "54bd",
+          "op": "cd"
+        },
+        {
+          "name": "0<,",
+          "physical": "58c2",
+          "header": "54c2",
+          "xt": "54c8",
+          "op": "cd"
+        },
+        {
+          "name": "0>=,",
+          "physical": "58cd",
+          "header": "54cd",
+          "xt": "54d4",
+          "op": "cd"
+        },
+        {
+          "name": "NEXT",
+          "physical": "58d9",
+          "header": "54d9",
+          "xt": "54e0",
+          "op": "cf"
+        },
+        {
+          "name": "SUBR",
+          "physical": "58e5",
+          "header": "54e5",
+          "xt": "54ec",
+          "op": "cf"
+        },
+        {
+          "name": "FORWARD",
+          "physical": "5906",
+          "header": "5506",
+          "xt": "5510",
+          "op": "cf"
+        },
+        {
+          "name": "LABEL",
+          "physical": "5921",
+          "header": "5521",
+          "xt": "5529",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 36,
+      "hi": 42,
+      "base": "7000",
+      "count": 251,
+      "first": ".NEXT.",
+      "last": "INTERPRET",
+      "records": [
+        {
+          "name": ".NEXT.",
+          "physical": "9070",
+          "header": "70",
+          "xt": "79",
+          "op": "a"
+        },
+        {
+          "name": "const",
+          "physical": "9080",
+          "header": "80",
+          "xt": "88",
+          "op": "e1"
+        },
+        {
+          "name": "LIT",
+          "physical": "908f",
+          "header": "8f",
+          "xt": "95",
+          "op": "a"
+        },
+        {
+          "name": "BLIT",
+          "physical": "909e",
+          "header": "9e",
+          "xt": "a5",
+          "op": "a"
+        },
+        {
+          "name": "ALIT",
+          "physical": "90bb",
+          "header": "bb",
+          "xt": "c2",
+          "op": "e1"
+        },
+        {
+          "name": "ABLIT",
+          "physical": "90ce",
+          "header": "ce",
+          "xt": "d6",
+          "op": "e1"
+        },
+        {
+          "name": "0",
+          "physical": "90e0",
+          "header": "e0",
+          "xt": "e4",
+          "op": "21"
+        },
+        {
+          "name": "1",
+          "physical": "90ea",
+          "header": "ea",
+          "xt": "ee",
+          "op": "21"
+        },
+        {
+          "name": "DUP",
+          "physical": "90f4",
+          "header": "f4",
+          "xt": "fa",
+          "op": "e1"
+        },
+        {
+          "name": "2DUP",
+          "physical": "90ff",
+          "header": "ff",
+          "xt": "106",
+          "op": "e1"
+        },
+        {
+          "name": "DROP",
+          "physical": "910e",
+          "header": "10e",
+          "xt": "115",
+          "op": "e1"
+        },
+        {
+          "name": "R>",
+          "physical": "9118",
+          "header": "118",
+          "xt": "11d",
+          "op": "dd"
+        },
+        {
+          "name": ">R",
+          "physical": "912a",
+          "header": "12a",
+          "xt": "12f",
+          "op": "e1"
+        },
+        {
+          "name": "SWAP",
+          "physical": "913c",
+          "header": "13c",
+          "xt": "143",
+          "op": "e1"
+        },
+        {
+          "name": "2SWAP",
+          "physical": "9149",
+          "header": "149",
+          "xt": "151",
+          "op": "e1"
+        },
+        {
+          "name": "SP@",
+          "physical": "915f",
+          "header": "15f",
+          "xt": "165",
+          "op": "21"
+        },
+        {
+          "name": "@",
+          "physical": "916c",
+          "header": "16c",
+          "xt": "170",
+          "op": "e1"
+        },
+        {
+          "name": "B@",
+          "physical": "9177",
+          "header": "177",
+          "xt": "17c",
+          "op": "e1"
+        },
+        {
+          "name": "!",
+          "physical": "9183",
+          "header": "183",
+          "xt": "187",
+          "op": "e1"
+        },
+        {
+          "name": "B!",
+          "physical": "918e",
+          "header": "18e",
+          "xt": "193",
+          "op": "e1"
+        },
+        {
+          "name": "ZERO",
+          "physical": "9198",
+          "header": "198",
+          "xt": "19f",
+          "op": "e1"
+        },
+        {
+          "name": "+",
+          "physical": "91a7",
+          "header": "1a7",
+          "xt": "1ab",
+          "op": "d1"
+        },
+        {
+          "name": "-",
+          "physical": "91b1",
+          "header": "1b1",
+          "xt": "1b5",
+          "op": "d1"
+        },
+        {
+          "name": "MINUS",
+          "physical": "91bd",
+          "header": "1bd",
+          "xt": "1c5",
+          "op": "d1"
+        },
+        {
+          "name": "COM",
+          "physical": "91cc",
+          "header": "1cc",
+          "xt": "1d2",
+          "op": "d1"
+        },
+        {
+          "name": "1-",
+          "physical": "91d7",
+          "header": "1d7",
+          "xt": "1dc",
+          "op": "e1"
+        },
+        {
+          "name": "1+",
+          "physical": "91e1",
+          "header": "1e1",
+          "xt": "1e6",
+          "op": "e1"
+        },
+        {
+          "name": "2+",
+          "physical": "91eb",
+          "header": "1eb",
+          "xt": "1f0",
+          "op": "e1"
+        },
+        {
+          "name": "2-",
+          "physical": "91f6",
+          "header": "1f6",
+          "xt": "1fb",
+          "op": "e1"
+        },
+        {
+          "name": "2*",
+          "physical": "9201",
+          "header": "201",
+          "xt": "206",
+          "op": "e1"
+        },
+        {
+          "name": "2/",
+          "physical": "920b",
+          "header": "20b",
+          "xt": "210",
+          "op": "e1"
+        },
+        {
+          "name": "ABS",
+          "physical": "9218",
+          "header": "218",
+          "xt": "21e",
+          "op": "e1"
+        },
+        {
+          "name": "=",
+          "physical": "922e",
+          "header": "22e",
+          "xt": "232",
+          "op": "d1"
+        },
+        {
+          "name": "<>",
+          "physical": "9241",
+          "header": "241",
+          "xt": "246",
+          "op": "d1"
+        },
+        {
+          "name": "U<",
+          "physical": "9255",
+          "header": "255",
+          "xt": "25a",
+          "op": "d1"
+        },
+        {
+          "name": "U>=",
+          "physical": "9269",
+          "header": "269",
+          "xt": "26f",
+          "op": "d1"
+        },
+        {
+          "name": "<",
+          "physical": "927e",
+          "header": "27e",
+          "xt": "282",
+          "op": "d1"
+        },
+        {
+          "name": ">=",
+          "physical": "9296",
+          "header": "296",
+          "xt": "29b",
+          "op": "d1"
+        },
+        {
+          "name": "U>",
+          "physical": "92af",
+          "header": "2af",
+          "xt": "2b4",
+          "op": "e1"
+        },
+        {
+          "name": "U<=",
+          "physical": "92b9",
+          "header": "2b9",
+          "xt": "2bf",
+          "op": "e1"
+        },
+        {
+          "name": ">",
+          "physical": "92c4",
+          "header": "2c4",
+          "xt": "2c8",
+          "op": "e1"
+        },
+        {
+          "name": "<=",
+          "physical": "92cd",
+          "header": "2cd",
+          "xt": "2d2",
+          "op": "e1"
+        },
+        {
+          "name": "0=",
+          "physical": "92d7",
+          "header": "2d7",
+          "xt": "2dc",
+          "op": "11"
+        },
+        {
+          "name": "0<>",
+          "physical": "92e2",
+          "header": "2e2",
+          "xt": "2e8",
+          "op": "11"
+        },
+        {
+          "name": "0<",
+          "physical": "92ee",
+          "header": "2ee",
+          "xt": "2f3",
+          "op": "11"
+        },
+        {
+          "name": "0>=",
+          "physical": "92f9",
+          "header": "2f9",
+          "xt": "2ff",
+          "op": "11"
+        },
+        {
+          "name": "0>",
+          "physical": "9305",
+          "header": "305",
+          "xt": "30a",
+          "op": "21"
+        },
+        {
+          "name": "0<=",
+          "physical": "9310",
+          "header": "310",
+          "xt": "316",
+          "op": "21"
+        },
+        {
+          "name": "NOT",
+          "physical": "931c",
+          "header": "31c",
+          "xt": "322",
+          "op": "c3"
+        },
+        {
+          "name": "SKIP",
+          "physical": "9325",
+          "header": "325",
+          "xt": "32c",
+          "op": "3"
+        },
+        {
+          "name": "XDI",
+          "physical": "9330",
+          "header": "330",
+          "xt": "336",
+          "op": "f3"
+        },
+        {
+          "name": "AND",
+          "physical": "933c",
+          "header": "33c",
+          "xt": "342",
+          "op": "d1"
+        },
+        {
+          "name": "OR",
+          "physical": "934d",
+          "header": "34d",
+          "xt": "352",
+          "op": "d1"
+        },
+        {
+          "name": "XOR",
+          "physical": "935d",
+          "header": "35d",
+          "xt": "363",
+          "op": "d1"
+        },
+        {
+          "name": "BMOVE",
+          "physical": "936e",
+          "header": "36e",
+          "xt": "376",
+          "op": "d9"
+        },
+        {
+          "name": "DO",
+          "physical": "9384",
+          "header": "384",
+          "xt": "389",
+          "op": "11"
+        },
+        {
+          "name": "LOOP",
+          "physical": "93a4",
+          "header": "3a4",
+          "xt": "3ab",
+          "op": "dd"
+        },
+        {
+          "name": "I",
+          "physical": "93d9",
+          "header": "3d9",
+          "xt": "3dd",
+          "op": "dd"
+        },
+        {
+          "name": "J",
+          "physical": "93e6",
+          "header": "3e6",
+          "xt": "3ea",
+          "op": "dd"
+        },
+        {
+          "name": "K",
+          "physical": "93f3",
+          "header": "3f3",
+          "xt": "3f7",
+          "op": "dd"
+        },
+        {
+          "name": "I+",
+          "physical": "9400",
+          "header": "400",
+          "xt": "405",
+          "op": "dd"
+        },
+        {
+          "name": "OVER",
+          "physical": "9410",
+          "header": "410",
+          "xt": "417",
+          "op": "e1"
+        },
+        {
+          "name": "+!",
+          "physical": "941e",
+          "header": "41e",
+          "xt": "423",
+          "op": "e1"
+        },
+        {
+          "name": "1+!",
+          "physical": "942e",
+          "header": "42e",
+          "xt": "434",
+          "op": "11"
+        },
+        {
+          "name": "1-!",
+          "physical": "943b",
+          "header": "43b",
+          "xt": "441",
+          "op": "11"
+        },
+        {
+          "name": "SWAB",
+          "physical": "9448",
+          "header": "448",
+          "xt": "44f",
+          "op": "e1"
+        },
+        {
+          "name": "OUTP",
+          "physical": "9456",
+          "header": "456",
+          "xt": "45d",
+          "op": "d9"
+        },
+        {
+          "name": "INP",
+          "physical": "9465",
+          "header": "465",
+          "xt": "46b",
+          "op": "d9"
+        },
+        {
+          "name": "ROT",
+          "physical": "9475",
+          "header": "475",
+          "xt": "47b",
+          "op": "d1"
+        },
+        {
+          "name": "PICK",
+          "physical": "9482",
+          "header": "482",
+          "xt": "489",
+          "op": "e1"
+        },
+        {
+          "name": "2DROP",
+          "physical": "9493",
+          "header": "493",
+          "xt": "49b",
+          "op": "e1"
+        },
+        {
+          "name": "*",
+          "physical": "949f",
+          "header": "49f",
+          "xt": "4a3",
+          "op": "d9"
+        },
+        {
+          "name": "/MOD",
+          "physical": "94c1",
+          "header": "4c1",
+          "xt": "4c8",
+          "op": "d9"
+        },
+        {
+          "name": "+LOOP",
+          "physical": "952a",
+          "header": "52a",
+          "xt": "532",
+          "op": "e1"
+        },
+        {
+          "name": ".JUMP.",
+          "physical": "957d",
+          "header": "57d",
+          "xt": "586",
+          "op": "a"
+        },
+        {
+          "name": ".JZERO.",
+          "physical": "958e",
+          "header": "58e",
+          "xt": "598",
+          "op": "e1"
+        },
+        {
+          "name": "LEAVE",
+          "physical": "95a5",
+          "header": "5a5",
+          "xt": "5ad",
+          "op": "dd"
+        },
+        {
+          "name": "+B!",
+          "physical": "95bb",
+          "header": "5bb",
+          "xt": "5c1",
+          "op": "e1"
+        },
+        {
+          "name": "1+B!",
+          "physical": "95c8",
+          "header": "5c8",
+          "xt": "5cf",
+          "op": "1e"
+        },
+        {
+          "name": "1-B!",
+          "physical": "95d5",
+          "header": "5d5",
+          "xt": "5dc",
+          "op": "1e"
+        },
+        {
+          "name": "MAX",
+          "physical": "95e2",
+          "header": "5e2",
+          "xt": "5e8",
+          "op": "cf"
+        },
+        {
+          "name": "MOVE",
+          "physical": "95f7",
+          "header": "5f7",
+          "xt": "5fe",
+          "op": "cf"
+        },
+        {
+          "name": "MIN",
+          "physical": "9605",
+          "header": "605",
+          "xt": "60b",
+          "op": "cf"
+        },
+        {
+          "name": "NAND",
+          "physical": "961a",
+          "header": "61a",
+          "xt": "621",
+          "op": "cf"
+        },
+        {
+          "name": "NOR",
+          "physical": "9628",
+          "header": "628",
+          "xt": "62e",
+          "op": "cf"
+        },
+        {
+          "name": "MOD",
+          "physical": "9635",
+          "header": "635",
+          "xt": "63b",
+          "op": "cf"
+        },
+        {
+          "name": "/",
+          "physical": "9642",
+          "header": "642",
+          "xt": "646",
+          "op": "cf"
+        },
+        {
+          "name": ".case.",
+          "physical": "964f",
+          "header": "64f",
+          "xt": "658",
+          "op": "e1"
+        },
+        {
+          "name": "SB!",
+          "physical": "966d",
+          "header": "66d",
+          "xt": "673",
+          "op": "d1"
+        },
+        {
+          "name": "BONE",
+          "physical": "9678",
+          "header": "678",
+          "xt": "67f",
+          "op": "e1"
+        },
+        {
+          "name": "BZERO",
+          "physical": "9684",
+          "header": "684",
+          "xt": "68c",
+          "op": "e1"
+        },
+        {
+          "name": "S!",
+          "physical": "9691",
+          "header": "691",
+          "xt": "696",
+          "op": "d1"
+        },
+        {
+          "name": "-!",
+          "physical": "969b",
+          "header": "69b",
+          "xt": "6a0",
+          "op": "cf"
+        },
+        {
+          "name": "BUFFER2",
+          "physical": "96ab",
+          "header": "6ab",
+          "xt": "6b5",
+          "op": "cd"
+        },
+        {
+          "name": "BUFFER1",
+          "physical": "96ba",
+          "header": "6ba",
+          "xt": "6c4",
+          "op": "cd"
+        },
+        {
+          "name": "rs-b",
+          "physical": "96c9",
+          "header": "6c9",
+          "xt": "6d0",
+          "op": "cd"
+        },
+        {
+          "name": "s-b",
+          "physical": "96d5",
+          "header": "6d5",
+          "xt": "6db",
+          "op": "cd"
+        },
+        {
+          "name": "DP",
+          "physical": "96e0",
+          "header": "6e0",
+          "xt": "6e5",
+          "op": "cd"
+        },
+        {
+          "name": "VPTR",
+          "physical": "96ea",
+          "header": "6ea",
+          "xt": "6f1",
+          "op": "cd"
+        },
+        {
+          "name": "BASE",
+          "physical": "96f6",
+          "header": "6f6",
+          "xt": "6fd",
+          "op": "cd"
+        },
+        {
+          "name": "LAST",
+          "physical": "9702",
+          "header": "702",
+          "xt": "709",
+          "op": "cd"
+        },
+        {
+          "name": "STATE",
+          "physical": "970e",
+          "header": "70e",
+          "xt": "716",
+          "op": "cd"
+        },
+        {
+          "name": "SCR",
+          "physical": "971b",
+          "header": "71b",
+          "xt": "721",
+          "op": "cd"
+        },
+        {
+          "name": "IOFF",
+          "physical": "9726",
+          "header": "726",
+          "xt": "72d",
+          "op": "cd"
+        },
+        {
+          "name": "E.O",
+          "physical": "9732",
+          "header": "732",
+          "xt": "738",
+          "op": "cd"
+        },
+        {
+          "name": "E.B",
+          "physical": "973d",
+          "header": "73d",
+          "xt": "743",
+          "op": "cd"
+        },
+        {
+          "name": "EMPTY",
+          "physical": "9748",
+          "header": "748",
+          "xt": "750",
+          "op": "cd"
+        },
+        {
+          "name": "BPTR",
+          "physical": "9755",
+          "header": "755",
+          "xt": "75c",
+          "op": "cd"
+        },
+        {
+          "name": "prev",
+          "physical": "9761",
+          "header": "761",
+          "xt": "768",
+          "op": "cd"
+        },
+        {
+          "name": "FLD",
+          "physical": "976d",
+          "header": "76d",
+          "xt": "773",
+          "op": "cd"
+        },
+        {
+          "name": "DELIM",
+          "physical": "9778",
+          "header": "778",
+          "xt": "780",
+          "op": "cd"
+        },
+        {
+          "name": "BYE",
+          "physical": "9785",
+          "header": "785",
+          "xt": "78b",
+          "op": "af"
+        },
+        {
+          "name": "MON",
+          "physical": "9797",
+          "header": "797",
+          "xt": "79d",
+          "op": "af"
+        },
+        {
+          "name": "PROT",
+          "physical": "97ac",
+          "header": "7ac",
+          "xt": "7b3",
+          "op": "cf"
+        },
+        {
+          "name": "UNPROT",
+          "physical": "97be",
+          "header": "7be",
+          "xt": "7c7",
+          "op": "cf"
+        },
+        {
+          "name": "U!",
+          "physical": "97d2",
+          "header": "7d2",
+          "xt": "7d7",
+          "op": "cf"
+        },
+        {
+          "name": "UB!",
+          "physical": "97e0",
+          "header": "7e0",
+          "xt": "7e6",
+          "op": "cf"
+        },
+        {
+          "name": "abp",
+          "physical": "97ef",
+          "header": "7ef",
+          "xt": "7f5",
+          "op": "cd"
+        },
+        {
+          "name": "okabp",
+          "physical": "97fa",
+          "header": "7fa",
+          "xt": "802",
+          "op": "cd"
+        },
+        {
+          "name": "err?",
+          "physical": "9807",
+          "header": "807",
+          "xt": "80e",
+          "op": "cd"
+        },
+        {
+          "name": "ABORT",
+          "physical": "9813",
+          "header": "813",
+          "xt": "81b",
+          "op": "2a"
+        },
+        {
+          "name": "OKABORT",
+          "physical": "981f",
+          "header": "81f",
+          "xt": "829",
+          "op": "2a"
+        },
+        {
+          "name": "EXECUTE",
+          "physical": "982d",
+          "header": "82d",
+          "xt": "837",
+          "op": "c9"
+        },
+        {
+          "name": "SP@",
+          "physical": "9838",
+          "header": "838",
+          "xt": "83e",
+          "op": "21"
+        },
+        {
+          "name": "RP@",
+          "physical": "9845",
+          "header": "845",
+          "xt": "84b",
+          "op": "dd"
+        },
+        {
+          "name": "d-f-abptr",
+          "physical": "984f",
+          "header": "84f",
+          "xt": "85b",
+          "op": "cd"
+        },
+        {
+          "name": "s-b-ptr",
+          "physical": "9860",
+          "header": "860",
+          "xt": "86a",
+          "op": "cd"
+        },
+        {
+          "name": "s-e-abptr",
+          "physical": "986f",
+          "header": "86f",
+          "xt": "87b",
+          "op": "cd"
+        },
+        {
+          "name": "e-s-c",
+          "physical": "9880",
+          "header": "880",
+          "xt": "888",
+          "op": "21"
+        },
+        {
+          "name": "<e-s-c",
+          "physical": "989b",
+          "header": "89b",
+          "xt": "8a4",
+          "op": "21"
+        },
+        {
+          "name": "rs-b-ptr",
+          "physical": "98b7",
+          "header": "8b7",
+          "xt": "8c2",
+          "op": "cd"
+        },
+        {
+          "name": "all-checks",
+          "physical": "990b",
+          "header": "90b",
+          "xt": "918",
+          "op": "cd"
+        },
+        {
+          "name": "RET-CHECKS",
+          "physical": "991e",
+          "header": "91e",
+          "xt": "92b",
+          "op": "cd"
+        },
+        {
+          "name": "HERE",
+          "physical": "9930",
+          "header": "930",
+          "xt": "937",
+          "op": "2a"
+        },
+        {
+          "name": "DP+!",
+          "physical": "993d",
+          "header": "93d",
+          "xt": "944",
+          "op": "cf"
+        },
+        {
+          "name": "B,",
+          "physical": "994b",
+          "header": "94b",
+          "xt": "950",
+          "op": "cf"
+        },
+        {
+          "name": ",",
+          "physical": "9978",
+          "header": "978",
+          "xt": "97c",
+          "op": "cf"
+        },
+        {
+          "name": "smark",
+          "physical": "9989",
+          "header": "989",
+          "xt": "991",
+          "op": "cd"
+        },
+        {
+          "name": "<FRAME",
+          "physical": "99a5",
+          "header": "9a5",
+          "xt": "9ae",
+          "op": "d1"
+        },
+        {
+          "name": "0<FRAME",
+          "physical": "99ba",
+          "header": "9ba",
+          "xt": "9c4",
+          "op": "2a"
+        },
+        {
+          "name": "1<FRAME",
+          "physical": "99ce",
+          "header": "9ce",
+          "xt": "9d8",
+          "op": "11"
+        },
+        {
+          "name": "2<FRAME",
+          "physical": "99dd",
+          "header": "9dd",
+          "xt": "9e7",
+          "op": "11"
+        },
+        {
+          "name": "3<FRAME",
+          "physical": "99ec",
+          "header": "9ec",
+          "xt": "9f6",
+          "op": "11"
+        },
+        {
+          "name": "FRAME>",
+          "physical": "9a08",
+          "header": "a08",
+          "xt": "a11",
+          "op": "d1"
+        },
+        {
+          "name": "0FRAME>",
+          "physical": "9a16",
+          "header": "a16",
+          "xt": "a20",
+          "op": "11"
+        },
+        {
+          "name": "1FRAME>",
+          "physical": "9a25",
+          "header": "a25",
+          "xt": "a2f",
+          "op": "11"
+        },
+        {
+          "name": "2FRAME>",
+          "physical": "9a34",
+          "header": "a34",
+          "xt": "a3e",
+          "op": "11"
+        },
+        {
+          "name": "3FRAME>",
+          "physical": "9a43",
+          "header": "a43",
+          "xt": "a4d",
+          "op": "11"
+        },
+        {
+          "name": "PARAM",
+          "physical": "9a59",
+          "header": "a59",
+          "xt": "a61",
+          "op": "d1"
+        },
+        {
+          "name": "3PARAM",
+          "physical": "9a66",
+          "header": "a66",
+          "xt": "a6f",
+          "op": "11"
+        },
+        {
+          "name": "1LOCAL",
+          "physical": "9a74",
+          "header": "a74",
+          "xt": "a7d",
+          "op": "11"
+        },
+        {
+          "name": "2LOCAL",
+          "physical": "9a82",
+          "header": "a82",
+          "xt": "a8b",
+          "op": "11"
+        },
+        {
+          "name": "3LOCAL",
+          "physical": "9a90",
+          "header": "a90",
+          "xt": "a99",
+          "op": "11"
+        },
+        {
+          "name": "1PARAM",
+          "physical": "9a9e",
+          "header": "a9e",
+          "xt": "aa7",
+          "op": "11"
+        },
+        {
+          "name": "2PARAM",
+          "physical": "9aad",
+          "header": "aad",
+          "xt": "ab6",
+          "op": "11"
+        },
+        {
+          "name": "PARAM@",
+          "physical": "9ac6",
+          "header": "ac6",
+          "xt": "acf",
+          "op": "d1"
+        },
+        {
+          "name": "3PARAM@",
+          "physical": "9ad4",
+          "header": "ad4",
+          "xt": "ade",
+          "op": "11"
+        },
+        {
+          "name": "1LOCAL@",
+          "physical": "9ae3",
+          "header": "ae3",
+          "xt": "aed",
+          "op": "11"
+        },
+        {
+          "name": "2LOCAL@",
+          "physical": "9af2",
+          "header": "af2",
+          "xt": "afc",
+          "op": "11"
+        },
+        {
+          "name": "3LOCAL@",
+          "physical": "9b01",
+          "header": "b01",
+          "xt": "b0b",
+          "op": "11"
+        },
+        {
+          "name": "1PARAM@",
+          "physical": "9b10",
+          "header": "b10",
+          "xt": "b1a",
+          "op": "11"
+        },
+        {
+          "name": "2PARAM@",
+          "physical": "9b20",
+          "header": "b20",
+          "xt": "b2a",
+          "op": "11"
+        },
+        {
+          "name": "SPACES?",
+          "physical": "9b30",
+          "header": "b30",
+          "xt": "b3a",
+          "op": "d9"
+        },
+        {
+          "name": "BIT-CALC",
+          "physical": "9b5c",
+          "header": "b5c",
+          "xt": "b67",
+          "op": "d1"
+        },
+        {
+          "name": "BIT@",
+          "physical": "9b89",
+          "header": "b89",
+          "xt": "b90",
+          "op": "cf"
+        },
+        {
+          "name": "BIT!",
+          "physical": "9b99",
+          "header": "b99",
+          "xt": "ba0",
+          "op": "cf"
+        },
+        {
+          "name": "<-L",
+          "physical": "9bbf",
+          "header": "bbf",
+          "xt": "bc5",
+          "op": "d1"
+        },
+        {
+          "name": "->L",
+          "physical": "9bd4",
+          "header": "bd4",
+          "xt": "bda",
+          "op": "d1"
+        },
+        {
+          "name": "PTSTAT",
+          "physical": "9bef",
+          "header": "bef",
+          "xt": "bf8",
+          "op": "cd"
+        },
+        {
+          "name": "PTDATA",
+          "physical": "9bfd",
+          "header": "bfd",
+          "xt": "c06",
+          "op": "cd"
+        },
+        {
+          "name": "PLSTAT",
+          "physical": "9c0b",
+          "header": "c0b",
+          "xt": "c14",
+          "op": "cd"
+        },
+        {
+          "name": "PLDATA",
+          "physical": "9c19",
+          "header": "c19",
+          "xt": "c22",
+          "op": "cd"
+        },
+        {
+          "name": "GET",
+          "physical": "9c4b",
+          "header": "c4b",
+          "xt": "c51",
+          "op": "cd"
+        },
+        {
+          "name": "PUT",
+          "physical": "9c56",
+          "header": "c56",
+          "xt": "c5c",
+          "op": "cd"
+        },
+        {
+          "name": "GETC",
+          "physical": "9c61",
+          "header": "c61",
+          "xt": "c68",
+          "op": "2a"
+        },
+        {
+          "name": "PUTC",
+          "physical": "9c6c",
+          "header": "c6c",
+          "xt": "c73",
+          "op": "2a"
+        },
+        {
+          "name": ".NLIST",
+          "physical": "9c77",
+          "header": "c77",
+          "xt": "c80",
+          "op": "cf"
+        },
+        {
+          "name": "POLLC",
+          "physical": "9c8b",
+          "header": "c8b",
+          "xt": "c93",
+          "op": "cd"
+        },
+        {
+          "name": "PUTCHR",
+          "physical": "9ca5",
+          "header": "ca5",
+          "xt": "cae",
+          "op": "cf"
+        },
+        {
+          "name": "COUNT",
+          "physical": "9cc5",
+          "header": "cc5",
+          "xt": "ccd",
+          "op": "cf"
+        },
+        {
+          "name": "TYPE",
+          "physical": "9cdd",
+          "header": "cdd",
+          "xt": "ce4",
+          "op": "cf"
+        },
+        {
+          "name": "STYPE",
+          "physical": "9cf7",
+          "header": "cf7",
+          "xt": "cff",
+          "op": "cf"
+        },
+        {
+          "name": "CR",
+          "physical": "9d06",
+          "header": "d06",
+          "xt": "d0b",
+          "op": "cf"
+        },
+        {
+          "name": "SPACE",
+          "physical": "9d18",
+          "header": "d18",
+          "xt": "d20",
+          "op": "cf"
+        },
+        {
+          "name": "BKSP",
+          "physical": "9d28",
+          "header": "d28",
+          "xt": "d2f",
+          "op": "cf"
+        },
+        {
+          "name": "BELL",
+          "physical": "9d37",
+          "header": "d37",
+          "xt": "d3e",
+          "op": "cf"
+        },
+        {
+          "name": "BTA",
+          "physical": "9d46",
+          "header": "d46",
+          "xt": "d4c",
+          "op": "cf"
+        },
+        {
+          "name": ".",
+          "physical": "9d7a",
+          "header": "d7a",
+          "xt": "d7e",
+          "op": "cf"
+        },
+        {
+          "name": "?",
+          "physical": "9dc2",
+          "header": "dc2",
+          "xt": "dc6",
+          "op": "cf"
+        },
+        {
+          "name": "EXEC",
+          "physical": "9dcd",
+          "header": "dcd",
+          "xt": "dd4",
+          "op": "e1"
+        },
+        {
+          "name": "toff",
+          "physical": "9df8",
+          "header": "df8",
+          "xt": "dff",
+          "op": "cd"
+        },
+        {
+          "name": "MAXLEN",
+          "physical": "9e04",
+          "header": "e04",
+          "xt": "e0d",
+          "op": "cd"
+        },
+        {
+          "name": "TBUF",
+          "physical": "9e12",
+          "header": "e12",
+          "xt": "e19",
+          "op": "cd"
+        },
+        {
+          "name": "exf",
+          "physical": "9e1e",
+          "header": "e1e",
+          "xt": "e24",
+          "op": "cd"
+        },
+        {
+          "name": "sharp",
+          "physical": "9e29",
+          "header": "e29",
+          "xt": "e31",
+          "op": "cf"
+        },
+        {
+          "name": "rubo",
+          "physical": "9e3b",
+          "header": "e3b",
+          "xt": "e42",
+          "op": "cf"
+        },
+        {
+          "name": "EXPECT",
+          "physical": "9e59",
+          "header": "e59",
+          "xt": "e62",
+          "op": "cf"
+        },
+        {
+          "name": "radchk",
+          "physical": "9ef7",
+          "header": "ef7",
+          "xt": "f00",
+          "op": "cf"
+        },
+        {
+          "name": "DIGIT",
+          "physical": "9f17",
+          "header": "f17",
+          "xt": "f1f",
+          "op": "cf"
+        },
+        {
+          "name": "hihl",
+          "physical": "9f66",
+          "header": "f66",
+          "xt": "f6d",
+          "op": "cd"
+        },
+        {
+          "name": "U*",
+          "physical": "9f72",
+          "header": "f72",
+          "xt": "f77",
+          "op": "d9"
+        },
+        {
+          "name": "(NUMBER)",
+          "physical": "9fae",
+          "header": "fae",
+          "xt": "fb9",
+          "op": "cf"
+        },
+        {
+          "name": "NUMBER",
+          "physical": "9ffe",
+          "header": "ffe",
+          "xt": "1007",
+          "op": "cf"
+        },
+        {
+          "name": "LITERAL",
+          "physical": "a061",
+          "header": "1061",
+          "xt": "106b",
+          "op": "cf"
+        },
+        {
+          "name": "PIMODE",
+          "physical": "a098",
+          "header": "1098",
+          "xt": "10a1",
+          "op": "cd"
+        },
+        {
+          "name": "PDSEL",
+          "physical": "a0a6",
+          "header": "10a6",
+          "xt": "10ae",
+          "op": "cd"
+        },
+        {
+          "name": "PDDATA",
+          "physical": "a0b3",
+          "header": "10b3",
+          "xt": "10bc",
+          "op": "cd"
+        },
+        {
+          "name": "PDSECT",
+          "physical": "a0c1",
+          "header": "10c1",
+          "xt": "10ca",
+          "op": "cd"
+        },
+        {
+          "name": "PDTRK",
+          "physical": "a0cf",
+          "header": "10cf",
+          "xt": "10d7",
+          "op": "cd"
+        },
+        {
+          "name": "PDCMD",
+          "physical": "a0dc",
+          "header": "10dc",
+          "xt": "10e4",
+          "op": "cd"
+        },
+        {
+          "name": "PDSTAT",
+          "physical": "a0e9",
+          "header": "10e9",
+          "xt": "10f2",
+          "op": "cd"
+        },
+        {
+          "name": "#DRVS",
+          "physical": "a0f7",
+          "header": "10f7",
+          "xt": "10ff",
+          "op": "cd"
+        },
+        {
+          "name": "#retrys",
+          "physical": "a104",
+          "header": "1104",
+          "xt": "110e",
+          "op": "cd"
+        },
+        {
+          "name": "DRIVE",
+          "physical": "a113",
+          "header": "1113",
+          "xt": "111b",
+          "op": "cd"
+        },
+        {
+          "name": "TRACK",
+          "physical": "a120",
+          "header": "1120",
+          "xt": "1128",
+          "op": "cd"
+        },
+        {
+          "name": "SECTOR",
+          "physical": "a12d",
+          "header": "112d",
+          "xt": "1136",
+          "op": "cd"
+        },
+        {
+          "name": "setup",
+          "physical": "a14d",
+          "header": "114d",
+          "xt": "1155",
+          "op": "d9"
+        },
+        {
+          "name": "%read",
+          "physical": "a1e2",
+          "header": "11e2",
+          "xt": "11ea",
+          "op": "d9"
+        },
+        {
+          "name": "%write",
+          "physical": "a218",
+          "header": "1218",
+          "xt": "1221",
+          "op": "d9"
+        },
+        {
+          "name": "%done",
+          "physical": "a242",
+          "header": "1242",
+          "xt": "124a",
+          "op": "af"
+        },
+        {
+          "name": "SEC/TRK",
+          "physical": "a24f",
+          "header": "124f",
+          "xt": "1259",
+          "op": "cd"
+        },
+        {
+          "name": "TRK/DISK",
+          "physical": "a25e",
+          "header": "125e",
+          "xt": "1269",
+          "op": "cd"
+        },
+        {
+          "name": "C/L",
+          "physical": "a26e",
+          "header": "126e",
+          "xt": "1274",
+          "op": "cd"
+        },
+        {
+          "name": "BLK/DISK",
+          "physical": "a279",
+          "header": "1279",
+          "xt": "1284",
+          "op": "cd"
+        },
+        {
+          "name": "blkset",
+          "physical": "a289",
+          "header": "1289",
+          "xt": "1292",
+          "op": "cf"
+        },
+        {
+          "name": "$read",
+          "physical": "a2b6",
+          "header": "12b6",
+          "xt": "12be",
+          "op": "cf"
+        },
+        {
+          "name": "$write",
+          "physical": "a2c7",
+          "header": "12c7",
+          "xt": "12d0",
+          "op": "cf"
+        },
+        {
+          "name": "DISKON",
+          "physical": "a2d9",
+          "header": "12d9",
+          "xt": "12e2",
+          "op": "cf"
+        },
+        {
+          "name": "DISKOFF",
+          "physical": "a2e5",
+          "header": "12e5",
+          "xt": "12ef",
+          "op": "cf"
+        },
+        {
+          "name": "E-C",
+          "physical": "a2f2",
+          "header": "12f2",
+          "xt": "12f8",
+          "op": "cf"
+        },
+        {
+          "name": "LOAD",
+          "physical": "a317",
+          "header": "1317",
+          "xt": "131e",
+          "op": "cf"
+        },
+        {
+          "name": ";S",
+          "physical": "a339",
+          "header": "1339",
+          "xt": "133e",
+          "op": "cf"
+        },
+        {
+          "name": "link",
+          "physical": "a351",
+          "header": "1351",
+          "xt": "1358",
+          "op": "cf"
+        },
+        {
+          "name": "search",
+          "physical": "a373",
+          "header": "1373",
+          "xt": "137c",
+          "op": "cf"
+        },
+        {
+          "name": "flush1",
+          "physical": "a3bf",
+          "header": "13bf",
+          "xt": "13c8",
+          "op": "cf"
+        },
+        {
+          "name": "FLUSH",
+          "physical": "a3eb",
+          "header": "13eb",
+          "xt": "13f3",
+          "op": "cf"
+        },
+        {
+          "name": "BLOCK",
+          "physical": "a408",
+          "header": "1408",
+          "xt": "1410",
+          "op": "cf"
+        },
+        {
+          "name": "UPDATE",
+          "physical": "a43d",
+          "header": "143d",
+          "xt": "1446",
+          "op": "cf"
+        },
+        {
+          "name": "wrd",
+          "physical": "a459",
+          "header": "1459",
+          "xt": "145f",
+          "op": "d9"
+        },
+        {
+          "name": "WORD",
+          "physical": "a49e",
+          "header": "149e",
+          "xt": "14a5",
+          "op": "cf"
+        },
+        {
+          "name": "FIND",
+          "physical": "a4b4",
+          "header": "14b4",
+          "xt": "14bb",
+          "op": "d9"
+        },
+        {
+          "name": "x\"",
+          "physical": "a514",
+          "header": "1514",
+          "xt": "1519",
+          "op": "cf"
+        },
+        {
+          "name": ".\"",
+          "physical": "a528",
+          "header": "1528",
+          "xt": "152d",
+          "op": "cf"
+        },
+        {
+          "name": "ystr",
+          "physical": "a55b",
+          "header": "155b",
+          "xt": "1562",
+          "op": "c5"
+        },
+        {
+          "name": "y\"",
+          "physical": "a56d",
+          "header": "156d",
+          "xt": "1572",
+          "op": "cf"
+        },
+        {
+          "name": ",\"",
+          "physical": "a586",
+          "header": "1586",
+          "xt": "158b",
+          "op": "cf"
+        },
+        {
+          "name": "A\"",
+          "physical": "a590",
+          "header": "1590",
+          "xt": "1595",
+          "op": "cf"
+        },
+        {
+          "name": "OK",
+          "physical": "a5a0",
+          "header": "15a0",
+          "xt": "15a5",
+          "op": "cf"
+        },
+        {
+          "name": "QUERY",
+          "physical": "a5b4",
+          "header": "15b4",
+          "xt": "15bc",
+          "op": "cf"
+        },
+        {
+          "name": "FNAME",
+          "physical": "a5d8",
+          "header": "15d8",
+          "xt": "15e0",
+          "op": "cf"
+        },
+        {
+          "name": "INTERPRET",
+          "physical": "a5ed",
+          "header": "15ed",
+          "xt": "15f9",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 200,
+      "hi": 202,
+      "base": "6800",
+      "count": 35,
+      "first": "XSUM2",
+      "last": "WAIT",
+      "records": [
+        {
+          "name": "XSUM2",
+          "physical": "32026",
+          "header": "8826",
+          "xt": "882e",
+          "op": "cd"
+        },
+        {
+          "name": "sfontable",
+          "physical": "32034",
+          "header": "8834",
+          "xt": "8840",
+          "op": "cd"
+        },
+        {
+          "name": "VBFONT",
+          "physical": "32103",
+          "header": "8903",
+          "xt": "890c",
+          "op": "cd"
+        },
+        {
+          "name": "string-post",
+          "physical": "32111",
+          "header": "8911",
+          "xt": "891f",
+          "op": "cd"
+        },
+        {
+          "name": "restorenochk",
+          "physical": "321d1",
+          "header": "89d1",
+          "xt": "89e0",
+          "op": "cd"
+        },
+        {
+          "name": "task-master",
+          "physical": "321e5",
+          "header": "89e5",
+          "xt": "89f3",
+          "op": "cd"
+        },
+        {
+          "name": "tm-ret-addr",
+          "physical": "321f8",
+          "header": "89f8",
+          "xt": "8a06",
+          "op": "cd"
+        },
+        {
+          "name": "restore",
+          "physical": "3220b",
+          "header": "8a0b",
+          "xt": "8a15",
+          "op": "cd"
+        },
+        {
+          "name": "tm-ret",
+          "physical": "3221a",
+          "header": "8a1a",
+          "xt": "8a23",
+          "op": "cd"
+        },
+        {
+          "name": "TASK-MASTER",
+          "physical": "32228",
+          "header": "8a28",
+          "xt": "8a36",
+          "op": "ed"
+        },
+        {
+          "name": ";TASK:",
+          "physical": "32305",
+          "header": "8b05",
+          "xt": "8b0e",
+          "op": "fd"
+        },
+        {
+          "name": "sync",
+          "physical": "3235c",
+          "header": "8b5c",
+          "xt": "8b63",
+          "op": "cd"
+        },
+        {
+          "name": "SYNC",
+          "physical": "32368",
+          "header": "8b68",
+          "xt": "8b6f",
+          "op": "fd"
+        },
+        {
+          "name": "SLEEP",
+          "physical": "3237f",
+          "header": "8b7f",
+          "xt": "8b87",
+          "op": "fd"
+        },
+        {
+          "name": "WAKEUP",
+          "physical": "32398",
+          "header": "8b98",
+          "xt": "8ba1",
+          "op": "fd"
+        },
+        {
+          "name": "vect",
+          "physical": "323be",
+          "header": "8bbe",
+          "xt": "8bc5",
+          "op": "cd"
+        },
+        {
+          "name": "hook",
+          "physical": "32413",
+          "header": "8c13",
+          "xt": "8c1a",
+          "op": "cd"
+        },
+        {
+          "name": "DESTREACHED",
+          "physical": "32429",
+          "header": "8c29",
+          "xt": "8c37",
+          "op": "cd"
+        },
+        {
+          "name": "dest",
+          "physical": "3243c",
+          "header": "8c3c",
+          "xt": "8c43",
+          "op": "cd"
+        },
+        {
+          "name": "dest-chk",
+          "physical": "32465",
+          "header": "8c65",
+          "xt": "8c70",
+          "op": "cd"
+        },
+        {
+          "name": "timer-chk",
+          "physical": "324ba",
+          "header": "8cba",
+          "xt": "8cc6",
+          "op": "cd"
+        },
+        {
+          "name": "flag-chk",
+          "physical": "324ef",
+          "header": "8cef",
+          "xt": "8cfa",
+          "op": "cd"
+        },
+        {
+          "name": "anim-calc",
+          "physical": "32517",
+          "header": "8d17",
+          "xt": "8d23",
+          "op": "cd"
+        },
+        {
+          "name": "limit-chk",
+          "physical": "325bd",
+          "header": "8dbd",
+          "xt": "8dc9",
+          "op": "cd"
+        },
+        {
+          "name": "cosines",
+          "physical": "326ea",
+          "header": "8eea",
+          "xt": "8ef4",
+          "op": "cd"
+        },
+        {
+          "name": "getdel",
+          "physical": "3273a",
+          "header": "8f3a",
+          "xt": "8f43",
+          "op": "cd"
+        },
+        {
+          "name": "angle",
+          "physical": "327b1",
+          "header": "8fb1",
+          "xt": "8fb9",
+          "op": "cd"
+        },
+        {
+          "name": "angvect",
+          "physical": "3281a",
+          "header": "901a",
+          "xt": "9024",
+          "op": "cd"
+        },
+        {
+          "name": "relsur",
+          "physical": "3285f",
+          "header": "905f",
+          "xt": "9068",
+          "op": "cd"
+        },
+        {
+          "name": "suquein-chk",
+          "physical": "3286d",
+          "header": "906d",
+          "xt": "907b",
+          "op": "cd"
+        },
+        {
+          "name": "mastervmr",
+          "physical": "3293a",
+          "header": "913a",
+          "xt": "9146",
+          "op": "cd"
+        },
+        {
+          "name": "setmvmrnoiy",
+          "physical": "3299a",
+          "header": "919a",
+          "xt": "91a8",
+          "op": "cd"
+        },
+        {
+          "name": "vm-go",
+          "physical": "329ad",
+          "header": "91ad",
+          "xt": "91b5",
+          "op": "cd"
+        },
+        {
+          "name": "GO",
+          "physical": "329ba",
+          "header": "91ba",
+          "xt": "91bf",
+          "op": "fd"
+        },
+        {
+          "name": "WAIT",
+          "physical": "32a02",
+          "header": "9202",
+          "xt": "9209",
+          "op": "fd"
+        }
+      ]
+    },
+    {
+      "lo": 213,
+      "hi": 213,
+      "base": "3c00",
+      "count": 35,
+      "first": "angvect",
+      "last": "FILL",
+      "records": [
+        {
+          "name": "angvect",
+          "physical": "3545a",
+          "header": "905a",
+          "xt": "9064",
+          "op": "cd"
+        },
+        {
+          "name": "relsur",
+          "physical": "3549f",
+          "header": "909f",
+          "xt": "90a8",
+          "op": "cd"
+        },
+        {
+          "name": "suquein-chk",
+          "physical": "354ad",
+          "header": "90ad",
+          "xt": "90bb",
+          "op": "cd"
+        },
+        {
+          "name": "mastervmr",
+          "physical": "3557a",
+          "header": "917a",
+          "xt": "9186",
+          "op": "cd"
+        },
+        {
+          "name": "setmvmrnoiy",
+          "physical": "355da",
+          "header": "91da",
+          "xt": "91e8",
+          "op": "cd"
+        },
+        {
+          "name": "vm-go",
+          "physical": "355ed",
+          "header": "91ed",
+          "xt": "91f5",
+          "op": "cd"
+        },
+        {
+          "name": "GO",
+          "physical": "355fa",
+          "header": "91fa",
+          "xt": "91ff",
+          "op": "fd"
+        },
+        {
+          "name": "WAIT",
+          "physical": "35642",
+          "header": "9242",
+          "xt": "9249",
+          "op": "fd"
+        },
+        {
+          "name": "1-PROC?",
+          "physical": "35654",
+          "header": "9254",
+          "xt": "925e",
+          "op": "cd"
+        },
+        {
+          "name": "PRT?",
+          "physical": "35663",
+          "header": "9263",
+          "xt": "926a",
+          "op": "cd"
+        },
+        {
+          "name": "VPCOROUTL",
+          "physical": "3566f",
+          "header": "926f",
+          "xt": "927b",
+          "op": "cd"
+        },
+        {
+          "name": "VPCOROUTH",
+          "physical": "35680",
+          "header": "9280",
+          "xt": "928c",
+          "op": "cd"
+        },
+        {
+          "name": "VPPATHL",
+          "physical": "35691",
+          "header": "9291",
+          "xt": "929b",
+          "op": "cd"
+        },
+        {
+          "name": "VPPATHH",
+          "physical": "356a0",
+          "header": "92a0",
+          "xt": "92aa",
+          "op": "cd"
+        },
+        {
+          "name": "VPBITS",
+          "physical": "356af",
+          "header": "92af",
+          "xt": "92b8",
+          "op": "cd"
+        },
+        {
+          "name": "VTABIDXL",
+          "physical": "356bd",
+          "header": "92bd",
+          "xt": "92c8",
+          "op": "cd"
+        },
+        {
+          "name": "VTABIDXH",
+          "physical": "356cd",
+          "header": "92cd",
+          "xt": "92d8",
+          "op": "cd"
+        },
+        {
+          "name": "VTCNT",
+          "physical": "356dd",
+          "header": "92dd",
+          "xt": "92e5",
+          "op": "cd"
+        },
+        {
+          "name": "VLEN",
+          "physical": "356ea",
+          "header": "92ea",
+          "xt": "92f1",
+          "op": "cd"
+        },
+        {
+          "name": "VLENGTH",
+          "physical": "356f6",
+          "header": "92f6",
+          "xt": "9300",
+          "op": "cd"
+        },
+        {
+          "name": "PBLINES",
+          "physical": "35705",
+          "header": "9305",
+          "xt": "930f",
+          "op": "cd"
+        },
+        {
+          "name": "V!",
+          "physical": "35714",
+          "header": "9314",
+          "xt": "9319",
+          "op": "cd"
+        },
+        {
+          "name": "V@",
+          "physical": "35728",
+          "header": "9328",
+          "xt": "932d",
+          "op": "cd"
+        },
+        {
+          "name": "BV!",
+          "physical": "3573a",
+          "header": "933a",
+          "xt": "9340",
+          "op": "cd"
+        },
+        {
+          "name": "BV@",
+          "physical": "3574d",
+          "header": "934d",
+          "xt": "9353",
+          "op": "cd"
+        },
+        {
+          "name": "PCOROUT!",
+          "physical": "35760",
+          "header": "9360",
+          "xt": "936b",
+          "op": "11"
+        },
+        {
+          "name": "TABIDX!",
+          "physical": "35771",
+          "header": "9371",
+          "xt": "937b",
+          "op": "11"
+        },
+        {
+          "name": "PPATH!",
+          "physical": "35781",
+          "header": "9381",
+          "xt": "938a",
+          "op": "11"
+        },
+        {
+          "name": "PBITS!",
+          "physical": "35790",
+          "header": "9390",
+          "xt": "9399",
+          "op": "11"
+        },
+        {
+          "name": "TCNT!",
+          "physical": "3579f",
+          "header": "939f",
+          "xt": "93a7",
+          "op": "11"
+        },
+        {
+          "name": "TABIDX@",
+          "physical": "357ad",
+          "header": "93ad",
+          "xt": "93b7",
+          "op": "11"
+        },
+        {
+          "name": "PPATH@",
+          "physical": "357bd",
+          "header": "93bd",
+          "xt": "93c6",
+          "op": "11"
+        },
+        {
+          "name": "PBITS@",
+          "physical": "357cc",
+          "header": "93cc",
+          "xt": "93d5",
+          "op": "11"
+        },
+        {
+          "name": "TCNT@",
+          "physical": "357db",
+          "header": "93db",
+          "xt": "93e3",
+          "op": "11"
+        },
+        {
+          "name": "FILL",
+          "physical": "357e9",
+          "header": "93e9",
+          "xt": "93f0",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 135,
+      "hi": 135,
+      "base": "8800",
+      "count": 39,
+      "first": "XOR-ON",
+      "last": "TT",
+      "records": [
+        {
+          "name": "XOR-ON",
+          "physical": "21c1f",
+          "header": "a41f",
+          "xt": "a428",
+          "op": "2a"
+        },
+        {
+          "name": "FLIP-ON",
+          "physical": "21c35",
+          "header": "a435",
+          "xt": "a43f",
+          "op": "2a"
+        },
+        {
+          "name": "FLOP-ON",
+          "physical": "21c4c",
+          "header": "a44c",
+          "xt": "a456",
+          "op": "2a"
+        },
+        {
+          "name": "PLOP-ON",
+          "physical": "21c63",
+          "header": "a463",
+          "xt": "a46d",
+          "op": "2a"
+        },
+        {
+          "name": "FLIP-FLOP-ON",
+          "physical": "21c7a",
+          "header": "a47a",
+          "xt": "a489",
+          "op": "2a"
+        },
+        {
+          "name": "AREAFILL-ON",
+          "physical": "21c96",
+          "header": "a496",
+          "xt": "a4a4",
+          "op": "2a"
+        },
+        {
+          "name": "AREAFILL-OFF",
+          "physical": "21caf",
+          "header": "a4af",
+          "xt": "a4be",
+          "op": "2a"
+        },
+        {
+          "name": "FLIP-FLOP-OFF",
+          "physical": "21cc9",
+          "header": "a4c9",
+          "xt": "a4d9",
+          "op": "2a"
+        },
+        {
+          "name": "MAGIC!",
+          "physical": "21ce6",
+          "header": "a4e6",
+          "xt": "a4ef",
+          "op": "2a"
+        },
+        {
+          "name": "vdmp",
+          "physical": "21cfa",
+          "header": "a4fa",
+          "xt": "a501",
+          "op": "cd"
+        },
+        {
+          "name": "load-sur",
+          "physical": "21d06",
+          "header": "a506",
+          "xt": "a511",
+          "op": "cd"
+        },
+        {
+          "name": "STRING",
+          "physical": "21d28",
+          "header": "a528",
+          "xt": "a531",
+          "op": "fd"
+        },
+        {
+          "name": "ERASE",
+          "physical": "21d3b",
+          "header": "a53b",
+          "xt": "a543",
+          "op": "fd"
+        },
+        {
+          "name": "WRITE",
+          "physical": "21d56",
+          "header": "a556",
+          "xt": "a55e",
+          "op": "fd"
+        },
+        {
+          "name": "ERASEWRITE",
+          "physical": "21d80",
+          "header": "a580",
+          "xt": "a58d",
+          "op": "fd"
+        },
+        {
+          "name": "SCRERASE",
+          "physical": "21daf",
+          "header": "a5af",
+          "xt": "a5ba",
+          "op": "cf"
+        },
+        {
+          "name": "SELF",
+          "physical": "21dc9",
+          "header": "a5c9",
+          "xt": "a5d0",
+          "op": "2a"
+        },
+        {
+          "name": "1STWRITE",
+          "physical": "21dd6",
+          "header": "a5d6",
+          "xt": "a5e1",
+          "op": "2a"
+        },
+        {
+          "name": "ZEROTIMEB",
+          "physical": "21dee",
+          "header": "a5ee",
+          "xt": "a5fa",
+          "op": "2a"
+        },
+        {
+          "name": "SLEEP?",
+          "physical": "21e08",
+          "header": "a608",
+          "xt": "a611",
+          "op": "e1"
+        },
+        {
+          "name": "ACTIVE?",
+          "physical": "21e22",
+          "header": "a622",
+          "xt": "a62c",
+          "op": "e1"
+        },
+        {
+          "name": "revdy",
+          "physical": "21e3d",
+          "header": "a63d",
+          "xt": "a645",
+          "op": "cd"
+        },
+        {
+          "name": "revdx",
+          "physical": "21e5a",
+          "header": "a65a",
+          "xt": "a662",
+          "op": "cd"
+        },
+        {
+          "name": "REVDX",
+          "physical": "21e77",
+          "header": "a677",
+          "xt": "a67f",
+          "op": "fd"
+        },
+        {
+          "name": "REVDY",
+          "physical": "21e8c",
+          "header": "a68c",
+          "xt": "a694",
+          "op": "fd"
+        },
+        {
+          "name": "REVDLIM",
+          "physical": "21ea1",
+          "header": "a6a1",
+          "xt": "a6ab",
+          "op": "fd"
+        },
+        {
+          "name": "TIMEBSCALE!",
+          "physical": "21ecc",
+          "header": "a6cc",
+          "xt": "a6da",
+          "op": "2a"
+        },
+        {
+          "name": "TIMEBSCALE@",
+          "physical": "21ee5",
+          "header": "a6e5",
+          "xt": "a6f3",
+          "op": "2a"
+        },
+        {
+          "name": "TIMEBMAX!",
+          "physical": "21f00",
+          "header": "a700",
+          "xt": "a70c",
+          "op": "2a"
+        },
+        {
+          "name": "ERROR?",
+          "physical": "21f17",
+          "header": "a717",
+          "xt": "a720",
+          "op": "cf"
+        },
+        {
+          "name": "IMM!",
+          "physical": "21f29",
+          "header": "a729",
+          "xt": "a730",
+          "op": "e1"
+        },
+        {
+          "name": "INVERT-ON",
+          "physical": "21f36",
+          "header": "a736",
+          "xt": "a742",
+          "op": "3e"
+        },
+        {
+          "name": "INVERT-OFF",
+          "physical": "21f49",
+          "header": "a749",
+          "xt": "a756",
+          "op": "af"
+        },
+        {
+          "name": "INDEXW",
+          "physical": "21f5c",
+          "header": "a75c",
+          "xt": "a765",
+          "op": "cd"
+        },
+        {
+          "name": "SPARKLES-OFF",
+          "physical": "21f79",
+          "header": "a779",
+          "xt": "a788",
+          "op": "c5"
+        },
+        {
+          "name": "barr",
+          "physical": "21fa0",
+          "header": "a7a0",
+          "xt": "a7a7",
+          "op": "cd"
+        },
+        {
+          "name": "BREAK",
+          "physical": "21fac",
+          "header": "a7ac",
+          "xt": "a7b4",
+          "op": "cf"
+        },
+        {
+          "name": "TASK-MASTER",
+          "physical": "21fdf",
+          "header": "a7df",
+          "xt": "a7ed",
+          "op": "cf"
+        },
+        {
+          "name": "TT",
+          "physical": "21ff6",
+          "header": "a7f6",
+          "xt": "a7fb",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 145,
+      "hi": 145,
+      "base": "6400",
+      "count": 65,
+      "first": "THEWRA",
+      "last": "MEMDIST",
+      "records": [
+        {
+          "name": "THEWRA",
+          "physical": "24412",
+          "header": "a812",
+          "xt": "a81b",
+          "op": "cd"
+        },
+        {
+          "name": "j1",
+          "physical": "24427",
+          "header": "a827",
+          "xt": "a82c",
+          "op": "cd"
+        },
+        {
+          "name": "THEJEWEL",
+          "physical": "24456",
+          "header": "a856",
+          "xt": "a861",
+          "op": "cd"
+        },
+        {
+          "name": "KEY1",
+          "physical": "2446f",
+          "header": "a86f",
+          "xt": "a876",
+          "op": "cd"
+        },
+        {
+          "name": "JHOS-S",
+          "physical": "24493",
+          "header": "a893",
+          "xt": "a89c",
+          "op": "cd"
+        },
+        {
+          "name": "HOS-B1",
+          "physical": "244c3",
+          "header": "a8c3",
+          "xt": "a8cc",
+          "op": "cd"
+        },
+        {
+          "name": "DIG-S",
+          "physical": "244f3",
+          "header": "a8f3",
+          "xt": "a8fb",
+          "op": "cf"
+        },
+        {
+          "name": "WALK-S",
+          "physical": "244fe",
+          "header": "a8fe",
+          "xt": "a907",
+          "op": "cf"
+        },
+        {
+          "name": "MELT-S",
+          "physical": "2450a",
+          "header": "a90a",
+          "xt": "a913",
+          "op": "cf"
+        },
+        {
+          "name": "KEY-S",
+          "physical": "24516",
+          "header": "a916",
+          "xt": "a91e",
+          "op": "cf"
+        },
+        {
+          "name": "CAPT-S",
+          "physical": "24521",
+          "header": "a921",
+          "xt": "a92a",
+          "op": "cf"
+        },
+        {
+          "name": "DRUG-S",
+          "physical": "2452d",
+          "header": "a92d",
+          "xt": "a936",
+          "op": "cf"
+        },
+        {
+          "name": "BACK-S",
+          "physical": "24539",
+          "header": "a939",
+          "xt": "a942",
+          "op": "cf"
+        },
+        {
+          "name": "TREA-S",
+          "physical": "24545",
+          "header": "a945",
+          "xt": "a94e",
+          "op": "cf"
+        },
+        {
+          "name": "EMUSIC",
+          "physical": "24551",
+          "header": "a951",
+          "xt": "a95a",
+          "op": "cf"
+        },
+        {
+          "name": "AMUSE",
+          "physical": "2455d",
+          "header": "a95d",
+          "xt": "a965",
+          "op": "cf"
+        },
+        {
+          "name": "STARTEXCITE",
+          "physical": "24568",
+          "header": "a968",
+          "xt": "a976",
+          "op": "cf"
+        },
+        {
+          "name": "TREA-B",
+          "physical": "24579",
+          "header": "a979",
+          "xt": "a982",
+          "op": "cf"
+        },
+        {
+          "name": "HOST-S",
+          "physical": "24585",
+          "header": "a985",
+          "xt": "a98e",
+          "op": "cf"
+        },
+        {
+          "name": "RODAN-S",
+          "physical": "24591",
+          "header": "a991",
+          "xt": "a99b",
+          "op": "cf"
+        },
+        {
+          "name": "CARRY-S",
+          "physical": "2459e",
+          "header": "a99e",
+          "xt": "a9a8",
+          "op": "cf"
+        },
+        {
+          "name": "ENTER-S",
+          "physical": "245ab",
+          "header": "a9ab",
+          "xt": "a9b5",
+          "op": "cf"
+        },
+        {
+          "name": "GRAB-S",
+          "physical": "245b8",
+          "header": "a9b8",
+          "xt": "a9c1",
+          "op": "cf"
+        },
+        {
+          "name": "ROTDROT",
+          "physical": "245c4",
+          "header": "a9c4",
+          "xt": "a9ce",
+          "op": "cd"
+        },
+        {
+          "name": "ROTFLY",
+          "physical": "245d3",
+          "header": "a9d3",
+          "xt": "a9dc",
+          "op": "cd"
+        },
+        {
+          "name": "THESTAR",
+          "physical": "245e1",
+          "header": "a9e1",
+          "xt": "a9eb",
+          "op": "cd"
+        },
+        {
+          "name": "THESYM",
+          "physical": "245f0",
+          "header": "a9f0",
+          "xt": "a9f9",
+          "op": "cd"
+        },
+        {
+          "name": "THEFLOWER",
+          "physical": "245fe",
+          "header": "a9fe",
+          "xt": "aa0a",
+          "op": "cd"
+        },
+        {
+          "name": "PRTBM",
+          "physical": "2460f",
+          "header": "aa0f",
+          "xt": "aa17",
+          "op": "cd"
+        },
+        {
+          "name": "JMCZ",
+          "physical": "2461c",
+          "header": "aa1c",
+          "xt": "aa23",
+          "op": "cd"
+        },
+        {
+          "name": "JMAZ",
+          "physical": "24628",
+          "header": "aa28",
+          "xt": "aa2f",
+          "op": "cd"
+        },
+        {
+          "name": "INILT",
+          "physical": "24634",
+          "header": "aa34",
+          "xt": "aa3c",
+          "op": "cd"
+        },
+        {
+          "name": "JMSZ",
+          "physical": "24641",
+          "header": "aa41",
+          "xt": "aa48",
+          "op": "cd"
+        },
+        {
+          "name": "PSLW",
+          "physical": "2464d",
+          "header": "aa4d",
+          "xt": "aa54",
+          "op": "cd"
+        },
+        {
+          "name": "H-P-D",
+          "physical": "24659",
+          "header": "aa59",
+          "xt": "aa61",
+          "op": "cd"
+        },
+        {
+          "name": "H-H-D",
+          "physical": "24666",
+          "header": "aa66",
+          "xt": "aa6e",
+          "op": "cd"
+        },
+        {
+          "name": "M-L-S",
+          "physical": "24673",
+          "header": "aa73",
+          "xt": "aa7b",
+          "op": "cd"
+        },
+        {
+          "name": "MAXASSM",
+          "physical": "24680",
+          "header": "aa80",
+          "xt": "aa8a",
+          "op": "cd"
+        },
+        {
+          "name": "NCOLS",
+          "physical": "2468f",
+          "header": "aa8f",
+          "xt": "aa97",
+          "op": "cd"
+        },
+        {
+          "name": "NROWS",
+          "physical": "2469c",
+          "header": "aa9c",
+          "xt": "aaa4",
+          "op": "cd"
+        },
+        {
+          "name": "NNODES",
+          "physical": "246a9",
+          "header": "aaa9",
+          "xt": "aab2",
+          "op": "cd"
+        },
+        {
+          "name": "START-COL",
+          "physical": "246b7",
+          "header": "aab7",
+          "xt": "aac3",
+          "op": "cd"
+        },
+        {
+          "name": "STOP-COL",
+          "physical": "246c8",
+          "header": "aac8",
+          "xt": "aad3",
+          "op": "cd"
+        },
+        {
+          "name": "RP-Y",
+          "physical": "246d8",
+          "header": "aad8",
+          "xt": "aadf",
+          "op": "cd"
+        },
+        {
+          "name": "RQ-Y",
+          "physical": "246e4",
+          "header": "aae4",
+          "xt": "aaeb",
+          "op": "cd"
+        },
+        {
+          "name": "ST-X",
+          "physical": "246f0",
+          "header": "aaf0",
+          "xt": "aaf7",
+          "op": "cd"
+        },
+        {
+          "name": "ST-Y",
+          "physical": "246fc",
+          "header": "aafc",
+          "xt": "ab03",
+          "op": "cd"
+        },
+        {
+          "name": "DC-T",
+          "physical": "24708",
+          "header": "ab08",
+          "xt": "ab0f",
+          "op": "cd"
+        },
+        {
+          "name": "HM-T",
+          "physical": "24714",
+          "header": "ab14",
+          "xt": "ab1b",
+          "op": "cd"
+        },
+        {
+          "name": "SC-Y",
+          "physical": "24720",
+          "header": "ab20",
+          "xt": "ab27",
+          "op": "cd"
+        },
+        {
+          "name": "INTR",
+          "physical": "2472c",
+          "header": "ab2c",
+          "xt": "ab33",
+          "op": "cd"
+        },
+        {
+          "name": "INTC",
+          "physical": "24738",
+          "header": "ab38",
+          "xt": "ab3f",
+          "op": "cd"
+        },
+        {
+          "name": "NOWR",
+          "physical": "24744",
+          "header": "ab44",
+          "xt": "ab4b",
+          "op": "cd"
+        },
+        {
+          "name": "NOWC",
+          "physical": "24750",
+          "header": "ab50",
+          "xt": "ab57",
+          "op": "cd"
+        },
+        {
+          "name": "NOWD",
+          "physical": "2475c",
+          "header": "ab5c",
+          "xt": "ab63",
+          "op": "cd"
+        },
+        {
+          "name": "BASEX",
+          "physical": "24768",
+          "header": "ab68",
+          "xt": "ab70",
+          "op": "cd"
+        },
+        {
+          "name": "BASEY",
+          "physical": "24775",
+          "header": "ab75",
+          "xt": "ab7d",
+          "op": "cd"
+        },
+        {
+          "name": "DELTAX",
+          "physical": "24782",
+          "header": "ab82",
+          "xt": "ab8b",
+          "op": "cd"
+        },
+        {
+          "name": "DELTAY",
+          "physical": "24790",
+          "header": "ab90",
+          "xt": "ab99",
+          "op": "cd"
+        },
+        {
+          "name": "MAXDIST",
+          "physical": "2479e",
+          "header": "ab9e",
+          "xt": "aba8",
+          "op": "cd"
+        },
+        {
+          "name": "POSLEN",
+          "physical": "247ad",
+          "header": "abad",
+          "xt": "abb6",
+          "op": "cd"
+        },
+        {
+          "name": "DISTANCE",
+          "physical": "247bb",
+          "header": "abbb",
+          "xt": "abc6",
+          "op": "cd"
+        },
+        {
+          "name": "DELTADIST",
+          "physical": "247cb",
+          "header": "abcb",
+          "xt": "abd7",
+          "op": "cd"
+        },
+        {
+          "name": "SNATLEN",
+          "physical": "247dc",
+          "header": "abdc",
+          "xt": "abe6",
+          "op": "cd"
+        },
+        {
+          "name": "MEMDIST",
+          "physical": "247eb",
+          "header": "abeb",
+          "xt": "abf5",
+          "op": "cd"
+        }
+      ]
+    },
+    {
+      "lo": 179,
+      "hi": 179,
+      "base": "ec00",
+      "count": 33,
+      "first": "MUNCH-S",
+      "last": "EYEBALLS-PAT",
+      "records": [
+        {
+          "name": "MUNCH-S",
+          "physical": "2ccba",
+          "header": "b8ba",
+          "xt": "b8c4",
+          "op": "cf"
+        },
+        {
+          "name": "ROLL",
+          "physical": "2cd1f",
+          "header": "b91f",
+          "xt": "b926",
+          "op": "cf"
+        },
+        {
+          "name": "CL",
+          "physical": "2cd2d",
+          "header": "b92d",
+          "xt": "b932",
+          "op": "cf"
+        },
+        {
+          "name": "VBSWAP",
+          "physical": "2cd37",
+          "header": "b937",
+          "xt": "b940",
+          "op": "cf"
+        },
+        {
+          "name": "BARF",
+          "physical": "2cd55",
+          "header": "b955",
+          "xt": "b95c",
+          "op": "cf"
+        },
+        {
+          "name": "CHEAPRND",
+          "physical": "2cd73",
+          "header": "b973",
+          "xt": "b97e",
+          "op": "ed"
+        },
+        {
+          "name": "ZGO",
+          "physical": "2cd86",
+          "header": "b986",
+          "xt": "b98c",
+          "op": "fd"
+        },
+        {
+          "name": "BABS",
+          "physical": "2cdcd",
+          "header": "b9cd",
+          "xt": "b9d4",
+          "op": "cd"
+        },
+        {
+          "name": "PROXIMITY-CHECK",
+          "physical": "2cdde",
+          "header": "b9de",
+          "xt": "b9f0",
+          "op": "cd"
+        },
+        {
+          "name": "C:V:L:L",
+          "physical": "2ce16",
+          "header": "ba16",
+          "xt": "ba20",
+          "op": "cd"
+        },
+        {
+          "name": "CHECK:VECTOR:LIST",
+          "physical": "2ce25",
+          "header": "ba25",
+          "xt": "ba39",
+          "op": "cd"
+        },
+        {
+          "name": "V^",
+          "physical": "2ce55",
+          "header": "ba55",
+          "xt": "ba5a",
+          "op": "cf"
+        },
+        {
+          "name": "V@",
+          "physical": "2ce61",
+          "header": "ba61",
+          "xt": "ba66",
+          "op": "cf"
+        },
+        {
+          "name": "V!",
+          "physical": "2ce6d",
+          "header": "ba6d",
+          "xt": "ba72",
+          "op": "cf"
+        },
+        {
+          "name": "VB@",
+          "physical": "2ce79",
+          "header": "ba79",
+          "xt": "ba7f",
+          "op": "cf"
+        },
+        {
+          "name": "VB!",
+          "physical": "2ce86",
+          "header": "ba86",
+          "xt": "ba8c",
+          "op": "cf"
+        },
+        {
+          "name": "OV^",
+          "physical": "2ce93",
+          "header": "ba93",
+          "xt": "ba99",
+          "op": "cf"
+        },
+        {
+          "name": "OV@",
+          "physical": "2ce9e",
+          "header": "ba9e",
+          "xt": "baa4",
+          "op": "cf"
+        },
+        {
+          "name": "OV!",
+          "physical": "2ceab",
+          "header": "baab",
+          "xt": "bab1",
+          "op": "cf"
+        },
+        {
+          "name": "OVB@",
+          "physical": "2ceb8",
+          "header": "bab8",
+          "xt": "babf",
+          "op": "cf"
+        },
+        {
+          "name": "OVB!",
+          "physical": "2cec6",
+          "header": "bac6",
+          "xt": "bacd",
+          "op": "cf"
+        },
+        {
+          "name": "P@",
+          "physical": "2ced4",
+          "header": "bad4",
+          "xt": "bad9",
+          "op": "cf"
+        },
+        {
+          "name": ">P",
+          "physical": "2cee0",
+          "header": "bae0",
+          "xt": "bae5",
+          "op": "cf"
+        },
+        {
+          "name": "P!",
+          "physical": "2ceea",
+          "header": "baea",
+          "xt": "baef",
+          "op": "cf"
+        },
+        {
+          "name": "P@+",
+          "physical": "2cef6",
+          "header": "baf6",
+          "xt": "bafc",
+          "op": "cf"
+        },
+        {
+          "name": "NORMAL",
+          "physical": "2cf05",
+          "header": "bb05",
+          "xt": "bb0e",
+          "op": "cd"
+        },
+        {
+          "name": "FLOP",
+          "physical": "2cf13",
+          "header": "bb13",
+          "xt": "bb1a",
+          "op": "cd"
+        },
+        {
+          "name": "FLIP",
+          "physical": "2cf1f",
+          "header": "bb1f",
+          "xt": "bb26",
+          "op": "cd"
+        },
+        {
+          "name": "FLIP-FLOP",
+          "physical": "2cf2b",
+          "header": "bb2b",
+          "xt": "bb37",
+          "op": "cd"
+        },
+        {
+          "name": "NULPAT",
+          "physical": "2cf3c",
+          "header": "bb3c",
+          "xt": "bb45",
+          "op": "cd"
+        },
+        {
+          "name": "GROTTOPAT",
+          "physical": "2cf4f",
+          "header": "bb4f",
+          "xt": "bb5b",
+          "op": "cd"
+        },
+        {
+          "name": "REMPLAY",
+          "physical": "2cfc4",
+          "header": "bbc4",
+          "xt": "bbce",
+          "op": "cd"
+        },
+        {
+          "name": "EYEBALLS-PAT",
+          "physical": "2cfe1",
+          "header": "bbe1",
+          "xt": "bbf0",
+          "op": "cd"
+        }
+      ]
+    },
+    {
+      "lo": 216,
+      "hi": 216,
+      "base": "7c00",
+      "count": 15,
+      "first": "HOTFLIP",
+      "last": "EXP",
+      "records": [
+        {
+          "name": "HOTFLIP",
+          "physical": "36061",
+          "header": "dc61",
+          "xt": "dc6b",
+          "op": "cd"
+        },
+        {
+          "name": "HOTROD",
+          "physical": "36070",
+          "header": "dc70",
+          "xt": "dc79",
+          "op": "cd"
+        },
+        {
+          "name": "MIS-INT",
+          "physical": "3609b",
+          "header": "dc9b",
+          "xt": "dca5",
+          "op": "cd"
+        },
+        {
+          "name": "MYPUP",
+          "physical": "360d9",
+          "header": "dcd9",
+          "xt": "dce1",
+          "op": "cf"
+        },
+        {
+          "name": "INDEX:MONSTER",
+          "physical": "360f4",
+          "header": "dcf4",
+          "xt": "dd04",
+          "op": "cf"
+        },
+        {
+          "name": "VISMONWRITE",
+          "physical": "36111",
+          "header": "dd11",
+          "xt": "dd1f",
+          "op": "cd"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "36169",
+          "header": "dd69",
+          "xt": "dd7a",
+          "op": "cf"
+        },
+        {
+          "name": "MONGO",
+          "physical": "361c7",
+          "header": "ddc7",
+          "xt": "ddcf",
+          "op": "cf"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "36212",
+          "header": "de12",
+          "xt": "de1b",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "36220",
+          "header": "de20",
+          "xt": "de2f",
+          "op": "cf"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "36312",
+          "header": "df12",
+          "xt": "df1a",
+          "op": "cd"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "36323",
+          "header": "df23",
+          "xt": "df2b",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "36334",
+          "header": "df34",
+          "xt": "df42",
+          "op": "cf"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "36371",
+          "header": "df71",
+          "xt": "df7c",
+          "op": "cf"
+        },
+        {
+          "name": "EXP",
+          "physical": "3638d",
+          "header": "df8d",
+          "xt": "df93",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 234,
+      "hi": 234,
+      "base": "3400",
+      "count": 13,
+      "first": "MIS-INT",
+      "last": "EXP",
+      "records": [
+        {
+          "name": "MIS-INT",
+          "physical": "3a81e",
+          "header": "dc1e",
+          "xt": "dc28",
+          "op": "cd"
+        },
+        {
+          "name": "MYPUP",
+          "physical": "3a85c",
+          "header": "dc5c",
+          "xt": "dc64",
+          "op": "cf"
+        },
+        {
+          "name": "INDEX:MONSTER",
+          "physical": "3a877",
+          "header": "dc77",
+          "xt": "dc87",
+          "op": "cf"
+        },
+        {
+          "name": "VISMONWRITE",
+          "physical": "3a894",
+          "header": "dc94",
+          "xt": "dca2",
+          "op": "cd"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "3a8ec",
+          "header": "dcec",
+          "xt": "dcfd",
+          "op": "cf"
+        },
+        {
+          "name": "MONGO",
+          "physical": "3a94a",
+          "header": "dd4a",
+          "xt": "dd52",
+          "op": "cf"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "3a995",
+          "header": "dd95",
+          "xt": "dd9e",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "3a9a3",
+          "header": "dda3",
+          "xt": "ddb2",
+          "op": "cf"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "3aa95",
+          "header": "de95",
+          "xt": "de9d",
+          "op": "cd"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "3aaa6",
+          "header": "dea6",
+          "xt": "deae",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "3aab7",
+          "header": "deb7",
+          "xt": "dec5",
+          "op": "cf"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "3aaf4",
+          "header": "def4",
+          "xt": "deff",
+          "op": "cf"
+        },
+        {
+          "name": "EXP",
+          "physical": "3ab10",
+          "header": "df10",
+          "xt": "df16",
+          "op": "cf"
+        }
+      ]
+    },
+    {
+      "lo": 238,
+      "hi": 238,
+      "base": "2400",
+      "count": 11,
+      "first": "VISMONWRITE",
+      "last": "EXP",
+      "records": [
+        {
+          "name": "VISMONWRITE",
+          "physical": "3b810",
+          "header": "dc10",
+          "xt": "dc1e",
+          "op": "cd"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "3b868",
+          "header": "dc68",
+          "xt": "dc79",
+          "op": "cf"
+        },
+        {
+          "name": "MONGO",
+          "physical": "3b8c6",
+          "header": "dcc6",
+          "xt": "dcce",
+          "op": "cf"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "3b911",
+          "header": "dd11",
+          "xt": "dd1a",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "3b91f",
+          "header": "dd1f",
+          "xt": "dd2e",
+          "op": "cf"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "3ba11",
+          "header": "de11",
+          "xt": "de19",
+          "op": "cd"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "3ba22",
+          "header": "de22",
+          "xt": "de2a",
+          "op": "cd"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "3ba33",
+          "header": "de33",
+          "xt": "de41",
+          "op": "cf"
+        },
+        {
+          "name": "VSCR",
+          "physical": "3ba80",
+          "header": "de80",
+          "xt": "de87",
+          "op": "cf"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "3ba96",
+          "header": "de96",
+          "xt": "dea1",
+          "op": "cf"
+        },
+        {
+          "name": "EXP",
+          "physical": "3bab2",
+          "header": "deb2",
+          "xt": "deb8",
+          "op": "cf"
+        }
+      ]
+    }
+  ]
+}
