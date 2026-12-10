@@ -56,3 +56,160 @@ Original General Instructions, M051-00530-A012 (PDF SHA256 b22b2ecebeb04f8a2a2fc
 Fresh ICEBOX robby.zip all ten 4096-byte members CRC verified; expanded opcode-independent scan yields longest weak candidate chain 3. No coherent named host dictionary qualified; original source/disk research remains separate.
 
 Method: printable nonspace names 1–31, masks $7F/$1F (Ms. Gorf anchored $7F), any native entry byte, constant inferred predecessor displacement, strictly decreasing physical links. No cross-chip or damaged-name recovery, no native runtime tracing. Original media unchanged.
+
+## Garbage.txt source review
+
+Reopened WB research/robby-recovery/degler-2018/files/Garbage.txt. 43 actual labelled sections: 0009, 0052, 0058, 0071, 0077, 0081, 0083, 0087, 0092, 0101, 0113, 0117, 0146, 0152, 0154, 0167, 0204, 0206, 0220, 0235, 0236, 0239, 0247, 0255, 0257, 0259, 0265, 0267, 0277, 0278, 0281, 0286, 0289, 0290, 0291, 0292, 0293, 0294, 0295, 0296, 0297, 0298, 0299. Intro separately describes damaged block 59. The later transcription's UNUSED annotation is not proof of exclusion from production. Blocks 289–299 preserve original VGER line clipping/windowing and drawing: code, bigr, clip, sbabsh, slop, init, snorty, snortx, ONE-LINE, LINE. LINE calls ONE-LINE then SELF DESTX@ SELF DESTY@ XY!; ONE-LINE reads destination/current X/Y and VMAGIC, optionally clips, selects X/Y-major drawing and uses MAGIC port. Candidate for Console ’82 qualification; requires original vector ABI and hardware validation. Blocks 71 boundary words, 77 signed fetch/pointer words, 81/83 LDIST, 92 WALDO, 113 REDRAW:PATHS, 117 wall patterns, 204 ADDQ, 206 INVER, 235 PATH:REVEAL, 236 ODESTX!/ODESTY!/OX!/OY!, 239 CHAMBER:REVEAL, 247 MARK:CONNECTIVITY, 255/257 alternative joystick monitors, 267/277/281 XC loader, 277 NEWVECT JAYVECT 1+ U!. Source-name occurrence check against current production disassembly (mentions are not proof of emission):
+```json
+[
+  {
+    "term": "ONE-LINE",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "snortx",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "snorty",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "sbabsh",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "LIMITY-ON",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "LIMITXY-OFF",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "LDIST",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "WALDO",
+    "count": 3,
+    "hits": [
+      {
+        "line": 19014,
+        "text": "; ( PUSH:CCR WALDO )"
+      },
+      {
+        "line": 19036,
+        "text": "; commented out: ( PUSH:CCR WALDO )"
+      },
+      {
+        "line": 28754,
+        "text": ";  J I G-D? IF J I EXIST? IF WALDO THEN THEN"
+      }
+    ]
+  },
+  {
+    "term": "REDRAW:PATHS",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "ADDQ",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "INVER",
+    "count": 34,
+    "hits": [
+      {
+        "line": 1550,
+        "text": "; TERSE Forth invert? dues \"read CABINet mode and if Not 0 set MRFLOP and MRFLIP in C\""
+      },
+      {
+        "line": 1559,
+        "text": "; TERSE Forth invertxy? dues \"read CABINet mode and if Not 0 do INVERT Full-Scale X and Y locations\""
+      },
+      {
+        "line": 1576,
+        "text": "L059E:  CALL    L057E           ; invert? du \"read CABINet mode and if Not 0 set MRFLOP and MRFLIP\""
+      },
+      {
+        "line": 1577,
+        "text": "CALL    L0588           ; invertxy? du \"read CABINet mode and if Not 0 do Full-Scale INVERT\""
+      },
+      {
+        "line": 1610,
+        "text": "CALL    L057E           ; invert? du \"read CABINet mode and if Not 0 set MRFLOP and MRFLIP\""
+      }
+    ]
+  },
+  {
+    "term": "JOYSTICK-MONITOR",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "MARK:CONNECTIVITY",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "PATH:REVEAL",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "CHAMBER:REVEAL",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "FUDGE-U",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "JAYVECT",
+    "count": 2,
+    "hits": [
+      {
+        "line": 12171,
+        "text": "; got some Unused TEST code here ?? also NEWVECT JAYVECT 1+ U! (not used ??)"
+      },
+      {
+        "line": 14802,
+        "text": "; NEWVECT JAYVECT 1+ U!"
+      }
+    ]
+  },
+  {
+    "term": "EDIBLE VGER",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "SB@",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "OD ESTX!",
+    "count": 0,
+    "hits": []
+  },
+  {
+    "term": "ODESTX!",
+    "count": 0,
+    "hits": []
+  }
+]
+```
+No executable changes; native instruction comparison remains pending.
