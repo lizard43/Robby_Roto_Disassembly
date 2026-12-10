@@ -1,0 +1,2874 @@
+{
+  "method": "Original disk bounded bodies XT to next linked header. CF bodies additionally compared as candidate 16-bit cells only when equal odd length; inline byte operands may invalidate cell alignment, so deltas exploratory. EXP excluded because next header not recovered. Production reference WB robby.bin; checksum exclusion arithmetic does not prove reserved checksum placement. Physical disk order does not establish chronological order.",
+  "pairs": [
+    {
+      "blocks": [
+        216,
+        234
+      ],
+      "rows": [
+        {
+          "name": "MIS-INT",
+          "lengths": [
+            52,
+            52
+          ],
+          "equal": 41,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            20,
+            21,
+            28,
+            32,
+            33,
+            35,
+            38,
+            42,
+            43,
+            47
+          ]
+        },
+        {
+          "name": "MYPUP",
+          "lengths": [
+            19,
+            19
+          ],
+          "equal": 18,
+          "exact": false,
+          "changedCellDeltas": {
+            "-125": 1
+          },
+          "changedCells": [
+            {
+              "offset": 3,
+              "from": "dca5",
+              "to": "dc28",
+              "delta": -125
+            }
+          ],
+          "diffOffsets": [
+            3
+          ]
+        },
+        {
+          "name": "INDEX:MONSTER",
+          "lengths": [
+            13,
+            13
+          ],
+          "equal": 9,
+          "exact": false,
+          "changedCellDeltas": {
+            "-225": 2
+          },
+          "changedCells": [
+            {
+              "offset": 1,
+              "from": "b20b",
+              "to": "b12a",
+              "delta": -225
+            },
+            {
+              "offset": 5,
+              "from": "b1b9",
+              "to": "b0d8",
+              "delta": -225
+            }
+          ],
+          "diffOffsets": [
+            1,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "name": "VISMONWRITE",
+          "lengths": [
+            74,
+            74
+          ],
+          "equal": 58,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4,
+            10,
+            11,
+            19,
+            20,
+            25,
+            26,
+            36,
+            37,
+            48,
+            49,
+            54,
+            55,
+            65,
+            66
+          ]
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "lengths": [
+            77,
+            77
+          ],
+          "equal": 56,
+          "exact": false,
+          "changedCellDeltas": {
+            "2254": 2,
+            "-40": 6,
+            "-225": 2,
+            "-125": 3,
+            "-185": 1
+          },
+          "changedCells": [
+            {
+              "offset": 1,
+              "from": "ad4b",
+              "to": "b619",
+              "delta": 2254
+            },
+            {
+              "offset": 7,
+              "from": "ad7e",
+              "to": "ad56",
+              "delta": -40
+            },
+            {
+              "offset": 11,
+              "from": "ad96",
+              "to": "ad6e",
+              "delta": -40
+            },
+            {
+              "offset": 13,
+              "from": "b0d3",
+              "to": "aff2",
+              "delta": -225
+            },
+            {
+              "offset": 29,
+              "from": "dd7b",
+              "to": "dcfe",
+              "delta": -125
+            },
+            {
+              "offset": 31,
+              "from": "ad58",
+              "to": "b626",
+              "delta": 2254
+            },
+            {
+              "offset": 37,
+              "from": "ad72",
+              "to": "ad4a",
+              "delta": -40
+            },
+            {
+              "offset": 41,
+              "from": "ad8a",
+              "to": "ad62",
+              "delta": -40
+            },
+            {
+              "offset": 43,
+              "from": "b0d3",
+              "to": "aff2",
+              "delta": -225
+            },
+            {
+              "offset": 57,
+              "from": "dd99",
+              "to": "dd1c",
+              "delta": -125
+            },
+            {
+              "offset": 59,
+              "from": "ad7e",
+              "to": "ad56",
+              "delta": -40
+            },
+            {
+              "offset": 63,
+              "from": "ad72",
+              "to": "ad4a",
+              "delta": -40
+            },
+            {
+              "offset": 67,
+              "from": "cd6c",
+              "to": "ccb3",
+              "delta": -185
+            },
+            {
+              "offset": 71,
+              "from": "dd7b",
+              "to": "dcfe",
+              "delta": -125
+            }
+          ],
+          "diffOffsets": [
+            1,
+            2,
+            7,
+            11,
+            13,
+            14,
+            29,
+            30,
+            31,
+            32,
+            37,
+            41,
+            43,
+            44,
+            57,
+            59,
+            63,
+            67,
+            68,
+            71,
+            72
+          ]
+        },
+        {
+          "name": "MONGO",
+          "lengths": [
+            67,
+            67
+          ],
+          "equal": 51,
+          "exact": false,
+          "changedCellDeltas": {
+            "-185": 1,
+            "-40": 4,
+            "-125": 5,
+            "-225": 1
+          },
+          "changedCells": [
+            {
+              "offset": 3,
+              "from": "c055",
+              "to": "bf9c",
+              "delta": -185
+            },
+            {
+              "offset": 5,
+              "from": "aec7",
+              "to": "ae9f",
+              "delta": -40
+            },
+            {
+              "offset": 11,
+              "from": "ddf8",
+              "to": "dd7b",
+              "delta": -125
+            },
+            {
+              "offset": 13,
+              "from": "ae91",
+              "to": "ae69",
+              "delta": -40
+            },
+            {
+              "offset": 19,
+              "from": "dd1f",
+              "to": "dca2",
+              "delta": -125
+            },
+            {
+              "offset": 29,
+              "from": "ddf4",
+              "to": "dd77",
+              "delta": -125
+            },
+            {
+              "offset": 33,
+              "from": "aec7",
+              "to": "ae9f",
+              "delta": -40
+            },
+            {
+              "offset": 39,
+              "from": "de0c",
+              "to": "dd8f",
+              "delta": -125
+            },
+            {
+              "offset": 53,
+              "from": "de0c",
+              "to": "dd8f",
+              "delta": -125
+            },
+            {
+              "offset": 57,
+              "from": "aec7",
+              "to": "ae9f",
+              "delta": -40
+            },
+            {
+              "offset": 63,
+              "from": "b372",
+              "to": "b291",
+              "delta": -225
+            }
+          ],
+          "diffOffsets": [
+            3,
+            4,
+            5,
+            11,
+            13,
+            19,
+            20,
+            29,
+            33,
+            39,
+            40,
+            53,
+            54,
+            57,
+            63,
+            64
+          ]
+        },
+        {
+          "name": "MONVEL",
+          "lengths": [
+            5,
+            5
+          ],
+          "equal": 5,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        },
+        {
+          "name": "MONSTER-TASK",
+          "lengths": [
+            227,
+            227
+          ],
+          "equal": 141,
+          "exact": false,
+          "changedCellDeltas": {
+            "2254": 2,
+            "-185": 9,
+            "-40": 13,
+            "-125": 16,
+            "-225": 13,
+            "-71": 2,
+            "-93": 1
+          },
+          "changedCells": [
+            {
+              "offset": 5,
+              "from": "bc69",
+              "to": "bbb0",
+              "delta": -185
+            },
+            {
+              "offset": 7,
+              "from": "c075",
+              "to": "bfbc",
+              "delta": -185
+            },
+            {
+              "offset": 9,
+              "from": "ae91",
+              "to": "ae69",
+              "delta": -40
+            },
+            {
+              "offset": 21,
+              "from": "bcc5",
+              "to": "bc0c",
+              "delta": -185
+            },
+            {
+              "offset": 25,
+              "from": "de74",
+              "to": "ddf7",
+              "delta": -125
+            },
+            {
+              "offset": 27,
+              "from": "b45c",
+              "to": "b37b",
+              "delta": -225
+            },
+            {
+              "offset": 35,
+              "from": "de64",
+              "to": "dde7",
+              "delta": -125
+            },
+            {
+              "offset": 37,
+              "from": "b0d3",
+              "to": "aff2",
+              "delta": -225
+            },
+            {
+              "offset": 39,
+              "from": "ad96",
+              "to": "ad6e",
+              "delta": -40
+            },
+            {
+              "offset": 43,
+              "from": "b0d3",
+              "to": "aff2",
+              "delta": -225
+            },
+            {
+              "offset": 45,
+              "from": "ad8a",
+              "to": "ad62",
+              "delta": -40
+            },
+            {
+              "offset": 51,
+              "from": "de6c",
+              "to": "ddef",
+              "delta": -125
+            },
+            {
+              "offset": 53,
+              "from": "ad4b",
+              "to": "b619",
+              "delta": 2254
+            },
+            {
+              "offset": 57,
+              "from": "ad58",
+              "to": "b626",
+              "delta": 2254
+            },
+            {
+              "offset": 61,
+              "from": "ad72",
+              "to": "ad4a",
+              "delta": -40
+            },
+            {
+              "offset": 65,
+              "from": "ad7e",
+              "to": "ad56",
+              "delta": -40
+            },
+            {
+              "offset": 69,
+              "from": "d0db",
+              "to": "d094",
+              "delta": -71
+            },
+            {
+              "offset": 71,
+              "from": "ada2",
+              "to": "ad7a",
+              "delta": -40
+            },
+            {
+              "offset": 75,
+              "from": "de1b",
+              "to": "dd9e",
+              "delta": -125
+            },
+            {
+              "offset": 77,
+              "from": "ae16",
+              "to": "adee",
+              "delta": -40
+            },
+            {
+              "offset": 81,
+              "from": "c09c",
+              "to": "bfe3",
+              "delta": -185
+            },
+            {
+              "offset": 83,
+              "from": "ae73",
+              "to": "ae4b",
+              "delta": -40
+            },
+            {
+              "offset": 91,
+              "from": "ddcf",
+              "to": "dd52",
+              "delta": -125
+            },
+            {
+              "offset": 93,
+              "from": "b38a",
+              "to": "b2a9",
+              "delta": -225
+            },
+            {
+              "offset": 95,
+              "from": "b372",
+              "to": "b291",
+              "delta": -225
+            },
+            {
+              "offset": 101,
+              "from": "def8",
+              "to": "de7b",
+              "delta": -125
+            },
+            {
+              "offset": 103,
+              "from": "dd7a",
+              "to": "dcfd",
+              "delta": -125
+            },
+            {
+              "offset": 105,
+              "from": "ad7e",
+              "to": "ad56",
+              "delta": -40
+            },
+            {
+              "offset": 109,
+              "from": "b47c",
+              "to": "b39b",
+              "delta": -225
+            },
+            {
+              "offset": 113,
+              "from": "ad72",
+              "to": "ad4a",
+              "delta": -40
+            },
+            {
+              "offset": 117,
+              "from": "b488",
+              "to": "b3a7",
+              "delta": -225
+            },
+            {
+              "offset": 121,
+              "from": "b356",
+              "to": "b275",
+              "delta": -225
+            },
+            {
+              "offset": 123,
+              "from": "b4a0",
+              "to": "b3bf",
+              "delta": -225
+            },
+            {
+              "offset": 127,
+              "from": "b494",
+              "to": "b3b3",
+              "delta": -225
+            },
+            {
+              "offset": 133,
+              "from": "ae73",
+              "to": "ae4b",
+              "delta": -40
+            },
+            {
+              "offset": 139,
+              "from": "c075",
+              "to": "bfbc",
+              "delta": -185
+            },
+            {
+              "offset": 141,
+              "from": "bcc5",
+              "to": "bc0c",
+              "delta": -185
+            },
+            {
+              "offset": 147,
+              "from": "deea",
+              "to": "de6d",
+              "delta": -125
+            },
+            {
+              "offset": 151,
+              "from": "d0db",
+              "to": "d094",
+              "delta": -71
+            },
+            {
+              "offset": 153,
+              "from": "ada2",
+              "to": "ad7a",
+              "delta": -40
+            },
+            {
+              "offset": 157,
+              "from": "c09c",
+              "to": "bfe3",
+              "delta": -185
+            },
+            {
+              "offset": 159,
+              "from": "d166",
+              "to": "d109",
+              "delta": -93
+            },
+            {
+              "offset": 161,
+              "from": "ae16",
+              "to": "adee",
+              "delta": -40
+            },
+            {
+              "offset": 167,
+              "from": "ddcf",
+              "to": "dd52",
+              "delta": -125
+            },
+            {
+              "offset": 169,
+              "from": "b38a",
+              "to": "b2a9",
+              "delta": -225
+            },
+            {
+              "offset": 171,
+              "from": "b372",
+              "to": "b291",
+              "delta": -225
+            },
+            {
+              "offset": 177,
+              "from": "ded4",
+              "to": "de57",
+              "delta": -125
+            },
+            {
+              "offset": 179,
+              "from": "c0ba",
+              "to": "c001",
+              "delta": -185
+            },
+            {
+              "offset": 185,
+              "from": "deec",
+              "to": "de6f",
+              "delta": -125
+            },
+            {
+              "offset": 191,
+              "from": "debc",
+              "to": "de3f",
+              "delta": -125
+            },
+            {
+              "offset": 193,
+              "from": "b5ad",
+              "to": "b4cc",
+              "delta": -225
+            },
+            {
+              "offset": 199,
+              "from": "df06",
+              "to": "de89",
+              "delta": -125
+            },
+            {
+              "offset": 207,
+              "from": "df06",
+              "to": "de89",
+              "delta": -125
+            },
+            {
+              "offset": 209,
+              "from": "c0ba",
+              "to": "c001",
+              "delta": -185
+            },
+            {
+              "offset": 217,
+              "from": "de82",
+              "to": "de05",
+              "delta": -125
+            },
+            {
+              "offset": 223,
+              "from": "de42",
+              "to": "ddc5",
+              "delta": -125
+            }
+          ],
+          "diffOffsets": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            21,
+            25,
+            26,
+            27,
+            28,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            45,
+            51,
+            52,
+            53,
+            54,
+            57,
+            58,
+            61,
+            65,
+            69,
+            71,
+            75,
+            76,
+            77,
+            78,
+            81,
+            82,
+            83,
+            91,
+            93,
+            94,
+            95,
+            96,
+            101,
+            103,
+            104,
+            105,
+            109,
+            110,
+            113,
+            117,
+            118,
+            121,
+            122,
+            123,
+            124,
+            127,
+            128,
+            133,
+            139,
+            140,
+            141,
+            147,
+            151,
+            153,
+            157,
+            158,
+            159,
+            161,
+            162,
+            167,
+            169,
+            170,
+            171,
+            172,
+            177,
+            179,
+            185,
+            191,
+            193,
+            194,
+            199,
+            200,
+            207,
+            208,
+            209,
+            217,
+            223,
+            224
+          ]
+        },
+        {
+          "name": "MRTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 7,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4
+          ]
+        },
+        {
+          "name": "MCTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 7,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4
+          ]
+        },
+        {
+          "name": "MONSTERMASH",
+          "lengths": [
+            47,
+            47
+          ],
+          "equal": 30,
+          "exact": false,
+          "changedCellDeltas": {
+            "-225": 1,
+            "-125": 6,
+            "-185": 1,
+            "-40": 1
+          },
+          "changedCells": [
+            {
+              "offset": 1,
+              "from": "b470",
+              "to": "b38f",
+              "delta": -225
+            },
+            {
+              "offset": 11,
+              "from": "df2b",
+              "to": "deae",
+              "delta": -125
+            },
+            {
+              "offset": 17,
+              "from": "df1a",
+              "to": "de9d",
+              "delta": -125
+            },
+            {
+              "offset": 23,
+              "from": "dd04",
+              "to": "dc87",
+              "delta": -125
+            },
+            {
+              "offset": 25,
+              "from": "bca9",
+              "to": "bbf0",
+              "delta": -185
+            },
+            {
+              "offset": 31,
+              "from": "dd04",
+              "to": "dc87",
+              "delta": -125
+            },
+            {
+              "offset": 33,
+              "from": "ae91",
+              "to": "ae69",
+              "delta": -40
+            },
+            {
+              "offset": 39,
+              "from": "dd04",
+              "to": "dc87",
+              "delta": -125
+            },
+            {
+              "offset": 41,
+              "from": "de2f",
+              "to": "ddb2",
+              "delta": -125
+            }
+          ],
+          "diffOffsets": [
+            1,
+            2,
+            11,
+            12,
+            17,
+            18,
+            23,
+            24,
+            25,
+            26,
+            31,
+            32,
+            33,
+            39,
+            40,
+            41,
+            42
+          ]
+        },
+        {
+          "name": "BLUEFILL",
+          "lengths": [
+            17,
+            17
+          ],
+          "equal": 17,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        }
+      ]
+    },
+    {
+      "blocks": [
+        216,
+        238
+      ],
+      "rows": [
+        {
+          "name": "VISMONWRITE",
+          "lengths": [
+            74,
+            74
+          ],
+          "equal": 58,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4,
+            10,
+            11,
+            19,
+            20,
+            25,
+            26,
+            36,
+            37,
+            48,
+            49,
+            54,
+            55,
+            65,
+            66
+          ]
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "lengths": [
+            77,
+            77
+          ],
+          "equal": 56,
+          "exact": false,
+          "changedCellDeltas": {
+            "2318": 2,
+            "-55": 6,
+            "-237": 2,
+            "-257": 3,
+            "-83": 1
+          },
+          "changedCells": [
+            {
+              "offset": 1,
+              "from": "ad4b",
+              "to": "b659",
+              "delta": 2318
+            },
+            {
+              "offset": 7,
+              "from": "ad7e",
+              "to": "ad47",
+              "delta": -55
+            },
+            {
+              "offset": 11,
+              "from": "ad96",
+              "to": "ad5f",
+              "delta": -55
+            },
+            {
+              "offset": 13,
+              "from": "b0d3",
+              "to": "afe6",
+              "delta": -237
+            },
+            {
+              "offset": 29,
+              "from": "dd7b",
+              "to": "dc7a",
+              "delta": -257
+            },
+            {
+              "offset": 31,
+              "from": "ad58",
+              "to": "b666",
+              "delta": 2318
+            },
+            {
+              "offset": 37,
+              "from": "ad72",
+              "to": "ad3b",
+              "delta": -55
+            },
+            {
+              "offset": 41,
+              "from": "ad8a",
+              "to": "ad53",
+              "delta": -55
+            },
+            {
+              "offset": 43,
+              "from": "b0d3",
+              "to": "afe6",
+              "delta": -237
+            },
+            {
+              "offset": 57,
+              "from": "dd99",
+              "to": "dc98",
+              "delta": -257
+            },
+            {
+              "offset": 59,
+              "from": "ad7e",
+              "to": "ad47",
+              "delta": -55
+            },
+            {
+              "offset": 63,
+              "from": "ad72",
+              "to": "ad3b",
+              "delta": -55
+            },
+            {
+              "offset": 67,
+              "from": "cd6c",
+              "to": "cd19",
+              "delta": -83
+            },
+            {
+              "offset": 71,
+              "from": "dd7b",
+              "to": "dc7a",
+              "delta": -257
+            }
+          ],
+          "diffOffsets": [
+            1,
+            2,
+            7,
+            11,
+            13,
+            14,
+            29,
+            30,
+            31,
+            32,
+            37,
+            41,
+            43,
+            44,
+            57,
+            58,
+            59,
+            63,
+            67,
+            71,
+            72
+          ]
+        },
+        {
+          "name": "MONGO",
+          "lengths": [
+            67,
+            67
+          ],
+          "equal": 49,
+          "exact": false,
+          "changedCellDeltas": {
+            "-164": 1,
+            "-67": 4,
+            "-257": 5,
+            "-237": 1
+          },
+          "changedCells": [
+            {
+              "offset": 3,
+              "from": "c055",
+              "to": "bfb1",
+              "delta": -164
+            },
+            {
+              "offset": 5,
+              "from": "aec7",
+              "to": "ae84",
+              "delta": -67
+            },
+            {
+              "offset": 11,
+              "from": "ddf8",
+              "to": "dcf7",
+              "delta": -257
+            },
+            {
+              "offset": 13,
+              "from": "ae91",
+              "to": "ae4e",
+              "delta": -67
+            },
+            {
+              "offset": 19,
+              "from": "dd1f",
+              "to": "dc1e",
+              "delta": -257
+            },
+            {
+              "offset": 29,
+              "from": "ddf4",
+              "to": "dcf3",
+              "delta": -257
+            },
+            {
+              "offset": 33,
+              "from": "aec7",
+              "to": "ae84",
+              "delta": -67
+            },
+            {
+              "offset": 39,
+              "from": "de0c",
+              "to": "dd0b",
+              "delta": -257
+            },
+            {
+              "offset": 53,
+              "from": "de0c",
+              "to": "dd0b",
+              "delta": -257
+            },
+            {
+              "offset": 57,
+              "from": "aec7",
+              "to": "ae84",
+              "delta": -67
+            },
+            {
+              "offset": 63,
+              "from": "b372",
+              "to": "b285",
+              "delta": -237
+            }
+          ],
+          "diffOffsets": [
+            3,
+            4,
+            5,
+            11,
+            12,
+            13,
+            19,
+            20,
+            29,
+            30,
+            33,
+            39,
+            40,
+            53,
+            54,
+            57,
+            63,
+            64
+          ]
+        },
+        {
+          "name": "MONVEL",
+          "lengths": [
+            5,
+            5
+          ],
+          "equal": 5,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        },
+        {
+          "name": "MONSTER-TASK",
+          "lengths": [
+            227,
+            227
+          ],
+          "equal": 134,
+          "exact": false,
+          "changedCellDeltas": {
+            "2": 1,
+            "31": 2,
+            "2318": 2,
+            "-83": 3,
+            "-164": 6,
+            "-67": 3,
+            "-257": 16,
+            "-237": 13,
+            "-55": 8,
+            "-31": 2
+          },
+          "changedCells": [
+            {
+              "offset": 5,
+              "from": "bc69",
+              "to": "bc16",
+              "delta": -83
+            },
+            {
+              "offset": 7,
+              "from": "c075",
+              "to": "bfd1",
+              "delta": -164
+            },
+            {
+              "offset": 9,
+              "from": "ae91",
+              "to": "ae4e",
+              "delta": -67
+            },
+            {
+              "offset": 21,
+              "from": "bcc5",
+              "to": "bc72",
+              "delta": -83
+            },
+            {
+              "offset": 25,
+              "from": "de74",
+              "to": "dd73",
+              "delta": -257
+            },
+            {
+              "offset": 27,
+              "from": "b45c",
+              "to": "b36f",
+              "delta": -237
+            },
+            {
+              "offset": 35,
+              "from": "de64",
+              "to": "dd63",
+              "delta": -257
+            },
+            {
+              "offset": 37,
+              "from": "b0d3",
+              "to": "afe6",
+              "delta": -237
+            },
+            {
+              "offset": 39,
+              "from": "ad96",
+              "to": "ad5f",
+              "delta": -55
+            },
+            {
+              "offset": 43,
+              "from": "b0d3",
+              "to": "afe6",
+              "delta": -237
+            },
+            {
+              "offset": 45,
+              "from": "ad8a",
+              "to": "ad53",
+              "delta": -55
+            },
+            {
+              "offset": 51,
+              "from": "de6c",
+              "to": "dd6b",
+              "delta": -257
+            },
+            {
+              "offset": 53,
+              "from": "ad4b",
+              "to": "b659",
+              "delta": 2318
+            },
+            {
+              "offset": 57,
+              "from": "ad58",
+              "to": "b666",
+              "delta": 2318
+            },
+            {
+              "offset": 61,
+              "from": "ad72",
+              "to": "ad3b",
+              "delta": -55
+            },
+            {
+              "offset": 65,
+              "from": "ad7e",
+              "to": "ad47",
+              "delta": -55
+            },
+            {
+              "offset": 69,
+              "from": "d0db",
+              "to": "d0fa",
+              "delta": 31
+            },
+            {
+              "offset": 71,
+              "from": "ada2",
+              "to": "ad6b",
+              "delta": -55
+            },
+            {
+              "offset": 75,
+              "from": "de1b",
+              "to": "dd1a",
+              "delta": -257
+            },
+            {
+              "offset": 77,
+              "from": "ae16",
+              "to": "adf7",
+              "delta": -31
+            },
+            {
+              "offset": 81,
+              "from": "c09c",
+              "to": "bff8",
+              "delta": -164
+            },
+            {
+              "offset": 83,
+              "from": "ae73",
+              "to": "ae30",
+              "delta": -67
+            },
+            {
+              "offset": 91,
+              "from": "ddcf",
+              "to": "dcce",
+              "delta": -257
+            },
+            {
+              "offset": 93,
+              "from": "b38a",
+              "to": "b29d",
+              "delta": -237
+            },
+            {
+              "offset": 95,
+              "from": "b372",
+              "to": "b285",
+              "delta": -237
+            },
+            {
+              "offset": 101,
+              "from": "def8",
+              "to": "ddf7",
+              "delta": -257
+            },
+            {
+              "offset": 103,
+              "from": "dd7a",
+              "to": "dc79",
+              "delta": -257
+            },
+            {
+              "offset": 105,
+              "from": "ad7e",
+              "to": "ad47",
+              "delta": -55
+            },
+            {
+              "offset": 109,
+              "from": "b47c",
+              "to": "b38f",
+              "delta": -237
+            },
+            {
+              "offset": 113,
+              "from": "ad72",
+              "to": "ad3b",
+              "delta": -55
+            },
+            {
+              "offset": 117,
+              "from": "b488",
+              "to": "b39b",
+              "delta": -237
+            },
+            {
+              "offset": 121,
+              "from": "b356",
+              "to": "b269",
+              "delta": -237
+            },
+            {
+              "offset": 123,
+              "from": "b4a0",
+              "to": "b3b3",
+              "delta": -237
+            },
+            {
+              "offset": 127,
+              "from": "b494",
+              "to": "b3a7",
+              "delta": -237
+            },
+            {
+              "offset": 133,
+              "from": "ae73",
+              "to": "ae30",
+              "delta": -67
+            },
+            {
+              "offset": 139,
+              "from": "c075",
+              "to": "bfd1",
+              "delta": -164
+            },
+            {
+              "offset": 141,
+              "from": "bcc5",
+              "to": "bc72",
+              "delta": -83
+            },
+            {
+              "offset": 147,
+              "from": "deea",
+              "to": "dde9",
+              "delta": -257
+            },
+            {
+              "offset": 151,
+              "from": "d0db",
+              "to": "d0fa",
+              "delta": 31
+            },
+            {
+              "offset": 153,
+              "from": "ada2",
+              "to": "ad6b",
+              "delta": -55
+            },
+            {
+              "offset": 157,
+              "from": "c09c",
+              "to": "bff8",
+              "delta": -164
+            },
+            {
+              "offset": 159,
+              "from": "d166",
+              "to": "d168",
+              "delta": 2
+            },
+            {
+              "offset": 161,
+              "from": "ae16",
+              "to": "adf7",
+              "delta": -31
+            },
+            {
+              "offset": 167,
+              "from": "ddcf",
+              "to": "dcce",
+              "delta": -257
+            },
+            {
+              "offset": 169,
+              "from": "b38a",
+              "to": "b29d",
+              "delta": -237
+            },
+            {
+              "offset": 171,
+              "from": "b372",
+              "to": "b285",
+              "delta": -237
+            },
+            {
+              "offset": 177,
+              "from": "ded4",
+              "to": "ddd3",
+              "delta": -257
+            },
+            {
+              "offset": 179,
+              "from": "c0ba",
+              "to": "c016",
+              "delta": -164
+            },
+            {
+              "offset": 185,
+              "from": "deec",
+              "to": "ddeb",
+              "delta": -257
+            },
+            {
+              "offset": 191,
+              "from": "debc",
+              "to": "ddbb",
+              "delta": -257
+            },
+            {
+              "offset": 193,
+              "from": "b5ad",
+              "to": "b4c0",
+              "delta": -237
+            },
+            {
+              "offset": 199,
+              "from": "df06",
+              "to": "de05",
+              "delta": -257
+            },
+            {
+              "offset": 207,
+              "from": "df06",
+              "to": "de05",
+              "delta": -257
+            },
+            {
+              "offset": 209,
+              "from": "c0ba",
+              "to": "c016",
+              "delta": -164
+            },
+            {
+              "offset": 217,
+              "from": "de82",
+              "to": "dd81",
+              "delta": -257
+            },
+            {
+              "offset": 223,
+              "from": "de42",
+              "to": "dd41",
+              "delta": -257
+            }
+          ],
+          "diffOffsets": [
+            5,
+            7,
+            8,
+            9,
+            21,
+            25,
+            26,
+            27,
+            28,
+            35,
+            36,
+            37,
+            38,
+            39,
+            43,
+            44,
+            45,
+            51,
+            52,
+            53,
+            54,
+            57,
+            58,
+            61,
+            65,
+            69,
+            71,
+            75,
+            76,
+            77,
+            78,
+            81,
+            82,
+            83,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            101,
+            102,
+            103,
+            104,
+            105,
+            109,
+            110,
+            113,
+            117,
+            118,
+            121,
+            122,
+            123,
+            124,
+            127,
+            128,
+            133,
+            139,
+            140,
+            141,
+            147,
+            148,
+            151,
+            153,
+            157,
+            158,
+            159,
+            161,
+            162,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            177,
+            178,
+            179,
+            185,
+            186,
+            191,
+            192,
+            193,
+            194,
+            199,
+            200,
+            207,
+            208,
+            209,
+            217,
+            218,
+            223,
+            224
+          ]
+        },
+        {
+          "name": "MRTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 7,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4
+          ]
+        },
+        {
+          "name": "MCTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 7,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            4
+          ]
+        },
+        {
+          "name": "MONSTERMASH",
+          "lengths": [
+            47,
+            63
+          ],
+          "equal": 19,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            1,
+            2,
+            11,
+            12,
+            17,
+            18,
+            23,
+            24,
+            25,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "name": "BLUEFILL",
+          "lengths": [
+            17,
+            17
+          ],
+          "equal": 17,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        }
+      ]
+    },
+    {
+      "blocks": [
+        234,
+        238
+      ],
+      "rows": [
+        {
+          "name": "VISMONWRITE",
+          "lengths": [
+            74,
+            74
+          ],
+          "equal": 66,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3,
+            10,
+            19,
+            25,
+            36,
+            48,
+            54,
+            65
+          ]
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "lengths": [
+            77,
+            77
+          ],
+          "equal": 61,
+          "exact": false,
+          "changedCellDeltas": {
+            "64": 2,
+            "102": 1,
+            "-15": 6,
+            "-12": 2,
+            "-132": 3
+          },
+          "changedCells": [
+            {
+              "offset": 1,
+              "from": "b619",
+              "to": "b659",
+              "delta": 64
+            },
+            {
+              "offset": 7,
+              "from": "ad56",
+              "to": "ad47",
+              "delta": -15
+            },
+            {
+              "offset": 11,
+              "from": "ad6e",
+              "to": "ad5f",
+              "delta": -15
+            },
+            {
+              "offset": 13,
+              "from": "aff2",
+              "to": "afe6",
+              "delta": -12
+            },
+            {
+              "offset": 29,
+              "from": "dcfe",
+              "to": "dc7a",
+              "delta": -132
+            },
+            {
+              "offset": 31,
+              "from": "b626",
+              "to": "b666",
+              "delta": 64
+            },
+            {
+              "offset": 37,
+              "from": "ad4a",
+              "to": "ad3b",
+              "delta": -15
+            },
+            {
+              "offset": 41,
+              "from": "ad62",
+              "to": "ad53",
+              "delta": -15
+            },
+            {
+              "offset": 43,
+              "from": "aff2",
+              "to": "afe6",
+              "delta": -12
+            },
+            {
+              "offset": 57,
+              "from": "dd1c",
+              "to": "dc98",
+              "delta": -132
+            },
+            {
+              "offset": 59,
+              "from": "ad56",
+              "to": "ad47",
+              "delta": -15
+            },
+            {
+              "offset": 63,
+              "from": "ad4a",
+              "to": "ad3b",
+              "delta": -15
+            },
+            {
+              "offset": 67,
+              "from": "ccb3",
+              "to": "cd19",
+              "delta": 102
+            },
+            {
+              "offset": 71,
+              "from": "dcfe",
+              "to": "dc7a",
+              "delta": -132
+            }
+          ],
+          "diffOffsets": [
+            1,
+            7,
+            11,
+            13,
+            29,
+            31,
+            37,
+            41,
+            43,
+            57,
+            58,
+            59,
+            63,
+            67,
+            68,
+            71
+          ]
+        },
+        {
+          "name": "MONGO",
+          "lengths": [
+            67,
+            67
+          ],
+          "equal": 54,
+          "exact": false,
+          "changedCellDeltas": {
+            "21": 1,
+            "-27": 4,
+            "-132": 5,
+            "-12": 1
+          },
+          "changedCells": [
+            {
+              "offset": 3,
+              "from": "bf9c",
+              "to": "bfb1",
+              "delta": 21
+            },
+            {
+              "offset": 5,
+              "from": "ae9f",
+              "to": "ae84",
+              "delta": -27
+            },
+            {
+              "offset": 11,
+              "from": "dd7b",
+              "to": "dcf7",
+              "delta": -132
+            },
+            {
+              "offset": 13,
+              "from": "ae69",
+              "to": "ae4e",
+              "delta": -27
+            },
+            {
+              "offset": 19,
+              "from": "dca2",
+              "to": "dc1e",
+              "delta": -132
+            },
+            {
+              "offset": 29,
+              "from": "dd77",
+              "to": "dcf3",
+              "delta": -132
+            },
+            {
+              "offset": 33,
+              "from": "ae9f",
+              "to": "ae84",
+              "delta": -27
+            },
+            {
+              "offset": 39,
+              "from": "dd8f",
+              "to": "dd0b",
+              "delta": -132
+            },
+            {
+              "offset": 53,
+              "from": "dd8f",
+              "to": "dd0b",
+              "delta": -132
+            },
+            {
+              "offset": 57,
+              "from": "ae9f",
+              "to": "ae84",
+              "delta": -27
+            },
+            {
+              "offset": 63,
+              "from": "b291",
+              "to": "b285",
+              "delta": -12
+            }
+          ],
+          "diffOffsets": [
+            3,
+            5,
+            11,
+            12,
+            13,
+            19,
+            29,
+            30,
+            33,
+            39,
+            53,
+            57,
+            63
+          ]
+        },
+        {
+          "name": "MONVEL",
+          "lengths": [
+            5,
+            5
+          ],
+          "equal": 5,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        },
+        {
+          "name": "MONSTER-TASK",
+          "lengths": [
+            227,
+            227
+          ],
+          "equal": 162,
+          "exact": false,
+          "changedCellDeltas": {
+            "9": 2,
+            "21": 6,
+            "64": 2,
+            "95": 1,
+            "102": 5,
+            "-27": 3,
+            "-132": 16,
+            "-12": 13,
+            "-15": 8
+          },
+          "changedCells": [
+            {
+              "offset": 5,
+              "from": "bbb0",
+              "to": "bc16",
+              "delta": 102
+            },
+            {
+              "offset": 7,
+              "from": "bfbc",
+              "to": "bfd1",
+              "delta": 21
+            },
+            {
+              "offset": 9,
+              "from": "ae69",
+              "to": "ae4e",
+              "delta": -27
+            },
+            {
+              "offset": 21,
+              "from": "bc0c",
+              "to": "bc72",
+              "delta": 102
+            },
+            {
+              "offset": 25,
+              "from": "ddf7",
+              "to": "dd73",
+              "delta": -132
+            },
+            {
+              "offset": 27,
+              "from": "b37b",
+              "to": "b36f",
+              "delta": -12
+            },
+            {
+              "offset": 35,
+              "from": "dde7",
+              "to": "dd63",
+              "delta": -132
+            },
+            {
+              "offset": 37,
+              "from": "aff2",
+              "to": "afe6",
+              "delta": -12
+            },
+            {
+              "offset": 39,
+              "from": "ad6e",
+              "to": "ad5f",
+              "delta": -15
+            },
+            {
+              "offset": 43,
+              "from": "aff2",
+              "to": "afe6",
+              "delta": -12
+            },
+            {
+              "offset": 45,
+              "from": "ad62",
+              "to": "ad53",
+              "delta": -15
+            },
+            {
+              "offset": 51,
+              "from": "ddef",
+              "to": "dd6b",
+              "delta": -132
+            },
+            {
+              "offset": 53,
+              "from": "b619",
+              "to": "b659",
+              "delta": 64
+            },
+            {
+              "offset": 57,
+              "from": "b626",
+              "to": "b666",
+              "delta": 64
+            },
+            {
+              "offset": 61,
+              "from": "ad4a",
+              "to": "ad3b",
+              "delta": -15
+            },
+            {
+              "offset": 65,
+              "from": "ad56",
+              "to": "ad47",
+              "delta": -15
+            },
+            {
+              "offset": 69,
+              "from": "d094",
+              "to": "d0fa",
+              "delta": 102
+            },
+            {
+              "offset": 71,
+              "from": "ad7a",
+              "to": "ad6b",
+              "delta": -15
+            },
+            {
+              "offset": 75,
+              "from": "dd9e",
+              "to": "dd1a",
+              "delta": -132
+            },
+            {
+              "offset": 77,
+              "from": "adee",
+              "to": "adf7",
+              "delta": 9
+            },
+            {
+              "offset": 81,
+              "from": "bfe3",
+              "to": "bff8",
+              "delta": 21
+            },
+            {
+              "offset": 83,
+              "from": "ae4b",
+              "to": "ae30",
+              "delta": -27
+            },
+            {
+              "offset": 91,
+              "from": "dd52",
+              "to": "dcce",
+              "delta": -132
+            },
+            {
+              "offset": 93,
+              "from": "b2a9",
+              "to": "b29d",
+              "delta": -12
+            },
+            {
+              "offset": 95,
+              "from": "b291",
+              "to": "b285",
+              "delta": -12
+            },
+            {
+              "offset": 101,
+              "from": "de7b",
+              "to": "ddf7",
+              "delta": -132
+            },
+            {
+              "offset": 103,
+              "from": "dcfd",
+              "to": "dc79",
+              "delta": -132
+            },
+            {
+              "offset": 105,
+              "from": "ad56",
+              "to": "ad47",
+              "delta": -15
+            },
+            {
+              "offset": 109,
+              "from": "b39b",
+              "to": "b38f",
+              "delta": -12
+            },
+            {
+              "offset": 113,
+              "from": "ad4a",
+              "to": "ad3b",
+              "delta": -15
+            },
+            {
+              "offset": 117,
+              "from": "b3a7",
+              "to": "b39b",
+              "delta": -12
+            },
+            {
+              "offset": 121,
+              "from": "b275",
+              "to": "b269",
+              "delta": -12
+            },
+            {
+              "offset": 123,
+              "from": "b3bf",
+              "to": "b3b3",
+              "delta": -12
+            },
+            {
+              "offset": 127,
+              "from": "b3b3",
+              "to": "b3a7",
+              "delta": -12
+            },
+            {
+              "offset": 133,
+              "from": "ae4b",
+              "to": "ae30",
+              "delta": -27
+            },
+            {
+              "offset": 139,
+              "from": "bfbc",
+              "to": "bfd1",
+              "delta": 21
+            },
+            {
+              "offset": 141,
+              "from": "bc0c",
+              "to": "bc72",
+              "delta": 102
+            },
+            {
+              "offset": 147,
+              "from": "de6d",
+              "to": "dde9",
+              "delta": -132
+            },
+            {
+              "offset": 151,
+              "from": "d094",
+              "to": "d0fa",
+              "delta": 102
+            },
+            {
+              "offset": 153,
+              "from": "ad7a",
+              "to": "ad6b",
+              "delta": -15
+            },
+            {
+              "offset": 157,
+              "from": "bfe3",
+              "to": "bff8",
+              "delta": 21
+            },
+            {
+              "offset": 159,
+              "from": "d109",
+              "to": "d168",
+              "delta": 95
+            },
+            {
+              "offset": 161,
+              "from": "adee",
+              "to": "adf7",
+              "delta": 9
+            },
+            {
+              "offset": 167,
+              "from": "dd52",
+              "to": "dcce",
+              "delta": -132
+            },
+            {
+              "offset": 169,
+              "from": "b2a9",
+              "to": "b29d",
+              "delta": -12
+            },
+            {
+              "offset": 171,
+              "from": "b291",
+              "to": "b285",
+              "delta": -12
+            },
+            {
+              "offset": 177,
+              "from": "de57",
+              "to": "ddd3",
+              "delta": -132
+            },
+            {
+              "offset": 179,
+              "from": "c001",
+              "to": "c016",
+              "delta": 21
+            },
+            {
+              "offset": 185,
+              "from": "de6f",
+              "to": "ddeb",
+              "delta": -132
+            },
+            {
+              "offset": 191,
+              "from": "de3f",
+              "to": "ddbb",
+              "delta": -132
+            },
+            {
+              "offset": 193,
+              "from": "b4cc",
+              "to": "b4c0",
+              "delta": -12
+            },
+            {
+              "offset": 199,
+              "from": "de89",
+              "to": "de05",
+              "delta": -132
+            },
+            {
+              "offset": 207,
+              "from": "de89",
+              "to": "de05",
+              "delta": -132
+            },
+            {
+              "offset": 209,
+              "from": "c001",
+              "to": "c016",
+              "delta": 21
+            },
+            {
+              "offset": 217,
+              "from": "de05",
+              "to": "dd81",
+              "delta": -132
+            },
+            {
+              "offset": 223,
+              "from": "ddc5",
+              "to": "dd41",
+              "delta": -132
+            }
+          ],
+          "diffOffsets": [
+            5,
+            6,
+            7,
+            9,
+            21,
+            25,
+            27,
+            35,
+            37,
+            39,
+            43,
+            45,
+            51,
+            53,
+            57,
+            61,
+            65,
+            69,
+            71,
+            75,
+            77,
+            81,
+            83,
+            91,
+            92,
+            93,
+            95,
+            101,
+            102,
+            103,
+            105,
+            109,
+            113,
+            117,
+            121,
+            123,
+            127,
+            133,
+            139,
+            141,
+            147,
+            148,
+            151,
+            153,
+            157,
+            159,
+            161,
+            167,
+            168,
+            169,
+            171,
+            177,
+            178,
+            179,
+            185,
+            186,
+            191,
+            192,
+            193,
+            199,
+            207,
+            209,
+            217,
+            218,
+            223
+          ]
+        },
+        {
+          "name": "MRTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 8,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3
+          ]
+        },
+        {
+          "name": "MCTBL",
+          "lengths": [
+            9,
+            9
+          ],
+          "equal": 8,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            3
+          ]
+        },
+        {
+          "name": "MONSTERMASH",
+          "lengths": [
+            47,
+            63
+          ],
+          "equal": 21,
+          "exact": false,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": [
+            1,
+            11,
+            17,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        {
+          "name": "BLUEFILL",
+          "lengths": [
+            17,
+            17
+          ],
+          "equal": 17,
+          "exact": true,
+          "changedCellDeltas": {},
+          "changedCells": [],
+          "diffOffsets": []
+        }
+      ]
+    }
+  ],
+  "bodies": [
+    {
+      "block": 216,
+      "records": [
+        {
+          "name": "HOTFLIP",
+          "physical": "36061",
+          "header": "dc61",
+          "xt": "dc6b",
+          "op": "cd",
+          "body": "cd 88 00 8d e4"
+        },
+        {
+          "name": "HOTROD",
+          "physical": "36070",
+          "header": "dc70",
+          "xt": "dc79",
+          "op": "cd",
+          "body": "cd 88 00 7e dc fd cb 04 56 c8 cd ae 89 fd cb 24 6e fd cb 24 ae ca 9a dc fd 6e 08 fd 66 09 cd ca a4 c9"
+        },
+        {
+          "name": "MIS-INT",
+          "physical": "3609b",
+          "header": "dc9b",
+          "xt": "dca5",
+          "op": "cd",
+          "body": "cd 88 00 aa dc f5 c5 d5 e5 d9 08 f5 c5 d5 e5 fd e5 dd e5 21 8d e4 7e 3c e6 01 77 c2 cd dc fd 21 fc fe cd 96 d9 c3 d1 dc fd 21 7f fe 3e 02 cd 7e dc c3 67 83"
+        },
+        {
+          "name": "MYPUP",
+          "physical": "360d9",
+          "header": "dcd9",
+          "xt": "dce1",
+          "op": "cf",
+          "body": "cf ac a3 a5 dc 7d 3b 9c 01 95 00 ff ff d7 36 92 04 c4 00"
+        },
+        {
+          "name": "INDEX:MONSTER",
+          "physical": "360f4",
+          "header": "dcf4",
+          "xt": "dd04",
+          "op": "cf",
+          "body": "cf 0b b2 d8 04 b9 b1 58 01 ca 01 c4 00"
+        },
+        {
+          "name": "VISMONWRITE",
+          "physical": "36111",
+          "header": "dd11",
+          "xt": "dd1f",
+          "op": "cd",
+          "body": "cd 88 00 24 dd fd cb 24 56 c2 3a dd fd 7e 37 fd b6 36 ca 37 dd cd 20 81 c3 3e dd fd cb 24 96 fd cb 24 4e c2 62 dd db 08 cd e2 80 fd cb 10 46 ca 5f dd db 08 a7 c2 5f dd fd cb 12 ce fd cb 10 ee c3 66 dd fd cb 24 8e c3 b3 81"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "36169",
+          "header": "dd69",
+          "xt": "dd7a",
+          "op": "cf",
+          "body": "cf 4b ad 42 8c 0f 01 7e ad 41 a5 96 ad d3 b0 74 a5 ca 01 33 02 95 00 02 00 dd 02 cd 05 7b dd 58 ad 42 8c 0f 01 72 ad 41 a5 8a ad d3 b0 74 a5 ca 01 33 02 03 01 dd 02 cd 05 99 dd 7e ad 34 a5 72 ad 34 a5 6c cd cd 05 7b dd d0 04 c4 00"
+        },
+        {
+          "name": "MONGO",
+          "physical": "361c7",
+          "header": "ddc7",
+          "xt": "ddcf",
+          "op": "cf",
+          "body": "cf ec 91 55 c0 c7 ae 34 a5 cd 05 f8 dd 91 ae 1b a5 18 97 1f dd 54 a4 cb 30 1f 92 cd 05 f4 dd f9 00 c7 ae 41 a5 bb 05 0c de 6e a6 18 97 14 8a cb 30 1f 92 cd 05 0c de 03 01 c7 ae 41 a5 cb 30 72 b3 c4 00"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "36212",
+          "header": "de12",
+          "xt": "de1b",
+          "op": "cd",
+          "body": "cd 88 00 60 00"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "36220",
+          "header": "de20",
+          "xt": "de2f",
+          "op": "cf",
+          "body": "cf c6 86 cb 30 69 bc 75 c0 91 ae 1b a5 18 97 28 9c 1e 9d cb 30 c5 bc cd 05 74 de 5c b4 91 01 42 8c cd 05 64 de d3 b0 96 ad 74 a5 d3 b0 8a ad 74 a5 bb 05 6c de 4b ad 42 8c 58 ad 42 8c 72 ad 41 a5 7e ad 41 a5 db d0 a2 ad 41 a5 1b de 16 ae 27 a5 9c c0 73 ae 0f a5 04 90 95 00 cf dd 8a b3 72 b3 5f 90 cd 05 f8 de 7a dd 7e ad 34 a5 7c b4 a8 01 72 ad 34 a5 88 b4 a8 01 56 b3 a0 b4 a8 01 94 b4 a8 01 f9 00 73 ae 41 a5 37 90 75 c0 c5 bc 37 03 cd 05 ea de 37 9d db d0 a2 ad 41 a5 9c c0 66 d1 16 ae 27 a5 95 00 cf dd 8a b3 72 b3 80 91 cd 05 d4 de ba c0 f9 00 bb 05 ec de 03 01 cd 05 bc de ad b5 03 01 bb 05 06 df f9 00 80 91 cd 05 06 df ba c0 2a 01 03 01 cd 05 82 de f9 00 cd 05 42 de c4 00"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "36312",
+          "header": "df12",
+          "xt": "df1a",
+          "op": "cd",
+          "body": "cd eb 00 1f df 00 00 02 02"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "36323",
+          "header": "df23",
+          "xt": "df2b",
+          "op": "cd",
+          "body": "cd eb 00 30 df 00 06 00 06"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "36334",
+          "header": "df34",
+          "xt": "df42",
+          "op": "cf",
+          "body": "cf 70 b4 85 01 f9 00 9e 03 f2 03 2b df 91 01 f2 03 1a df 91 01 f2 03 04 dd a9 bc 97 ab f2 03 04 dd 91 ae 66 a5 f2 03 04 dd 2f de c0 03 c4 00"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "36371",
+          "header": "df71",
+          "xt": "df7c",
+          "op": "cf",
+          "body": "cf 95 00 ff ff 95 00 00 40 95 00 c0 08 d3 8a c4 00"
+        }
+      ]
+    },
+    {
+      "block": 234,
+      "records": [
+        {
+          "name": "MIS-INT",
+          "physical": "3a81e",
+          "header": "dc1e",
+          "xt": "dc28",
+          "op": "cd",
+          "body": "cd 88 00 2d dc f5 c5 d5 e5 d9 08 f5 c5 d5 e5 fd e5 dd e5 21 d0 e2 7e 3c e6 01 77 c2 50 dc fd 21 76 f3 cd 19 d9 c3 54 dc fd 21 f9 f2 3e 02 cd 01 dc c3 67 83"
+        },
+        {
+          "name": "MYPUP",
+          "physical": "3a85c",
+          "header": "dc5c",
+          "xt": "dc64",
+          "op": "cf",
+          "body": "cf ac a3 28 dc 7d 3b 9c 01 95 00 ff ff d7 36 92 04 c4 00"
+        },
+        {
+          "name": "INDEX:MONSTER",
+          "physical": "3a877",
+          "header": "dc77",
+          "xt": "dc87",
+          "op": "cf",
+          "body": "cf 2a b1 d8 04 d8 b0 58 01 ca 01 c4 00"
+        },
+        {
+          "name": "VISMONWRITE",
+          "physical": "3a894",
+          "header": "dc94",
+          "xt": "dca2",
+          "op": "cd",
+          "body": "cd 88 00 a7 dc fd cb 24 56 c2 bd dc fd 7e 37 fd b6 36 ca ba dc cd 20 81 c3 c1 dc fd cb 24 96 fd cb 24 4e c2 e5 dc db 08 cd e2 80 fd cb 10 46 ca e2 dc db 08 a7 c2 e2 dc fd cb 12 ce fd cb 10 ee c3 e9 dc fd cb 24 8e c3 b3 81"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "3a8ec",
+          "header": "dcec",
+          "xt": "dcfd",
+          "op": "cf",
+          "body": "cf 19 b6 42 8c 0f 01 56 ad 41 a5 6e ad f2 af 74 a5 ca 01 33 02 95 00 02 00 dd 02 cd 05 fe dc 26 b6 42 8c 0f 01 4a ad 41 a5 62 ad f2 af 74 a5 ca 01 33 02 03 01 dd 02 cd 05 1c dd 56 ad 34 a5 4a ad 34 a5 b3 cc cd 05 fe dc d0 04 c4 00"
+        },
+        {
+          "name": "MONGO",
+          "physical": "3a94a",
+          "header": "dd4a",
+          "xt": "dd52",
+          "op": "cf",
+          "body": "cf ec 91 9c bf 9f ae 34 a5 cd 05 7b dd 69 ae 1b a5 18 97 a2 dc 54 a4 cb 30 1f 92 cd 05 77 dd f9 00 9f ae 41 a5 bb 05 8f dd 6e a6 18 97 14 8a cb 30 1f 92 cd 05 8f dd 03 01 9f ae 41 a5 cb 30 91 b2 c4 00"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "3a995",
+          "header": "dd95",
+          "xt": "dd9e",
+          "op": "cd",
+          "body": "cd 88 00 60 00"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "3a9a3",
+          "header": "dda3",
+          "xt": "ddb2",
+          "op": "cf",
+          "body": "cf c6 86 cb 30 b0 bb bc bf 69 ae 1b a5 18 97 28 9c 1e 9d cb 30 0c bc cd 05 f7 dd 7b b3 91 01 42 8c cd 05 e7 dd f2 af 6e ad 74 a5 f2 af 62 ad 74 a5 bb 05 ef dd 19 b6 42 8c 26 b6 42 8c 4a ad 41 a5 56 ad 41 a5 94 d0 7a ad 41 a5 9e dd ee ad 27 a5 e3 bf 4b ae 0f a5 04 90 95 00 52 dd a9 b2 91 b2 5f 90 cd 05 7b de fd dc 56 ad 34 a5 9b b3 a8 01 4a ad 34 a5 a7 b3 a8 01 75 b2 bf b3 a8 01 b3 b3 a8 01 f9 00 4b ae 41 a5 37 90 bc bf 0c bc 37 03 cd 05 6d de 37 9d 94 d0 7a ad 41 a5 e3 bf 09 d1 ee ad 27 a5 95 00 52 dd a9 b2 91 b2 80 91 cd 05 57 de 01 c0 f9 00 bb 05 6f de 03 01 cd 05 3f de cc b4 03 01 bb 05 89 de f9 00 80 91 cd 05 89 de 01 c0 2a 01 03 01 cd 05 05 de f9 00 cd 05 c5 dd c4 00"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "3aa95",
+          "header": "de95",
+          "xt": "de9d",
+          "op": "cd",
+          "body": "cd eb 00 a2 de 00 00 02 02"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "3aaa6",
+          "header": "dea6",
+          "xt": "deae",
+          "op": "cd",
+          "body": "cd eb 00 b3 de 00 06 00 06"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "3aab7",
+          "header": "deb7",
+          "xt": "dec5",
+          "op": "cf",
+          "body": "cf 8f b3 85 01 f9 00 9e 03 f2 03 ae de 91 01 f2 03 9d de 91 01 f2 03 87 dc f0 bb 97 ab f2 03 87 dc 69 ae 66 a5 f2 03 87 dc b2 dd c0 03 c4 00"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "3aaf4",
+          "header": "def4",
+          "xt": "deff",
+          "op": "cf",
+          "body": "cf 95 00 ff ff 95 00 00 40 95 00 c0 08 d3 8a c4 00"
+        }
+      ]
+    },
+    {
+      "block": 238,
+      "records": [
+        {
+          "name": "VISMONWRITE",
+          "physical": "3b810",
+          "header": "dc10",
+          "xt": "dc1e",
+          "op": "cd",
+          "body": "cd 88 00 23 dc fd cb 24 56 c2 39 dc fd 7e 37 fd b6 36 ca 36 dc cd 20 81 c3 3d dc fd cb 24 96 fd cb 24 4e c2 61 dc db 08 cd e2 80 fd cb 10 46 ca 5e dc db 08 a7 c2 5e dc fd cb 12 ce fd cb 10 ee c3 65 dc fd cb 24 8e c3 b3 81"
+        },
+        {
+          "name": "BANISH:MONSTER",
+          "physical": "3b868",
+          "header": "dc68",
+          "xt": "dc79",
+          "op": "cf",
+          "body": "cf 59 b6 42 8c 0f 01 47 ad 41 a5 5f ad e6 af 74 a5 ca 01 33 02 95 00 02 00 dd 02 cd 05 7a dc 66 b6 42 8c 0f 01 3b ad 41 a5 53 ad e6 af 74 a5 ca 01 33 02 03 01 dd 02 cd 05 98 dc 47 ad 34 a5 3b ad 34 a5 19 cd cd 05 7a dc d0 04 c4 00"
+        },
+        {
+          "name": "MONGO",
+          "physical": "3b8c6",
+          "header": "dcc6",
+          "xt": "dcce",
+          "op": "cf",
+          "body": "cf ec 91 b1 bf 84 ae 34 a5 cd 05 f7 dc 4e ae 1b a5 18 97 1e dc 54 a4 cb 30 1f 92 cd 05 f3 dc f9 00 84 ae 41 a5 bb 05 0b dd 6e a6 18 97 14 8a cb 30 1f 92 cd 05 0b dd 03 01 84 ae 41 a5 cb 30 85 b2 c4 00"
+        },
+        {
+          "name": "MONVEL",
+          "physical": "3b911",
+          "header": "dd11",
+          "xt": "dd1a",
+          "op": "cd",
+          "body": "cd 88 00 60 00"
+        },
+        {
+          "name": "MONSTER-TASK",
+          "physical": "3b91f",
+          "header": "dd1f",
+          "xt": "dd2e",
+          "op": "cf",
+          "body": "cf c6 86 cb 30 16 bc d1 bf 4e ae 1b a5 18 97 28 9c 1e 9d cb 30 72 bc cd 05 73 dd 6f b3 91 01 42 8c cd 05 63 dd e6 af 5f ad 74 a5 e6 af 53 ad 74 a5 bb 05 6b dd 59 b6 42 8c 66 b6 42 8c 3b ad 41 a5 47 ad 41 a5 fa d0 6b ad 41 a5 1a dd f7 ad 27 a5 f8 bf 30 ae 0f a5 04 90 95 00 ce dc 9d b2 85 b2 5f 90 cd 05 f7 dd 79 dc 47 ad 34 a5 8f b3 a8 01 3b ad 34 a5 9b b3 a8 01 69 b2 b3 b3 a8 01 a7 b3 a8 01 f9 00 30 ae 41 a5 37 90 d1 bf 72 bc 37 03 cd 05 e9 dd 37 9d fa d0 6b ad 41 a5 f8 bf 68 d1 f7 ad 27 a5 95 00 ce dc 9d b2 85 b2 80 91 cd 05 d3 dd 16 c0 f9 00 bb 05 eb dd 03 01 cd 05 bb dd c0 b4 03 01 bb 05 05 de f9 00 80 91 cd 05 05 de 16 c0 2a 01 03 01 cd 05 81 dd f9 00 cd 05 41 dd c4 00"
+        },
+        {
+          "name": "MRTBL",
+          "physical": "3ba11",
+          "header": "de11",
+          "xt": "de19",
+          "op": "cd",
+          "body": "cd eb 00 1e de 00 00 02 02"
+        },
+        {
+          "name": "MCTBL",
+          "physical": "3ba22",
+          "header": "de22",
+          "xt": "de2a",
+          "op": "cd",
+          "body": "cd eb 00 2f de 00 06 00 06"
+        },
+        {
+          "name": "MONSTERMASH",
+          "physical": "3ba33",
+          "header": "de33",
+          "xt": "de41",
+          "op": "cf",
+          "body": "cf 83 b3 85 01 f9 00 9e 03 f2 03 2a de 91 01 f2 03 19 de 91 01 f2 03 03 dc 56 bc 95 00 02 00 42 8c cd 05 6c de 97 ab bb 05 6e de 97 ab f2 03 03 dc 4e ae 66 a5 f2 03 03 dc 2e dd c0 03 c4 00"
+        },
+        {
+          "name": "VSCR",
+          "physical": "3ba80",
+          "header": "de80",
+          "xt": "de87",
+          "op": "cf",
+          "body": "cf f9 00 95 00 40 3c 95 00 c0 43 34 a3 c4 00"
+        },
+        {
+          "name": "BLUEFILL",
+          "physical": "3ba96",
+          "header": "de96",
+          "xt": "dea1",
+          "op": "cf",
+          "body": "cf 95 00 ff ff 95 00 00 40 95 00 c0 08 d3 8a c4 00"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "addr": "125a",
+      "byte": "03",
+      "sum": 255,
+      "withoutCandidate": 252
+    },
+    {
+      "addr": "2226",
+      "byte": "6a",
+      "sum": 255,
+      "withoutCandidate": 149
+    },
+    {
+      "addr": "8924",
+      "byte": "95",
+      "sum": 255,
+      "withoutCandidate": 106
+    },
+    {
+      "addr": "9939",
+      "byte": "51",
+      "sum": 255,
+      "withoutCandidate": 174
+    },
+    {
+      "addr": "dbbf",
+      "byte": "6d",
+      "sum": 255,
+      "withoutCandidate": 146
+    }
+  ],
+  "table": [
+    {
+      "addr": "3f67",
+      "bytes": "03 23 62 83 02 82 22 42 72 32 00 00 00 00 00 00 00 00 01 32 32 33 00 00"
+    },
+    {
+      "addr": "dcda",
+      "bytes": "04 33 41 83 03 60 22 50 82 52 00 00 00 01 23 33 00 00 01 22 30 30 00 00"
+    },
+    {
+      "addr": "dd8b",
+      "bytes": "0e 22 61 83 03 90 05 52 a5 52 00 00 13 23 00 01 23 30 30 5f 05 f0 12 01"
+    },
+    {
+      "addr": "05ff",
+      "bytes": "f7 73 23 73 e1 11 50 00 19 d1 15 20 e9 18 3a cb 77 28 1c d5 e5 0a 77 2b"
+    },
+    {
+      "addr": "8203",
+      "bytes": "03 05 f4 57 c0 82 91 00 e1 11 00 82 91 00 f4 51 00 08 08 03 10 0f f0 00"
+    }
+  ],
+  "tableRaw": "67 3f da dc 8b dd 8b dd ff 05 03 82",
+  "sourceTable": "        DB      $22,$02\n\n; ?? pointed to by MAZELST then looked up by MAKE:MAZE for ??\nLDFF4:  DW      $3F67           ; points to \"?? MAZE Data somehow !!\" at end of Low ROM !!\n        DW      $DCDA           ; points to \"more MAZE Data and ??\" !! at end of High ROM !!\n        DW      $DD8B           ; points to ?? at end of High ROM !!\n        DW      $DD8B           ; points to SAME !!\n        DW      $05FF           ; odd, points to a \"RST $30\" which leads to \"re-start Robby Roto here\" code ??\n        DW      $8201 + 2       ; ex-p Monochrome EXIT SIGN pattern offset to Width in Bytes !!\n\n\n;****************************************************************************************\n; Memory location EQUATES begin here\n;****************************************************************************************\n",
+  "sourceReference": ";  DATA MAZELST 0 , ( DANGEROUS )\n;\n; MAZELST for MAZE LiST table(s) ??\nL8F09:  DW      $DFF4           ; 1 item ( 0 , DANGEROUS ) ??\n\n;  : MAKE:MAZE CL:NM ZAM\n;  GA# B@ DIF B@ 5 > +\n;  2 MIN 2* MAZELST @ + @ DUP\n;  B@ ?M URND 44 * 1+ + FILMAT ;\n; OTHERWISE"
+}
