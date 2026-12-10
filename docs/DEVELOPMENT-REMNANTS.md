@@ -37,3 +37,16 @@ ROTO.4th.txt contains saved host bytes and damaged screens. Existing audit confi
 ## Resume
 
 Obtain original robby.zip, verify each CPU device against MAME hashes, scan ASCII and high-bit text, linked headers, isolated threaded structures, compare original archive bytes and named assets, qualify checksum candidates and fixed bindings, determine whether excluded source routines were emitted. No executable changes.
+
+
+## User-supplied archive audit
+
+SHA-256 matches WB Degler audit for outer archive (9fb987ad876f9613e391e24fbeb5a8946106a457f8f0ff5f7ee00352305cdb5d), nested 2018 bundle (873687bba4a02560191494bed380171438758eeab81c0fdd136d27603f3d475d), 2024 snapshot (863cee711aacc2fa3ba6e2b84bb2a57c4b7bc95b326090cf15b41ad75d613264), ROTO.4th.txt (3f7dcf7d2e49ed41deb803b4cb1d723c3b8281a6d3882de109f793d73ac180f3) and repaired ASM (aebc1cc838fab7b6db9601d4863b11d741dca3c85d847aa4ca36d70abf2ad0bb). Uploaded August 25 2024 Turner RTF exactly matches outer ZIP member. No duplicate archive required; no original CPU ROM files in uploaded ZIP inventories.
+
+Fresh raw hex-column scan of ROTO.4th.txt found nine exact 1024-byte initialized screens (2D 2D 3E followed by 1021 spaces): zero-based labels 0002,0004,0005,0006,0007,0008,0032,0033,0035. This is the same representation as seven D&D X16 screens and 152 Ms. Gorf disk screens. Count is limited to represented raw sections, not whole Roto disk.
+
+## Additional uploaded references
+
+Stephen A. Edwards, Reverse-Engineering Robby Roto: A 1980s Embedded System Masquerading as an Arcade Game, January 2005 (PDF SHA256 3ed6511b87474989a0c6c668ac686b37b87610092fb93a7d0e8d4c3cbc260eeb). Pages 1–2 describe six-board cage, multiplexed custom-chip bus, 1.7897725 MHz CPU, bitmap video and pattern board. Page 5 table 4 describes $78/$79 source, $7A mode, $7B skip/destination low, $7C destination high, $7D row length, $7E row count minus one and transfer trigger. Secondary reference; verify edge cases against hardware. Port $5B is explicitly unresolved in the paper, so do not adopt it as authoritative.
+
+Original General Instructions, M051-00530-A012 (PDF SHA256 b22b2ecebeb04f8a2a2fcc444f0ef35ca181b643314955c249784ddf90653169), pp. 5–7: X1 ROM failure white/black stripes, X24 RAM failure red/black stripes; test 1 screen RAM, test 2 write-protect RAM, test 3 scratch/battery RAM, test 4 remaining ROMs, test 5 audio adjustment. ROM diagnostic letters B,C,D,E,F,G,H,J,K map respectively to X2–X10. This corroborates source diagnostic annotations and explains omitted I. These two PDFs were reviewed as user-supplied references; not copied into repo. No executable changes.
