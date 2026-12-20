@@ -95,3 +95,7 @@ To maintain visual and structural consistency across all arcade disassembly repo
 
 * **[Z80 Coding Style & Layout](docs/Z80_Coding_Style.md)** - Column alignments, spacing, and comment conventions.
 * **[TERSE Naming Rules](docs/TERSE_Naming_Rules.md)**        - Capitalization, label length, and internal jump conventions.
+
+## Service Diagnostics
+
+See [original diagnostics and Midway service equipment](docs/diagnostics/README.md) for the resident service sequence, fixture ROM and qualification plan.
