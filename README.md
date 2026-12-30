@@ -1,5 +1,7 @@
 # Robby Roto — Z80 Source Reconstruction
 
+[DNA Design Reference](docs/dna-design-reference.md) — reusable software and hardware techniques.
+
 This repository contains the disassembly, source code reconstruction, and technical documentation for the classic arcade game **Robby Roto** (Bally/Midway, 1981).
 
 ---
